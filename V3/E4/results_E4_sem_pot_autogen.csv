@@ -1,0 +1,1844 @@
+experiment,question_id,question,ground_truth,prediction,correct,correct_exato,raw_response,answer_extraction,parse_error,extractor_raw,extractor_json_valid,extractor_json_reparado,extractor_json_puro,evidence,n_evidencias,extracao_suficiente,semantic_raw,semantic_json_valid,semantic,intent,json_valid,json_reparado,json_puro,expressao_pura,formato_conforme,reasoning_summary,operation,expression,expression_normalizada,unit_declared,calc_status,calc_value,plan_critic_called,plan_critic_verdicts,plan_critic_feedback,n_revisoes_plano,plano_mudou,plano_inicial_expression,plano_inicial_correto,plan_critic_corrigiu,plan_critic_piorou,calc_correto,interpreter_raw,answer_text,interpreter_value,interpreter_guard_usado,answer_critic_called,answer_critic_verdicts,answer_critic_feedback,n_revisoes_resposta,answer_critic_corrigiu,answer_critic_piorou,prompt_tokens,completion_tokens,total_tokens,latency_seconds,llm_calls,calls_by_agent,is_percent_question,correct_escala_pct
+E4_extractor_calc_sem_pot,0,"what was the total balance of letters of credit outstanding for the years of 2006 and 2007, combined?",93.4,93.4,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total balance of letters of credit outstanding for the years 2006 and 2007, combined."",
+  ""operation"": ""letters_of_credit_2006 + letters_of_credit_2007"",
+  ""expression"": ""52.4 + 41"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""letters_of_credit_2006"",
+      ""value"": 52.4,
+      ""unit"": ""million"",
+      ""period"": ""2006"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""letters_of_credit_2007"",
+      ""value"": 41,
+      ""unit"": ""million"",
+      ""period"": ""2007"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""letters_of_credit_2006"", ""value"": 52.4, ""unit"": ""million"", ""period"": ""2006"", ""source"": ""text""}, {""name"": ""letters_of_credit_2007"", ""value"": 41, ""unit"": ""million"", ""period"": ""2007"", ""source"": ""text""}]",2,True,,False,,,True,False,True,True,True,"The question is asking for the total balance of letters of credit outstanding for the years 2006 and 2007, combined.",letters_of_credit_2006 + letters_of_credit_2007,52.4 + 41,52.4 + 41,million,ok,93.4,False,,,0,False,52.4 + 41,True,False,False,True,,,,False,False,,,0,False,False,1597,177,1774,14.194673499994678,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,1,what was the state street corporation value in 2013?,198.0,198.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of State Street Corporation in 2013."",
+  ""operation"": ""state_street_2013"",
+  ""expression"": ""198"",
+  ""unit"": ""$""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""state_street_2013"",
+      ""value"": 198,
+      ""unit"": ""$"",
+      ""period"": ""2013"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""state_street_2013"", ""value"": 198, ""unit"": ""$"", ""period"": ""2013"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of State Street Corporation in 2013.,state_street_2013,198,198,$,ok,198.0,False,,,0,False,198,True,False,False,True,,,,False,False,,,0,False,False,1049,104,1153,7.548957399994833,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,2,what were the total number of shares purchased?,4823020.0,4823020.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total number of shares purchased."",
+  ""operation"": ""total_number_of_shares_purchased"",
+  ""expression"": ""4823020"",
+  ""unit"": ""shares""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_number_of_shares_purchased"",
+      ""value"": 4823020,
+      ""unit"": ""shares"",
+      ""period"": ""three-month period"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_number_of_shares_purchased"", ""value"": 4823020, ""unit"": ""shares"", ""period"": ""three-month period"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the total number of shares purchased.,total_number_of_shares_purchased,4823020,4823020,shares,ok,4823020.0,False,,,0,False,4823020,True,False,False,True,,,,False,False,,,0,False,False,1339,111,1450,7.797725800002809,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,3,"for 2012, what was the percentage of the adjustments related to aoci for afs securities and defined benefit pension and opeb plans as part of the tier 1 common under basel i rules?",0.02905,None,False,False,"{
+  ""reasoning_summary"": ""What is the percentage of adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans as part of the Tier 1 common under Basel I rules for 2012?"",
+  ""operation"": ""((adjustments_related_to_aoci_for_afs_securities_and_defined_benefit_pension_and_opeb_plans / ?) * 100)"",
+  ""expression"": ""(4077 / ?) * 100"",
+  ""unit"": ""percentage""
+}",calc_falhou_caractere_invalido,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""adjustments_related_to_aoci_for_afs_securities_and_defined_benefit_pension_and_opeb_plans"",
+      ""value"": 4077,
+      ""unit"": """",
+      ""period"": ""2012"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""adjustments_related_to_aoci_for_afs_securities_and_defined_benefit_pension_and_opeb_plans"", ""value"": 4077, ""unit"": """", ""period"": ""2012"", ""source"": ""table""}]",1,False,,False,,,True,False,True,False,False,What is the percentage of adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans as part of the Tier 1 common under Basel I rules for 2012?,((adjustments_related_to_aoci_for_afs_securities_and_defined_benefit_pension_and_opeb_plans / ?) * 100),(4077 / ?) * 100,,percentage,caractere_invalido,,False,,,0,False,(4077 / ?) * 100,False,False,False,False,,,,False,False,,,0,False,False,2344,179,2523,10.040664600004675,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,4,"considering the amount of those 2003 earnings, what can be concluded to have been those operating earnings in 2002?",20452.85,None,False,False,"{
+  ""reasoning_summary"": ""To find the operating earnings in 2002, we need to find the operating earnings in 2003 and then calculate the percentage of the 2002 earnings in relation to the 2003 ones, and then find the operating earnings in 2002 by dividing the 2002 earnings percentage by the operating earnings growth."",
+  ""operation"": ""((1 / 2002_earnings_percentage) * operating_earnings_growth) * 2003_earnings"",
+  ""expression"": ""(1 / 0.9977) * 0.23 * 2003_earnings"",
+  ""unit"": ""operating earnings""",calc_falhou_expressao_com_texto,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_earnings_growth"",
+      ""value"": 0.23,
+      ""unit"": ""%"",
+      ""period"": ""2002-2003"",
+      ""source"": ""history""
+    },
+    {
+      ""name"": ""2002_earnings_percentage"",
+      ""value"": 0.9977,
+      ""unit"": ""%"",
+      ""period"": ""2002-2003"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_earnings_growth"", ""value"": 0.23, ""unit"": ""%"", ""period"": ""2002-2003"", ""source"": ""history""}, {""name"": ""2002_earnings_percentage"", ""value"": 0.9977, ""unit"": ""%"", ""period"": ""2002-2003"", ""source"": ""history""}]",2,False,,False,,,True,True,False,False,False,"To find the operating earnings in 2002, we need to find the operating earnings in 2003 and then calculate the percentage of the 2002 earnings in relation to the 2003 ones, and then find the operating earnings in 2002 by dividing the 2002 earnings percentage by the operating earnings growth.",((1 / 2002_earnings_percentage) * operating_earnings_growth) * 2003_earnings,(1 / 0.9977) * 0.23 * 2003_earnings,,operating earnings,expressao_com_texto,,False,,,0,False,(1 / 0.9977) * 0.23 * 2003_earnings,False,False,False,False,,,,False,False,,,0,False,False,2295,250,2545,11.856492999999318,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,5,"and what is the weighted-average period over which this cost will be recognized, in years?",2.1,2.2,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the weighted-average period over which a certain cost will be recognized, in years."",
+  ""operation"": ""weighted_average_period"",
+  ""expression"": ""2.2"",
+  ""unit"": ""years""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""weighted_average_period"",
+      ""value"": 2.2,
+      ""unit"": ""years"",
+      ""period"": """",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""weighted_average_period"", ""value"": 2.2, ""unit"": ""years"", ""period"": """", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,"The question is asking for the weighted-average period over which a certain cost will be recognized, in years.",weighted_average_period,2.2,2.2,years,ok,2.2,False,,,0,False,2.2,False,False,False,False,,,,False,False,,,0,False,False,1869,108,1977,8.131817900008173,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,6,what is the value of operating leases over the total minimum payments?,0.68368,1.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the value of operating leases over the total minimum payments."",
+  ""operation"": ""operating_leases / operating_leases_over_total_minimum_payments"",
+  ""expression"": ""3430 / 3430"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_leases_over_total_minimum_payments"",
+      ""value"": 3430.0,
+      ""unit"": ""millions"",
+      ""period"": ""total"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_leases_over_total_minimum_payments"", ""value"": 3430.0, ""unit"": ""millions"", ""period"": ""total"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the value of operating leases over the total minimum payments.,operating_leases / operating_leases_over_total_minimum_payments,3430 / 3430,3430 / 3430,millions,ok,1.0,False,,,0,False,3430 / 3430,False,False,False,False,,,,False,False,,,0,False,False,1713,125,1838,8.548318699991796,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,7,what was the value of pension plans for 2017?,3856.0,3856.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of pension plans for 2017."",
+  ""operation"": ""pension_plan_value_2017"",
+  ""expression"": ""3856"",
+  ""unit"": ""thousands""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""pension_plan_value_2017"",
+      ""value"": 3856,
+      ""unit"": ""thousands"",
+      ""period"": ""2017"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""pension_plan_value_2017"", ""value"": 3856, ""unit"": ""thousands"", ""period"": ""2017"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of pension plans for 2017.,pension_plan_value_2017,3856,3856,thousands,ok,3856.0,False,,,0,False,3856,True,False,False,True,,,,False,False,,,0,False,False,1913,113,2026,8.36066770000616,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,8,what was the balance of total pci consumer loans in 2010?,19097.0,25544.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the balance of total PCI consumer loans in 2010."",
+  ""operation"": ""total_pci_consumer_loans_2010"",
+  ""expression"": ""25544"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_pci_consumer_loans_2010"",
+      ""value"": 25544,
+      ""unit"": ""in millions"",
+      ""period"": ""December 31, 2010"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_pci_consumer_loans_2010"", ""value"": 25544, ""unit"": ""in millions"", ""period"": ""December 31, 2010"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the balance of total PCI consumer loans in 2010.,total_pci_consumer_loans_2010,25544,25544,millions,ok,25544.0,False,,,0,False,25544,False,False,False,False,,,,False,False,,,0,False,False,1343,122,1465,8.140669699991122,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,9,what percentage change does this represent?,1.78431,178.43137,False,False,"{
+  ""reasoning_summary"": ""The percentage change in total operating expenses from 2008 to 2009."",
+  ""operation"": ""(operating_expense_change / 510.0) * 100"",
+  ""expression"": ""(910.0 / 510.0) * 100"",
+  ""unit"": ""percentage""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_expense_change"",
+      ""value"": 910.0,
+      ""unit"": ""millions of dollars"",
+      ""period"": ""2009 vs 2008"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_expense_change"", ""value"": 910.0, ""unit"": ""millions of dollars"", ""period"": ""2009 vs 2008"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,The percentage change in total operating expenses from 2008 to 2009.,(operating_expense_change / 510.0) * 100,(910.0 / 510.0) * 100,(910.0 / 510.0) * 100,percentage,ok,178.4313725490196,False,,,0,False,(910.0 / 510.0) * 100,False,False,False,False,,,,False,False,,,0,False,False,1645,135,1780,8.588823700003559,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,10,"and what was that percentage representation in the previous year, in 2011?",0.52288,None,False,False,"{
+  ""reasoning_summary"": ""What was the percentage representation of total net revenues due to equity securities (excluding ICBC) revenues in the previous year, in 2011?"",
+  ""operation"": ""revenue_percentage_2011"",
+  ""expression"": ""revenue_percentage_2011"",
+  ""unit"": ""%""
+}",calc_falhou_expressao_com_texto,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""revenue_2011"",
+      ""value"": 8260,
+      ""unit"": ""million"",
+      ""period"": ""2011"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""revenue_2010"",
+      ""value"": 8210,
+      ""unit"": ""million"",
+      ""period"": ""2010"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""revenue_percentage_2011"",
+      ""value"": 2,
+      ""unit"": ""%"",
+      ""period"": ""2011"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""revenue_2011"", ""value"": 8260, ""unit"": ""million"", ""period"": ""2011"", ""source"": ""text""}, {""name"": ""revenue_2010"", ""value"": 8210, ""unit"": ""million"", ""period"": ""2010"", ""source"": ""text""}, {""name"": ""revenue_percentage_2011"", ""value"": 2, ""unit"": ""%"", ""period"": ""2011"", ""source"": ""text""}]",3,False,,False,,,True,False,True,False,False,"What was the percentage representation of total net revenues due to equity securities (excluding ICBC) revenues in the previous year, in 2011?",revenue_percentage_2011,revenue_percentage_2011,,%,expressao_com_texto,,False,,,0,False,revenue_percentage_2011,False,False,False,False,,,,False,False,,,0,False,False,1881,214,2095,10.713546500002849,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,11,what is the value of the investment in 2014?,144.0,215.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the value of the investment in 2014."",
+  ""operation"": ""investment"",
+  ""expression"": ""215"",
+  ""unit"": ""$""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""investment_2014"",
+      ""value"": 215,
+      ""unit"": ""$"",
+      ""period"": ""December 31, 2014"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""investment_2014"", ""value"": 215, ""unit"": ""$"", ""period"": ""December 31, 2014"", ""source"": ""table""}]",1,False,,False,,,True,True,False,True,False,The question is asking for the value of the investment in 2014.,investment,215,215,$,ok,215.0,False,,,0,False,215,False,False,False,False,,,,False,False,,,0,False,False,1016,102,1118,7.32347380000283,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,12,what was the portion of non-cash items out of the total cash from operations in 2018?,0.12176,0.12176,True,True,"{
+  ""reasoning_summary"": ""portion of non-cash items out of the total cash from operations in 2018"",
+  ""operation"": ""non_cash_items_2018 / cash_from_operations_2018"",
+  ""expression"": ""287 / 2357"",
+  ""unit"": """"
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""non_cash_items_2018"",
+      ""value"": 287,
+      ""unit"": ""$ in millions"",
+      ""period"": ""2018"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""cash_from_operations_2018"",
+      ""value"": 2357,
+      ""unit"": ""$ in millions"",
+      ""period"": ""2018"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""non_cash_items_2018"", ""value"": 287, ""unit"": ""$ in millions"", ""period"": ""2018"", ""source"": ""table""}, {""name"": ""cash_from_operations_2018"", ""value"": 2357, ""unit"": ""$ in millions"", ""period"": ""2018"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,portion of non-cash items out of the total cash from operations in 2018,non_cash_items_2018 / cash_from_operations_2018,287 / 2357,287 / 2357,,ok,0.12176495545184557,False,,,0,False,287 / 2357,True,False,False,True,,,,False,False,,,0,False,False,1713,167,1880,9.514011799998116,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,13,what about the ending accrued warranty and related costs	in 2007?,230.0,230.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking about the ending accrued warranty and related costs in 2007."",
+  ""operation"": ""ending_accrued_warranty_and_related_costs_2007"",
+  ""expression"": ""230"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""ending_accrued_warranty_and_related_costs_2007"",
+      ""value"": 230,
+      ""unit"": ""millions"",
+      ""period"": ""2007"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""ending_accrued_warranty_and_related_costs_2007"", ""value"": 230, ""unit"": ""millions"", ""period"": ""2007"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking about the ending accrued warranty and related costs in 2007.,ending_accrued_warranty_and_related_costs_2007,230,230,millions,ok,230.0,False,,,0,False,230,True,False,False,True,,,,False,False,,,0,False,False,1593,123,1716,8.337840699998196,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,14,what is the difference between 100% and that increase?,99.77,99.77,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference between 100% and the operating earnings increase of 2003 compared with 2002."",
+  ""operation"": ""operating_earnings_increase"",
+  ""expression"": ""100 - 0.23"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_earnings_increase"",
+      ""value"": 0.23,
+      ""unit"": ""%"",
+      ""period"": ""2003 vs 2002"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_earnings_increase"", ""value"": 0.23, ""unit"": ""%"", ""period"": ""2003 vs 2002"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the difference between 100% and the operating earnings increase of 2003 compared with 2002.,operating_earnings_increase,100 - 0.23,100 - 0.23,%,ok,99.77,False,,,0,False,100 - 0.23,True,False,False,True,,,,False,False,,,0,False,False,2187,127,2314,8.783552599998075,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,15,and the specific value for 2008 again?,36836.0,36836.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the specific value of common stock issued in 2008."",
+  ""operation"": ""2008_equity_plan_common_stock_issued"",
+  ""expression"": ""36836"",
+  ""unit"": ""shares""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""2008_equity_plan_common_stock_issued"",
+      ""value"": 36836,
+      ""unit"": ""shares"",
+      ""period"": ""2008"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""2008_equity_plan_common_stock_issued"", ""value"": 36836, ""unit"": ""shares"", ""period"": ""2008"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the specific value of common stock issued in 2008.,2008_equity_plan_common_stock_issued,36836,36836,shares,ok,36836.0,False,,,0,False,36836,True,False,False,True,,,,False,False,,,0,False,False,1988,117,2105,8.439450699996087,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,16,"what percentage, then, of the liquidity did that amount represent?",0.36931,36.93103,False,False,"{
+  ""reasoning_summary"": ""What percentage of the liquidity did the credit amount represent?"",
+  ""operation"": ""((liquidity_from_credit / liquidity) * 100)"",
+  ""expression"": ""(4000.0 / 10831.0) * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""liquidity_from_credit"",
+      ""value"": 4000.0,
+      ""unit"": ""million"",
+      ""period"": ""2017"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""liquidity_from_credit"", ""value"": 4000.0, ""unit"": ""million"", ""period"": ""2017"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,What percentage of the liquidity did the credit amount represent?,((liquidity_from_credit / liquidity) * 100),(4000.0 / 10831.0) * 100,(4000.0 / 10831.0) * 100,%,ok,36.931031299049025,False,,,0,False,(4000.0 / 10831.0) * 100,False,False,False,False,,,,False,False,,,0,False,False,2192,121,2313,8.64854209999612,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,17,what was the 2008 value?,1.74,1.74,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value in 2008."",
+  ""operation"": ""2008_value"",
+  ""expression"": ""1.74"",
+  ""unit"": ""per diluted share as adjusted""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""2008_value"",
+      ""value"": 1.74,
+      ""unit"": ""per diluted share as adjusted"",
+      ""period"": ""2008"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""2008_value"", ""value"": 1.74, ""unit"": ""per diluted share as adjusted"", ""period"": ""2008"", ""source"": ""history""}]",1,True,,False,,,True,True,False,True,False,The question is asking for the value in 2008.,2008_value,1.74,1.74,per diluted share as adjusted,ok,1.74,False,,,0,False,1.74,True,False,False,True,,,,False,False,,,0,False,False,1983,109,2092,8.268794500007061,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,18,what was the value at the start of the year?,395.0,395.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value at the start of the year, which is already provided in the history."",
+  ""operation"": ""value"",
+  ""expression"": ""395"",
+  ""unit"": ""mmboe""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""beginning_of_year"",
+      ""value"": 395,
+      ""unit"": ""mmboe"",
+      ""period"": ""start of the year"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""beginning_of_year"", ""value"": 395, ""unit"": ""mmboe"", ""period"": ""start of the year"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,"The question is asking for the value at the start of the year, which is already provided in the history.",value,395,395,mmboe,ok,395.0,False,,,0,False,395,True,False,False,True,,,,False,False,,,0,False,False,1834,113,1947,8.225287299996126,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,19,"and what was the total of benefits obligations in 2018, also in millions?",31.0,162.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the total of benefits obligations in 2018, in millions."",
+  ""operation"": ""benefits_obligations_2018"",
+  ""expression"": ""162"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""benefits_obligations_2018"",
+      ""value"": 162,
+      ""unit"": ""millions"",
+      ""period"": ""2018"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""benefits_obligations_2018"", ""value"": 162, ""unit"": ""millions"", ""period"": ""2018"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,"The question is asking for the total of benefits obligations in 2018, in millions.",benefits_obligations_2018,162,162,millions,ok,162.0,False,,,0,False,162,False,False,False,False,,,,False,False,,,0,False,False,1746,116,1862,8.266603500000201,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,20,"how much, then, does that change represent in relation to this 2005 rental income, in percentage?",0.40678,40.67797,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change in rental income from 2005 to 2006."",
+  ""operation"": ""((rental_income_change / rental_income_2005) * 100)"",
+  ""expression"": ""(24.0 / 59.0) * 100"",
+  ""unit"": ""percentage""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""rental_income_change"",
+      ""value"": 24.0,
+      ""unit"": ""millions of dollars"",
+      ""period"": ""2005-2006"",
+      ""source"": ""history""
+    },
+    {
+      ""name"": ""rental_income_2005"",
+      ""value"": 59.0,
+      ""unit"": ""millions of dollars"",
+      ""period"": ""2005"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""rental_income_change"", ""value"": 24.0, ""unit"": ""millions of dollars"", ""period"": ""2005-2006"", ""source"": ""history""}, {""name"": ""rental_income_2005"", ""value"": 59.0, ""unit"": ""millions of dollars"", ""period"": ""2005"", ""source"": ""history""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the percentage change in rental income from 2005 to 2006.,((rental_income_change / rental_income_2005) * 100),(24.0 / 59.0) * 100,(24.0 / 59.0) * 100,percentage,ok,40.67796610169492,False,,,0,False,(24.0 / 59.0) * 100,False,False,False,False,,,,False,False,,,0,False,False,1676,188,1864,9.936058499995852,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,21,"and what is, in millions, the average tax benefit between those three years?",26.0,26.0,True,True,"{
+  ""reasoning_summary"": ""The average tax benefit between 2012, 2013, and 2014."",
+  ""operation"": ""(tax_benefit_2012 + tax_benefit_2013 + tax_benefit_2014) / 3"",
+  ""expression"": ""(14 + 31 + 33) / 3"",
+  ""unit"": ""millions""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""tax_benefit_2012"",
+      ""value"": 14.0,
+      ""unit"": ""millions"",
+      ""period"": ""2012"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""tax_benefit_2013"",
+      ""value"": 31.0,
+      ""unit"": ""millions"",
+      ""period"": ""2013"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""tax_benefit_2014"",
+      ""value"": 33.0,
+      ""unit"": ""millions"",
+      ""period"": ""2014"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""tax_benefit_2012"", ""value"": 14.0, ""unit"": ""millions"", ""period"": ""2012"", ""source"": ""text""}, {""name"": ""tax_benefit_2013"", ""value"": 31.0, ""unit"": ""millions"", ""period"": ""2013"", ""source"": ""text""}, {""name"": ""tax_benefit_2014"", ""value"": 33.0, ""unit"": ""millions"", ""period"": ""2014"", ""source"": ""text""}]",3,True,,False,,,True,True,False,True,False,"The average tax benefit between 2012, 2013, and 2014.",(tax_benefit_2012 + tax_benefit_2013 + tax_benefit_2014) / 3,(14 + 31 + 33) / 3,(14 + 31 + 33) / 3,millions,ok,26.0,False,,,0,False,(14 + 31 + 33) / 3,True,False,False,True,,,,False,False,,,0,False,False,2126,237,2363,11.450674599997,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,22,"what was the change in r&d expenses from the year of 2016 to 2017, in millions?",12.0,12.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the change in R&D expenses from 2016 to 2017, in millions."",
+  ""operation"": ""rd_expenses_2017 - rd_expenses_2016"",
+  ""expression"": ""201 - 189"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""rd_expenses_2016"",
+      ""value"": 189,
+      ""unit"": ""million"",
+      ""period"": ""2016"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""rd_expenses_2017"",
+      ""value"": 201,
+      ""unit"": ""million"",
+      ""period"": ""2017"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""rd_expenses_change"",
+      ""value"": 12,
+      ""unit"": ""million"",
+      ""period"": ""2016-2017"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""rd_expenses_2016"", ""value"": 189, ""unit"": ""million"", ""period"": ""2016"", ""source"": ""text""}, {""name"": ""rd_expenses_2017"", ""value"": 201, ""unit"": ""million"", ""period"": ""2017"", ""source"": ""text""}, {""name"": ""rd_expenses_change"", ""value"": 12, ""unit"": ""million"", ""period"": ""2016-2017"", ""source"": ""text""}]",3,True,,False,,,True,False,True,True,True,"The question is asking for the change in R&D expenses from 2016 to 2017, in millions.",rd_expenses_2017 - rd_expenses_2016,201 - 189,201 - 189,million,ok,12.0,False,,,0,False,201 - 189,True,False,False,True,,,,False,False,,,0,False,False,1664,216,1880,10.661145899997791,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,23,what was the net change in revenues from 2003 to 2004?,-20.3,-20.3,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference in revenue between 2003 and 2004."",
+  ""operation"": ""revenue_2004 - revenue_2003"",
+  ""expression"": ""978.4 - 998.7"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""revenue_2003"",
+      ""value"": 998.7,
+      ""unit"": ""in millions"",
+      ""period"": ""2003"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""revenue_2004"",
+      ""value"": 978.4,
+      ""unit"": ""in millions"",
+      ""period"": ""2004"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""revenue_2003"", ""value"": 998.7, ""unit"": ""in millions"", ""period"": ""2003"", ""source"": ""text""}, {""name"": ""revenue_2004"", ""value"": 978.4, ""unit"": ""in millions"", ""period"": ""2004"", ""source"": ""text""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the difference in revenue between 2003 and 2004.,revenue_2004 - revenue_2003,978.4 - 998.7,978.4 - 998.7,millions,ok,-20.300000000000068,False,,,0,False,978.4 - 998.7,True,False,False,True,,,,False,False,,,0,False,False,1257,171,1428,9.318204199997126,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,24,and the percentage change of this value?,0.97734,2.31884,False,False,"{
+  ""reasoning_summary"": ""The percentage change of the difference in the fair value of the securities held in decommissioning trust funds and the amounts deposited plus the earnings on the deposits from 2001 to 2002 for Entergy Arkansas."",
+  ""operation"": ""((decommissioning_trust_fund_difference_2001_2002 - 34.5) / 34.5) * 100"",
+  ""expression"": ""(35.3 - 34.5) / 34.5 * 100"",
+  ""unit"": ""percentage""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""decommissioning_trust_fund_difference_2001_2002"",
+      ""value"": 35.3,
+      ""unit"": ""million"",
+      ""period"": ""2002"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""decommissioning_trust_fund_difference_2001_2002"", ""value"": 35.3, ""unit"": ""million"", ""period"": ""2002"", ""source"": ""table""}]",1,False,,False,,,True,True,False,True,False,The percentage change of the difference in the fair value of the securities held in decommissioning trust funds and the amounts deposited plus the earnings on the deposits from 2001 to 2002 for Entergy Arkansas.,((decommissioning_trust_fund_difference_2001_2002 - 34.5) / 34.5) * 100,(35.3 - 34.5) / 34.5 * 100,(35.3 - 34.5) / 34.5 * 100,percentage,ok,2.3188405797101366,False,,,0,False,(35.3 - 34.5) / 34.5 * 100,False,False,False,False,,,,False,False,,,0,False,False,1508,184,1692,9.754519499998423,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,25,what was the ccg operating income in 2016?,10646.0,10646.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the operating income of CCG in 2016."",
+  ""operation"": ""ccg_operating_income_2016"",
+  ""expression"": ""10646"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""ccg_operating_income_2016"",
+      ""value"": 10646,
+      ""unit"": ""in millions"",
+      ""period"": ""2016"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""ccg_operating_income_2016"", ""value"": 10646, ""unit"": ""in millions"", ""period"": ""2016"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the operating income of CCG in 2016.,ccg_operating_income_2016,10646,10646,millions,ok,10646.0,False,,,0,False,10646,True,False,False,True,,,,False,False,,,0,False,False,1490,116,1606,7.968594600009965,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,26,and what was the change in value of that stock considering the original amount invested in it in 2008?,227.11,227.11,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the change in value of the stock considering the original amount invested in 2008."",
+  ""operation"": ""discb_value_2012 - original_amount_invested"",
+  ""expression"": ""327.11 - 100"",
+  ""unit"": ""$""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""original_amount_invested"",
+      ""value"": 100,
+      ""unit"": ""$"",
+      ""period"": ""September 18, 2008"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""discb_value_2012"",
+      ""value"": 327.11,
+      ""unit"": ""$"",
+      ""period"": ""December 31, 2012"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""original_amount_invested"", ""value"": 100, ""unit"": ""$"", ""period"": ""September 18, 2008"", ""source"": ""text""}, {""name"": ""discb_value_2012"", ""value"": 327.11, ""unit"": ""$"", ""period"": ""December 31, 2012"", ""source"": ""history""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the change in value of the stock considering the original amount invested in 2008.,discb_value_2012 - original_amount_invested,327.11 - 100,327.11 - 100,$,ok,227.11,False,,,0,False,327.11 - 100,True,False,False,True,,,,False,False,,,0,False,False,1343,178,1521,9.356968300009612,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,27,what is the change in value of this investment?,67.45,67.45,True,True,"{
+  ""reasoning_summary"": ""The change in value of the investment is the difference between the value in 2005 and the value in 2004."",
+  ""operation"": ""investment_value_2005 - investment_value_2004"",
+  ""expression"": ""205.2 - 137.75"",
+  ""unit"": ""$""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""investment_value_2005"",
+      ""value"": 205.2,
+      ""unit"": ""$"",
+      ""period"": ""2005"",
+      ""source"": ""history""
+    },
+    {
+      ""name"": ""investment_value_2004"",
+      ""value"": 137.75,
+      ""unit"": ""$"",
+      ""period"": ""2004"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""investment_value_2005"", ""value"": 205.2, ""unit"": ""$"", ""period"": ""2005"", ""source"": ""history""}, {""name"": ""investment_value_2004"", ""value"": 137.75, ""unit"": ""$"", ""period"": ""2004"", ""source"": ""history""}]",2,True,,False,,,True,False,True,True,True,The change in value of the investment is the difference between the value in 2005 and the value in 2004.,investment_value_2005 - investment_value_2004,205.2 - 137.75,205.2 - 137.75,$,ok,67.44999999999999,False,,,0,False,205.2 - 137.75,True,False,False,True,,,,False,False,,,0,False,False,1289,173,1462,9.335431299987249,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,28,what was the value of e*trade financial corp for year ended 12/07?,73.05,73.05,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of E*Trade Financial Corp for the year ended 12/07."",
+  ""operation"": ""e_trade_financial_2007"",
+  ""expression"": ""73.05"",
+  ""unit"": ""USD""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""e_trade_financial_2007"",
+      ""value"": 73.05,
+      ""unit"": """",
+      ""period"": ""12/07"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""e_trade_financial_2007"", ""value"": 73.05, ""unit"": """", ""period"": ""12/07"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of E*Trade Financial Corp for the year ended 12/07.,e_trade_financial_2007,73.05,73.05,USD,ok,73.05,False,,,0,False,73.05,True,False,False,True,,,,False,False,,,0,False,False,1167,119,1286,7.937679099995876,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,29,what was the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05?,56.0,56.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05."",
+  ""operation"": ""accrued_trade_and_consumer_promotion_liability_2006 - accrued_trade_and_consumer_promotion_liability_2005"",
+  ""expression"": ""339 - 283"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""accrued_trade_and_consumer_promotion_liability_2006"",
+      ""value"": 339,
+      ""unit"": ""million"",
+      ""period"": ""5/28/06"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""accrued_trade_and_consumer_promotion_liability_2005"",
+      ""value"": 283,
+      ""unit"": ""million"",
+      ""period"": ""5/29/05"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""accrued_trade_and_consumer_promotion_liability_2006"", ""value"": 339, ""unit"": ""million"", ""period"": ""5/28/06"", ""source"": ""text""}, {""name"": ""accrued_trade_and_consumer_promotion_liability_2005"", ""value"": 283, ""unit"": ""million"", ""period"": ""5/29/05"", ""source"": ""text""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05.,accrued_trade_and_consumer_promotion_liability_2006 - accrued_trade_and_consumer_promotion_liability_2005,339 - 283,339 - 283,million,ok,56.0,False,,,0,False,339 - 283,True,False,False,True,,,,False,False,,,0,False,False,2028,209,2237,10.572482400006265,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,30,"what was the tax benefit realized from option exercises under all incentive plans in 2014, in millions?",33.0,33.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the tax benefit realized from option exercises under all incentive plans in 2014, in millions."",
+  ""operation"": ""tax_benefit_2014"",
+  ""expression"": ""33"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""tax_benefit_2014"",
+      ""value"": 33,
+      ""unit"": ""million"",
+      ""period"": ""2014"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""tax_benefit_2014"", ""value"": 33, ""unit"": ""million"", ""period"": ""2014"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,"The question is asking for the tax benefit realized from option exercises under all incentive plans in 2014, in millions.",tax_benefit_2014,33,33,million,ok,33.0,False,,,0,False,33,True,False,False,True,,,,False,False,,,0,False,False,1803,116,1919,8.341556500003207,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,31,what is the percent change?,0.00689,0.69333,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change in the operating lease value from 2020 to 2021."",
+  ""operation"": ""(13.0 / (1888.0 - 13.0)) * 100"",
+  ""expression"": ""(13.0 / (1888.0 - 13.0)) * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""percent_change"",
+      ""value"": 13.0,
+      ""unit"": ""%"",
+      ""period"": ""2021"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""percent_change"", ""value"": 13.0, ""unit"": ""%"", ""period"": ""2021"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the percentage change in the operating lease value from 2020 to 2021.,(13.0 / (1888.0 - 13.0)) * 100,(13.0 / (1888.0 - 13.0)) * 100,(13.0 / (1888.0 - 13.0)) * 100,%,ok,0.6933333333333334,False,,,0,False,(13.0 / (1888.0 - 13.0)) * 100,False,False,False,False,,,,False,False,,,0,False,False,1669,139,1808,8.679887799997232,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,32,and how much does that change represent in relation to this total?,0.13874,0.13874,True,True,"{
+  ""reasoning_summary"": ""The change in undeveloped reserves in 2014 and how much it represents in relation to the total undeveloped reserves at the end of 2014."",
+  ""operation"": ""change_in_undeveloped_reserves / total_undeveloped_reserves"",
+  ""expression"": ""101.0 / 728.0"",
+  ""unit"": ""mmboe""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""change_in_undeveloped_reserves"",
+      ""value"": 101.0,
+      ""unit"": ""mmboe"",
+      ""period"": ""2014"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""change_in_undeveloped_reserves"", ""value"": 101.0, ""unit"": ""mmboe"", ""period"": ""2014"", ""source"": ""history""}]",1,False,,False,,,True,True,False,True,False,The change in undeveloped reserves in 2014 and how much it represents in relation to the total undeveloped reserves at the end of 2014.,change_in_undeveloped_reserves / total_undeveloped_reserves,101.0 / 728.0,101.0 / 728.0,mmboe,ok,0.13873626373626374,False,,,0,False,101.0 / 728.0,True,False,False,True,,,,False,False,,,0,False,False,2027,149,2176,9.179605700002867,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,33,and what was it in 2009?,526.0,526.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total of asbestos cases in 2009."",
+  ""operation"": ""asbestos_cases_2009"",
+  ""expression"": ""526"",
+  ""unit"": ""cases""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""asbestos_cases_2009"",
+      ""value"": 526,
+      ""unit"": """",
+      ""period"": ""2009"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""asbestos_cases_2009"", ""value"": 526, ""unit"": """", ""period"": ""2009"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the total of asbestos cases in 2009.,asbestos_cases_2009,526,526,cases,ok,526.0,False,,,0,False,526,True,False,False,True,,,,False,False,,,0,False,False,1585,105,1690,7.876723099994706,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,34,and what was that dividend yield in 2017?,3.573,3.573,True,True,"{
+  ""reasoning_summary"": ""What was the dividend yield in 2017?"",
+  ""operation"": ""dividend_yield_2017"",
+  ""expression"": ""3.573"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""dividend_yield_2017"",
+      ""value"": 3.573,
+      ""unit"": ""%"",
+      ""period"": ""2017"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""dividend_yield_2017"", ""value"": 3.573, ""unit"": ""%"", ""period"": ""2017"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,What was the dividend yield in 2017?,dividend_yield_2017,3.573,3.573,%,ok,3.573,False,,,0,False,3.573,True,False,False,True,,,,False,False,,,0,False,False,1941,104,2045,7.997222299993155,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,35,what is long term debt in 2012?,29.0,1859.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the value of long-term debt in 2012."",
+  ""operation"": ""long_term_debt_2012"",
+  ""expression"": ""1859"",
+  ""unit"": ""($ million)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""long_term_debt_2012"",
+      ""value"": 1859,
+      ""unit"": ""$ million"",
+      ""period"": ""2012"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""long_term_debt_2012"", ""value"": 1859, ""unit"": ""$ million"", ""period"": ""2012"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the value of long-term debt in 2012.,long_term_debt_2012,1859,1859,($ million),ok,1859.0,False,,,0,False,1859,False,False,False,False,,,,False,False,,,0,False,False,1870,113,1983,8.327183299988974,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,36,"in that same period, what was the change in the total of current liabilities?",-42.8,42.8,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the change in the total of current liabilities from 2006 to 2007."",
+  ""operation"": ""change_in_current_liabilities"",
+  ""expression"": ""42.8"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""change_in_current_liabilities"",
+      ""value"": 42.8,
+      ""unit"": ""million"",
+      ""period"": ""2006-2007"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""change_in_current_liabilities"", ""value"": 42.8, ""unit"": ""million"", ""period"": ""2006-2007"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the change in the total of current liabilities from 2006 to 2007.,change_in_current_liabilities,42.8,42.8,million,ok,42.8,False,,,0,False,42.8,False,False,False,False,,,,False,False,,,0,False,False,1854,119,1973,8.280168900004355,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,37,how many years are between 2023 and 2008?,15.0,15.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the number of years between 2023 and 2008."",
+  ""operation"": ""years_between_2023_and_2008"",
+  ""expression"": ""15"",
+  ""unit"": ""years""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""years_between_2023_and_2008"",
+      ""value"": 15,
+      ""unit"": """",
+      ""period"": """",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""years_between_2023_and_2008"", ""value"": 15, ""unit"": """", ""period"": """", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the number of years between 2023 and 2008.,years_between_2023_and_2008,15,15,years,ok,15.0,False,,,0,False,15,True,False,False,True,,,,False,False,,,0,False,False,1689,111,1800,7.960699300005217,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,38,what is the sum of cash provided by operating activities and used by investing activities in 2008?,1184.0,2340.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the sum of cash provided by operating activities and used by investing activities in 2008."",
+  ""operation"": ""cash_provided_by_operating_activities_2008 + used_by_investing_activities_2008"",
+  ""expression"": ""1762 + 578"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""cash_provided_by_operating_activities_2008"",
+      ""value"": 1762,
+      ""unit"": ""million"",
+      ""period"": ""2008"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""used_by_investing_activities_2008"",
+      ""value"": 578,
+      ""unit"": ""million"",
+      ""period"": ""2008"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""cash_provided_by_operating_activities_2008"", ""value"": 1762, ""unit"": ""million"", ""period"": ""2008"", ""source"": ""table""}, {""name"": ""used_by_investing_activities_2008"", ""value"": 578, ""unit"": ""million"", ""period"": ""2008"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the sum of cash provided by operating activities and used by investing activities in 2008.,cash_provided_by_operating_activities_2008 + used_by_investing_activities_2008,1762 + 578,1762 + 578,million,ok,2340.0,False,,,0,False,1762 + 578,False,False,False,False,,,,False,False,,,0,False,False,1597,186,1783,9.754489300001296,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,39,what was the variation in the value of the fidelity national information services inc . from 2007 to 2012?,57.38,57.38,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the variation in the value of Fidelity National Information Services Inc. from 2007 to 2012."",
+  ""operation"": ""fidelity_national_2012 - fidelity_national_2007"",
+  ""expression"": ""157.38 - 100.0"",
+  ""unit"": ""USD""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""fidelity_national_2007"",
+      ""value"": 100.00,
+      ""unit"": """",
+      ""period"": ""12/07"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""fidelity_national_2012"",
+      ""value"": 157.38,
+      ""unit"": """",
+      ""period"": ""12/12"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""fidelity_national_2007"", ""value"": 100.0, ""unit"": """", ""period"": ""12/07"", ""source"": ""table""}, {""name"": ""fidelity_national_2012"", ""value"": 157.38, ""unit"": """", ""period"": ""12/12"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the variation in the value of Fidelity National Information Services Inc. from 2007 to 2012.,fidelity_national_2012 - fidelity_national_2007,157.38 - 100.0,157.38 - 100.0,USD,ok,57.379999999999995,False,,,0,False,157.38 - 100.0,True,False,False,True,,,,False,False,,,0,False,False,1133,183,1316,9.27408679999644,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,40,what is the total value of proceeds from the issuance of employee options during february 2004?,11556103.23,1032717.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the total value of proceeds from the issuance of employee options during February 2004."",
+  ""operation"": ""employee_options_2004"",
+  ""expression"": ""1032717"",
+  ""unit"": ""options""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""employee_options_2004"",
+      ""value"": 1032717,
+      ""unit"": ""options"",
+      ""period"": ""February 2004"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""employee_options_2004"", ""value"": 1032717, ""unit"": ""options"", ""period"": ""February 2004"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the total value of proceeds from the issuance of employee options during February 2004.,employee_options_2004,1032717,1032717,options,ok,1032717.0,False,,,0,False,1032717,False,False,False,False,,,,False,False,,,0,False,False,1927,118,2045,8.517932300004759,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,41,what was the difference in the price of apple inc. between 9/30/12 and 9/30/07?,337.0,337.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference in the price of Apple Inc. between 9/30/12 and 9/30/07."",
+  ""operation"": ""apple_2012_price - apple_2007_price"",
+  ""expression"": ""437 - 100"",
+  ""unit"": ""$""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""apple_2007_price"",
+      ""value"": 100,
+      ""unit"": ""$"",
+      ""period"": ""9/30/07"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""apple_2012_price"",
+      ""value"": 437,
+      ""unit"": ""$"",
+      ""period"": ""9/30/12"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""apple_2007_price"", ""value"": 100, ""unit"": ""$"", ""period"": ""9/30/07"", ""source"": ""table""}, {""name"": ""apple_2012_price"", ""value"": 437, ""unit"": ""$"", ""period"": ""9/30/12"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the difference in the price of Apple Inc. between 9/30/12 and 9/30/07.,apple_2012_price - apple_2007_price,437 - 100,437 - 100,$,ok,337.0,False,,,0,False,437 - 100,True,False,False,True,,,,False,False,,,0,False,False,1247,175,1422,9.24279459999525,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,42,"what is the balance in the warranty reserves as of december 31, 2009?",604.0,604.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the balance in the warranty reserves as of December 31, 2009."",
+  ""operation"": ""warranty_reserves_2009"",
+  ""expression"": ""604"",
+  ""unit"": ""($)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""warranty_reserves_2009"",
+      ""value"": 604,
+      ""unit"": ""$"",
+      ""period"": ""December 31, 2009"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""warranty_reserves_2009"", ""value"": 604, ""unit"": ""$"", ""period"": ""December 31, 2009"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,"The question is asking for the balance in the warranty reserves as of December 31, 2009.",warranty_reserves_2009,604,604,($),ok,604.0,False,,,0,False,604,True,False,False,True,,,,False,False,,,0,False,False,1468,119,1587,8.254835900006583,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,43,"what is the ratio of the value of freight revenue from the automotive group, 2012 to 2011?",1.19669,1.19669,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the ratio of the value of freight revenue from the automotive group in 2012 to 2011."",
+  ""operation"": ""freight_revenue_automotive_2012 / freight_revenue_automotive_2011"",
+  ""expression"": ""1807 / 1510"",
+  ""unit"": ""ratio""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""freight_revenue_automotive_2012"",
+      ""value"": 1807,
+      ""unit"": ""millions"",
+      ""period"": ""2012"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""freight_revenue_automotive_2011"",
+      ""value"": 1510,
+      ""unit"": ""millions"",
+      ""period"": ""2011"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""freight_revenue_ratio_2012_2011"",
+      ""value"": 1.197,
+      ""unit"": ""ratio"",
+      ""period"": ""2012 vs 2011"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""freight_revenue_automotive_2012"", ""value"": 1807, ""unit"": ""millions"", ""period"": ""2012"", ""source"": ""table""}, {""name"": ""freight_revenue_automotive_2011"", ""value"": 1510, ""unit"": ""millions"", ""period"": ""2011"", ""source"": ""table""}, {""name"": ""freight_revenue_ratio_2012_2011"", ""value"": 1.197, ""unit"": ""ratio"", ""period"": ""2012 vs 2011"", ""source"": ""history""}]",3,True,,False,,,True,False,True,True,True,The question is asking for the ratio of the value of freight revenue from the automotive group in 2012 to 2011.,freight_revenue_automotive_2012 / freight_revenue_automotive_2011,1807 / 1510,1807 / 1510,ratio,ok,1.1966887417218544,False,,,0,False,1807 / 1510,True,False,False,True,,,,False,False,,,0,False,False,1840,250,2090,11.566786099996534,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,44,what was the change in net revenue from 2006 to 2007?,20.8,20.8,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the change in net revenue from 2006 to 2007."",
+  ""operation"": ""net_revenue_2007 - net_revenue_2006"",
+  ""expression"": ""486.9 - 466.1"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""net_revenue_2006"",
+      ""value"": 466.1,
+      ""unit"": ""millions"",
+      ""period"": ""2006"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""net_revenue_2007"",
+      ""value"": 486.9,
+      ""unit"": ""millions"",
+      ""period"": ""2007"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""net_revenue_change_2006_to_2007"",
+      ""value"": 20.8,
+      ""unit"": ""millions"",
+      ""period"": ""2006-2007"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""net_revenue_2006"", ""value"": 466.1, ""unit"": ""millions"", ""period"": ""2006"", ""source"": ""text""}, {""name"": ""net_revenue_2007"", ""value"": 486.9, ""unit"": ""millions"", ""period"": ""2007"", ""source"": ""text""}, {""name"": ""net_revenue_change_2006_to_2007"", ""value"": 20.8, ""unit"": ""millions"", ""period"": ""2006-2007"", ""source"": ""text""}]",3,True,,False,,,True,False,True,True,True,The question is asking for the change in net revenue from 2006 to 2007.,net_revenue_2007 - net_revenue_2006,486.9 - 466.1,486.9 - 466.1,millions,ok,20.799999999999955,False,,,0,False,486.9 - 466.1,True,False,False,True,,,,False,False,,,0,False,False,1392,233,1625,10.921934899990447,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,45,what is the percent of shares not related to post-merger services?,0.15116,None,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage of shares not related to post-merger services."",
+  ""operation"": ""((shares_not_related_to_post_merger_services / total shares) * 100)"",
+  ""expression"": ""((556186 / ) * 100)"",
+  ""unit"": ""percent""
+}",calc_falhou_sintaxe_invalida,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""shares_not_related_to_post_merger_services"",
+      ""value"": 556186,
+      ""unit"": ""shares"",
+      ""period"": ""January 1, 2011"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""shares_not_related_to_post_merger_services"", ""value"": 556186, ""unit"": ""shares"", ""period"": ""January 1, 2011"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the percentage of shares not related to post-merger services.,((shares_not_related_to_post_merger_services / total shares) * 100),((556186 / ) * 100),((556186 / ) * 100),percent,sintaxe_invalida,,False,,,0,False,((556186 / ) * 100),False,False,False,False,,,,False,False,,,0,False,False,1623,137,1760,8.684089300004416,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,46,so what was the percentage change during this time?,1.78431,None,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change in total operating expenses between 2008 and 2009."",
+  ""operation"": ""((910.0 / 2008_total_expenses) - (2009_total_expenses / 2008_total_expenses)) * 100"",
+  ""expression"": ""((910.0 / 2008_total_expenses) - (2009_total_expenses / 2008_total_expenses)) * 100"",
+  ""unit"": ""percentage""
+}",calc_falhou_expressao_com_texto,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""revenue_change_2008_2009"",
+      ""value"": -2258,
+      ""unit"": ""millions of dollars"",
+      ""period"": ""2008-2009"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""revenue_change_2008_2009"", ""value"": -2258, ""unit"": ""millions of dollars"", ""period"": ""2008-2009"", ""source"": ""table""}]",1,False,,False,,,True,False,True,False,False,The question is asking for the percentage change in total operating expenses between 2008 and 2009.,((910.0 / 2008_total_expenses) - (2009_total_expenses / 2008_total_expenses)) * 100,((910.0 / 2008_total_expenses) - (2009_total_expenses / 2008_total_expenses)) * 100,,percentage,expressao_com_texto,,False,,,0,False,((910.0 / 2008_total_expenses) - (2009_total_expenses / 2008_total_expenses)) * 100,False,False,False,False,,,,False,False,,,0,False,False,1601,176,1777,9.585541799999191,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,47,what is that value less 1?,0.044,1127587.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the value from the history, but with 1 subtracted from it."",
+  ""operation"": ""value_less_1 = value - 1"",
+  ""expression"": ""1127588 - 1"",
+  ""unit"": ""same""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""value_less_1"",
+      ""value"": 1127588,
+      ""unit"": """",
+      ""period"": ""2011"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""value_less_1"", ""value"": 1127588, ""unit"": """", ""period"": ""2011"", ""source"": ""text""}]",1,False,,False,,,True,True,False,True,False,"The question is asking for the value from the history, but with 1 subtracted from it.",value_less_1 = value - 1,1127588 - 1,1127588 - 1,same,ok,1127587.0,False,,,0,False,1127588 - 1,False,False,False,False,,,,False,False,,,0,False,False,1487,117,1604,7.997615499989479,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,48,and what was that for the decrease in interest rates?,82.5,-91.3,False,False,"{
+  ""reasoning_summary"": ""The impact of the decrease in interest rates in 2018."",
+  ""operation"": ""interest_rate_decrease_2018"",
+  ""expression"": ""-91.3"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""interest_rate_increase_2018"",
+      ""value"": -91.3,
+      ""unit"": ""millions"",
+      ""period"": ""as of December 31, 2018"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""interest_rate_increase_2018"", ""value"": -91.3, ""unit"": ""millions"", ""period"": ""as of December 31, 2018"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,The impact of the decrease in interest rates in 2018.,interest_rate_decrease_2018,-91.3,-91.3,millions,ok,-91.3,False,,,0,False,-91.3,False,False,False,False,,,,False,False,,,0,False,False,1661,119,1780,8.163865700000315,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,49,and what was it in 2007?,28.37,28.37,True,True,"{
+  ""reasoning_summary"": ""What was the total conduit asset in 2007?"",
+  ""operation"": ""commitment_2007"",
+  ""expression"": ""28.37"",
+  ""unit"": ""billion""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""commitment_2007"",
+      ""value"": 28.37,
+      ""unit"": ""billion"",
+      ""period"": ""2007"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""commitment_2007"", ""value"": 28.37, ""unit"": ""billion"", ""period"": ""2007"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,What was the total conduit asset in 2007?,commitment_2007,28.37,28.37,billion,ok,28.37,False,,,0,False,28.37,True,False,False,True,,,,False,False,,,0,False,False,1935,107,2042,8.234984599999734,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,50,what was the difference in operating profit between 2011 and 2012?,92.0,92.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference in operating profit between 2011 and 2012."",
+  ""operation"": ""operating_profit_2012 - operating_profit_2011"",
+  ""expression"": ""737 - 645"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_profit_2011"",
+      ""value"": 645,
+      ""unit"": ""million"",
+      ""period"": ""2011"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""operating_profit_2012"",
+      ""value"": 737,
+      ""unit"": ""million"",
+      ""period"": ""2012"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_profit_2011"", ""value"": 645, ""unit"": ""million"", ""period"": ""2011"", ""source"": ""table""}, {""name"": ""operating_profit_2012"", ""value"": 737, ""unit"": ""million"", ""period"": ""2012"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the difference in operating profit between 2011 and 2012.,operating_profit_2012 - operating_profit_2011,737 - 645,737 - 645,million,ok,92.0,False,,,0,False,737 - 645,True,False,False,True,,,,False,False,,,0,False,False,1765,165,1930,9.505618199997116,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,51,what was the change in value of the wti crude oil benchmark from 2009 to 2011?,33.02,33.02,True,True,"{
+  ""reasoning_summary"": ""The question is asking about the change in value of WTI crude oil benchmark from 2009 to 2011."",
+  ""operation"": ""wti_crude_oil_2011 - wti_crude_oil_2009"",
+  ""expression"": ""95.11 - 62.09"",
+  ""unit"": ""dollars per bbl""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""wti_crude_oil_2009"",
+      ""value"": 62.09,
+      ""unit"": ""dollars per bbl"",
+      ""period"": ""2009"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""wti_crude_oil_2010"",
+      ""value"": 79.61,
+      ""unit"": ""dollars per bbl"",
+      ""period"": ""2010"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""wti_crude_oil_2011"",
+      ""value"": 95.11,
+      ""unit"": ""dollars per bbl"",
+      ""period"": ""2011"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""wti_crude_oil_2009"", ""value"": 62.09, ""unit"": ""dollars per bbl"", ""period"": ""2009"", ""source"": ""table""}, {""name"": ""wti_crude_oil_2010"", ""value"": 79.61, ""unit"": ""dollars per bbl"", ""period"": ""2010"", ""source"": ""table""}, {""name"": ""wti_crude_oil_2011"", ""value"": 95.11, ""unit"": ""dollars per bbl"", ""period"": ""2011"", ""source"": ""table""}]",3,True,,False,,,True,False,True,True,True,The question is asking about the change in value of WTI crude oil benchmark from 2009 to 2011.,wti_crude_oil_2011 - wti_crude_oil_2009,95.11 - 62.09,95.11 - 62.09,dollars per bbl,ok,33.019999999999996,False,,,0,False,95.11 - 62.09,True,False,False,True,,,,False,False,,,0,False,False,1881,257,2138,11.741666899994016,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,52,what about the total including 2007?,102964.0,26996.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking about the total contribution expense in 2007."",
+  ""operation"": ""total_contribution_expense"",
+  ""expression"": ""26996"",
+  ""unit"": ""thousands""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_contribution_expense_2007"",
+      ""value"": 26996,
+      ""unit"": ""thousands"",
+      ""period"": ""2007"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_contribution_expense_2007"", ""value"": 26996, ""unit"": ""thousands"", ""period"": ""2007"", ""source"": ""text""}]",1,False,,False,,,True,True,False,True,False,The question is asking about the total contribution expense in 2007.,total_contribution_expense,26996,26996,thousands,ok,26996.0,False,,,0,False,26996,False,False,False,False,,,,False,False,,,0,False,False,1235,110,1345,7.669210000007297,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,53,what is the total of letters of credit outstanding for 2006 and 2007?,93.4,93.4,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total of letters of credit outstanding for 2006 and 2007."",
+  ""operation"": ""letters_of_credit_2006 + letters_of_credit_2007"",
+  ""expression"": ""52.4 + 41.0"",
+  ""unit"": ""letters""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""letters_of_credit_2007"",
+      ""value"": 41.0,
+      ""unit"": """",
+      ""period"": ""December 31, 2007"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""letters_of_credit_2006"",
+      ""value"": 52.4,
+      ""unit"": """",
+      ""period"": ""December 31, 2006"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""letters_of_credit_2007"", ""value"": 41.0, ""unit"": """", ""period"": ""December 31, 2007"", ""source"": ""text""}, {""name"": ""letters_of_credit_2006"", ""value"": 52.4, ""unit"": """", ""period"": ""December 31, 2006"", ""source"": ""text""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the total of letters of credit outstanding for 2006 and 2007.,letters_of_credit_2006 + letters_of_credit_2007,52.4 + 41.0,52.4 + 41.0,letters,ok,93.4,False,,,0,False,52.4 + 41.0,True,False,False,True,,,,False,False,,,0,False,False,1671,182,1853,9.781387700000778,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,54,what is the change in value of intrinsic value from 2016 to 2018?,-9.0,9.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the change in value of intrinsic value from 2016 to 2018."",
+  ""operation"": ""intrinsic_value_change"",
+  ""expression"": ""9"",
+  ""unit"": ""($, 2018-2016)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""intrinsic_value_change"",
+      ""value"": 9,
+      ""unit"": ""$"",
+      ""period"": ""2018-2016"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""intrinsic_value_change"", ""value"": 9, ""unit"": ""$"", ""period"": ""2018-2016"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the change in value of intrinsic value from 2016 to 2018.,intrinsic_value_change,9,9,"($, 2018-2016)",ok,9.0,False,,,0,False,9,False,False,False,False,,,,False,False,,,0,False,False,838,118,956,7.697578899998916,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,55,what is the average balance for these years?,8.5,6593.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the average balance of net total long-term debt for the given years."",
+  ""operation"": ""((long_term_debt_2013 + long_term_debt_2014) / 2)"",
+  ""expression"": ""(7034 + 6152) / 2"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""long_term_debt_2013"",
+      ""value"": 7034,
+      ""unit"": ""million"",
+      ""period"": ""2013"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""long_term_debt_2014"",
+      ""value"": 6152,
+      ""unit"": ""million"",
+      ""period"": ""2014"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""long_term_debt_change"",
+      ""value"": 17,
+      ""unit"": ""million"",
+      ""period"": ""2013-2014"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""long_term_debt_2013"", ""value"": 7034, ""unit"": ""million"", ""period"": ""2013"", ""source"": ""table""}, {""name"": ""long_term_debt_2014"", ""value"": 6152, ""unit"": ""million"", ""period"": ""2014"", ""source"": ""table""}, {""name"": ""long_term_debt_change"", ""value"": 17, ""unit"": ""million"", ""period"": ""2013-2014"", ""source"": ""history""}]",3,False,,False,,,True,False,True,True,True,The question is asking for the average balance of net total long-term debt for the given years.,((long_term_debt_2013 + long_term_debt_2014) / 2),(7034 + 6152) / 2,(7034 + 6152) / 2,million,ok,6593.0,False,,,0,False,(7034 + 6152) / 2,False,False,False,False,,,,False,False,,,0,False,False,1920,230,2150,10.971958999987692,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,56,what was the net change in value?,-963.0,-963.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference between the value at the end of 2013 and the value at the start."",
+  ""operation"": ""nonvested_rsus_2013 - nonvested_rsus_start"",
+  ""expression"": ""3859.0 - 4822.0"",
+  ""unit"": ""thousands""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""nonvested_rsus_2013"",
+      ""value"": 3859.0,
+      ""unit"": ""thousands"",
+      ""period"": ""2013"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""nonvested_rsus_2013"", ""value"": 3859.0, ""unit"": ""thousands"", ""period"": ""2013"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the difference between the value at the end of 2013 and the value at the start.,nonvested_rsus_2013 - nonvested_rsus_start,3859.0 - 4822.0,3859.0 - 4822.0,thousands,ok,-963.0,False,,,0,False,3859.0 - 4822.0,True,False,False,True,,,,False,False,,,0,False,False,1866,141,2007,8.865203399996972,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,57,what return rate does this represent?,1.8581,185.81,False,False,"{
+  ""reasoning_summary"": ""what return rate does this represent"",
+  ""operation"": ""return_rate"",
+  ""expression"": ""185.81"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""return_rate"",
+      ""value"": 185.81,
+      ""unit"": ""%"",
+      ""period"": ""2011-2013"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""return_rate"", ""value"": 185.81, ""unit"": ""%"", ""period"": ""2011-2013"", ""source"": ""history""}]",1,True,,False,,,True,False,True,True,True,what return rate does this represent,return_rate,185.81,185.81,%,ok,185.81,False,,,0,False,185.81,False,False,False,False,,,,False,False,,,0,False,False,1327,96,1423,7.528176200008602,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,58,"and only from 2011 to 2012, what was the change in the company 2019s cash, cash equivalents and marketable securities held by foreign subsidiaries?",28.3,39681.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the change in cash, cash equivalents and marketable securities held by foreign subsidiaries from 2011 to 2012."",
+  ""operation"": ""cash_cash_equivalents_and_markable_securities_2012 - cash_cash_equivalents_and_markable_securities_2011"",
+  ""expression"": ""121251 - 81570"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""cash_cash_equivalents_and_markable_securities_2011"",
+      ""value"": 81570,
+      ""unit"": ""millions"",
+      ""period"": ""2011"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""cash_cash_equivalents_and_markable_securities_2012"",
+      ""value"": 121251,
+      ""unit"": ""millions"",
+      ""period"": ""2012"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""change_in_cash_cash_equivalents_and_markable_securities_2011_to_2012"",
+      ""value"": 39681,
+      ""unit"": ""millions"",
+      ""period"": ""2011-2012"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""cash_cash_equivalents_and_markable_securities_2011"", ""value"": 81570, ""unit"": ""millions"", ""period"": ""2011"", ""source"": ""table""}, {""name"": ""cash_cash_equivalents_and_markable_securities_2012"", ""value"": 121251, ""unit"": ""millions"", ""period"": ""2012"", ""source"": ""table""}, {""name"": ""change_in_cash_cash_equivalents_and_markable_securities_2011_to_2012"", ""value"": 39681, ""unit"": ""millions"", ""period"": ""2011-2012"", ""source"": ""table""}]",3,False,,False,,,True,False,True,True,True,"The question is asking for the change in cash, cash equivalents and marketable securities held by foreign subsidiaries from 2011 to 2012.",cash_cash_equivalents_and_markable_securities_2012 - cash_cash_equivalents_and_markable_securities_2011,121251 - 81570,121251 - 81570,millions,ok,39681.0,False,,,0,False,121251 - 81570,False,False,False,False,,,,False,False,,,0,False,False,1850,274,2124,12.255432199992356,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,59,how many shares were repurchased during 2017?,3.4,1.8,False,False,"{
+  ""reasoning_summary"": ""The question is asking how many shares were repurchased during 2017."",
+  ""operation"": ""repsurchased_shares_2017"",
+  ""expression"": ""1.8"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""repsurchased_shares_2017"",
+      ""value"": 1.8,
+      ""unit"": ""million"",
+      ""period"": ""2017"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""repsurchased_shares_2017"", ""value"": 1.8, ""unit"": ""million"", ""period"": ""2017"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,The question is asking how many shares were repurchased during 2017.,repsurchased_shares_2017,1.8,1.8,million,ok,1.8,False,,,0,False,1.8,False,False,False,False,,,,False,False,,,0,False,False,2679,115,2794,8.982135199999902,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,60,what is the percent change times 100?,1.47092,650.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percent change times 100, which is the same as multiplying the percent change by 100."",
+  ""operation"": ""cmg_balance_change * 100"",
+  ""expression"": ""6.5 * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""cmg_balance_change"",
+      ""value"": 6.5,
+      ""unit"": """",
+      ""period"": """",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""cmg_balance_change"", ""value"": 6.5, ""unit"": """", ""period"": """", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,"The question is asking for the percent change times 100, which is the same as multiplying the percent change by 100.",cmg_balance_change * 100,6.5 * 100,6.5 * 100,%,ok,650.0,False,,,0,False,6.5 * 100,False,False,False,False,,,,False,False,,,0,False,False,1811,117,1928,8.321331299986923,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,61,and what is this representation as a portion of the 2009 total?,0.97656,0.64,False,False,"{
+  ""reasoning_summary"": ""What is the representation of the 2009 total as a portion of the 2010 total?"",
+  ""operation"": ""loans_held_for_sale_2009 / loans_held_for_sale_2010"",
+  ""expression"": ""1.6 / 2.5"",
+  ""unit"": ""portion""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""loans_held_for_sale_2009"",
+      ""value"": 1.6,
+      ""unit"": ""billion"",
+      ""period"": ""2009"",
+      ""source"": ""history""
+    },
+    {
+      ""name"": ""loans_held_for_sale_2010"",
+      ""value"": 2.5,
+      ""unit"": ""billion"",
+      ""period"": ""2010"",
+      ""source"": ""history""
+    },
+    {
+      ""name"": ""loans_held_for_sale_2009_as_portion_of_2010"",
+      ""value"": 0.5625,
+      ""unit"": ""portion"",
+      ""period"": ""2009"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""loans_held_for_sale_2009"", ""value"": 1.6, ""unit"": ""billion"", ""period"": ""2009"", ""source"": ""history""}, {""name"": ""loans_held_for_sale_2010"", ""value"": 2.5, ""unit"": ""billion"", ""period"": ""2010"", ""source"": ""history""}, {""name"": ""loans_held_for_sale_2009_as_portion_of_2010"", ""value"": 0.5625, ""unit"": ""portion"", ""period"": ""2009"", ""source"": ""history""}]",3,False,,False,,,True,False,True,True,True,What is the representation of the 2009 total as a portion of the 2010 total?,loans_held_for_sale_2009 / loans_held_for_sale_2010,1.6 / 2.5,1.6 / 2.5,portion,ok,0.64,False,,,0,False,1.6 / 2.5,False,False,False,False,,,,False,False,,,0,False,False,1651,246,1897,11.306909599996288,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,62,"and as of the last year of this period, what percentage of the aggregate borrowing capacity was set to expire in 2019?",0.32,65927.5,False,False,"{
+  ""reasoning_summary"": ""What percentage of the aggregate borrowing capacity was set to expire in 2019"",
+  ""operation"": ""((270111 - 217369) / 80) * 100"",
+  ""expression"": ""(270111 - 217369) / 80 * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""aggregate_borrowing_capacity_expiring_2019"",
+      ""value"": 80,
+      ""unit"": ""million"",
+      ""period"": ""2019"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""aggregate_borrowing_capacity_expiring_2019"", ""value"": 80, ""unit"": ""million"", ""period"": ""2019"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,What percentage of the aggregate borrowing capacity was set to expire in 2019,((270111 - 217369) / 80) * 100,(270111 - 217369) / 80 * 100,(270111 - 217369) / 80 * 100,%,ok,65927.5,False,,,0,False,(270111 - 217369) / 80 * 100,False,False,False,False,,,,False,False,,,0,False,False,1898,132,2030,8.803386500003398,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,63,what was the 2006 value?,100.0,100.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of Apple Inc. in 2006."",
+  ""operation"": ""2006_value"",
+  ""expression"": ""100"",
+  ""unit"": ""($)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""2006_value"",
+      ""value"": 100,
+      ""unit"": ""$"",
+      ""period"": ""September 30, 2006"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""2006_value"", ""value"": 100, ""unit"": ""$"", ""period"": ""September 30, 2006"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of Apple Inc. in 2006.,2006_value,100,100,($),ok,100.0,False,,,0,False,100,True,False,False,True,,,,False,False,,,0,False,False,1237,106,1343,7.612155199996778,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,64,and how much was the total number of customers as a percentage of this total amount?,0.27052,None,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage of the total estimated population served in 2014."",
+  ""operation"": ""((total number of customers) / (total estimated population served 2014)) * 100"",
+  ""expression"": ""(total number of customers) / 11900000.0 * 100"",
+  ""unit"": ""%""
+}",calc_falhou_expressao_com_texto,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_estimated_population_served_2014"",
+      ""value"": 11900000.0,
+      ""unit"": ""in millions"",
+      ""period"": ""December 31, 2014"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_estimated_population_served_2014"", ""value"": 11900000.0, ""unit"": ""in millions"", ""period"": ""December 31, 2014"", ""source"": ""history""}]",1,False,,False,,,True,False,True,False,False,The question is asking for the percentage of the total estimated population served in 2014.,((total number of customers) / (total estimated population served 2014)) * 100,(total number of customers) / 11900000.0 * 100,,%,expressao_com_texto,,False,,,0,False,(total number of customers) / 11900000.0 * 100,False,False,False,False,,,,False,False,,,0,False,False,2126,149,2275,9.3796386999893,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,65,so what was the percentage change during this time?,0.21795,6.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change between two time periods."",
+  ""operation"": ""fee_revenue_change"",
+  ""expression"": ""6"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""fee_revenue_change"",
+      ""value"": 6,
+      ""unit"": ""%"",
+      ""period"": ""2001 vs 2000"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""fee_revenue_change"", ""value"": 6, ""unit"": ""%"", ""period"": ""2001 vs 2000"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the percentage change between two time periods.,fee_revenue_change,6,6,%,ok,6.0,False,,,0,False,6,False,False,False,False,,,,False,False,,,0,False,False,1661,103,1764,7.991004399998928,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,66,what is the net change?,95.6,95.6,True,True,"{
+  ""reasoning_summary"": ""The net change is the difference between the goodwill at the end of 2009 and the goodwill at the end of 2008."",
+  ""operation"": ""goodwill_2009 - goodwill_2008"",
+  ""expression"": ""2885.6 - 2790.0"",
+  ""unit"": ""units""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""goodwill_2009"",
+      ""value"": 2885.6,
+      ""unit"": """",
+      ""period"": ""December 31, 2009"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""goodwill_2008"",
+      ""value"": 2790.0,
+      ""unit"": """",
+      ""period"": ""December 31, 2008"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""goodwill_2009"", ""value"": 2885.6, ""unit"": """", ""period"": ""December 31, 2009"", ""source"": ""table""}, {""name"": ""goodwill_2008"", ""value"": 2790.0, ""unit"": """", ""period"": ""December 31, 2008"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The net change is the difference between the goodwill at the end of 2009 and the goodwill at the end of 2008.,goodwill_2009 - goodwill_2008,2885.6 - 2790.0,2885.6 - 2790.0,units,ok,95.59999999999991,False,,,0,False,2885.6 - 2790.0,True,False,False,True,,,,False,False,,,0,False,False,1814,187,2001,9.883803000004264,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,67,so what was the percentage change during this time?,0.28148,28.14815,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change in inventory value from 2006 to 2007."",
+  ""operation"": ""((inventory_change / 270.0) * 100)"",
+  ""expression"": ""(76.0 / 270.0) * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""inventory_change"",
+      ""value"": 76.0,
+      ""unit"": """",
+      ""period"": ""2006-2007"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""inventory_change"", ""value"": 76.0, ""unit"": """", ""period"": ""2006-2007"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the percentage change in inventory value from 2006 to 2007.,((inventory_change / 270.0) * 100),(76.0 / 270.0) * 100,(76.0 / 270.0) * 100,%,ok,28.14814814814815,False,,,0,False,(76.0 / 270.0) * 100,False,False,False,False,,,,False,False,,,0,False,False,1748,127,1875,8.562332899993635,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,68,what was the balance in 2005?,46.0,46.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the balance in 2005."",
+  ""operation"": ""allowance_balance_2005"",
+  ""expression"": ""46"",
+  ""unit"": ""($)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""allowance_balance_2005"",
+      ""value"": 46,
+      ""unit"": ""$"",
+      ""period"": ""September 24, 2005"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""allowance_balance_2005"", ""value"": 46, ""unit"": ""$"", ""period"": ""September 24, 2005"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the balance in 2005.,allowance_balance_2005,46,46,($),ok,46.0,False,,,0,False,46,True,False,False,True,,,,False,False,,,0,False,False,1231,108,1339,7.6607732999982545,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,69,"in the year of 2018, what was the total net cash used?",2054.0,-755.1,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the total net cash used in the year 2018."",
+  ""operation"": ""total_net_cash_used"",
+  ""expression"": ""-755.1"",
+  ""unit"": ""million""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_net_cash_used_2018"",
+      ""value"": -755.1,
+      ""unit"": ""million"",
+      ""period"": ""2018"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_net_cash_used_2018"", ""value"": -755.1, ""unit"": ""million"", ""period"": ""2018"", ""source"": ""table""}]",1,False,,False,,,True,True,False,True,False,The question is asking for the total net cash used in the year 2018.,total_net_cash_used,-755.1,-755.1,million,ok,-755.1,False,,,0,False,-755.1,False,False,False,False,,,,False,False,,,0,False,False,1796,111,1907,8.248004499997478,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,70,what was the value in 2013?,5.27,5.27,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value in 2013."",
+  ""operation"": ""value"",
+  ""expression"": ""5.27"",
+  ""unit"": ""per option""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""value_2013"",
+      ""value"": 5.27,
+      ""unit"": ""per option"",
+      ""period"": ""2013"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""value_2013"", ""value"": 5.27, ""unit"": ""per option"", ""period"": ""2013"", ""source"": ""table""}]",1,True,,False,,,True,True,False,True,False,The question is asking for the value in 2013.,value,5.27,5.27,per option,ok,5.27,False,,,0,False,5.27,True,False,False,True,,,,False,False,,,0,False,False,1676,102,1778,7.896045800007414,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,71,and the percentage of the maturities that are part of the total maturities in 2008?,0.05768,5.76821,False,False,"{
+  ""reasoning_summary"": ""The percentage of the maturities that are part of the total maturities in 2008"",
+  ""operation"": ""((maturities_2008 / total_maturities) * 100)"",
+  ""expression"": ""(193101 / 3347676) * 100"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""maturities_2008"",
+      ""value"": 193101,
+      ""unit"": ""thousands"",
+      ""period"": ""2008"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""total_maturities"",
+      ""value"": 3347676,
+      ""unit"": ""thousands"",
+      ""period"": ""total"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""maturities_2008"", ""value"": 193101, ""unit"": ""thousands"", ""period"": ""2008"", ""source"": ""table""}, {""name"": ""total_maturities"", ""value"": 3347676, ""unit"": ""thousands"", ""period"": ""total"", ""source"": ""table""}]",2,True,,False,,,True,False,True,True,True,The percentage of the maturities that are part of the total maturities in 2008,((maturities_2008 / total_maturities) * 100),(193101 / 3347676) * 100,(193101 / 3347676) * 100,%,ok,5.768210543672685,False,,,0,False,(193101 / 3347676) * 100,False,False,False,False,,,,False,False,,,0,False,False,1758,179,1937,9.676116400005412,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,72,"what was, then, the change over the year?",-1.9,1.9,False,False,"{
+  ""reasoning_summary"": ""The change over the year in amortization expense."",
+  ""operation"": ""amortization_expense_change"",
+  ""expression"": ""1.9"",
+  ""unit"": ""million""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""amortization_expense_change"",
+      ""value"": -1.9,
+      ""unit"": ""million"",
+      ""period"": ""year"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""amortization_expense_change"", ""value"": -1.9, ""unit"": ""million"", ""period"": ""year"", ""source"": ""history""}]",1,True,,False,,,True,True,False,True,False,The change over the year in amortization expense.,amortization_expense_change,1.9,1.9,million,ok,1.9,False,,,0,False,1.9,False,False,False,False,,,,False,False,,,0,False,False,1473,104,1577,7.752083999992465,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,73,what is the sum of the total minimum lease payments for both operating and capital leases?,7807.0,7800.0,True,False,"{
+  ""reasoning_summary"": ""The question is asking for the total minimum lease payments for both operating and capital leases, which is the same as the sum of the total minimum lease payments for both operating and capital leases in 2009."",
+  ""operation"": ""total_minimum_lease_payments"",
+  ""expression"": ""7800"",
+  ""unit"": ""millions of dollars""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total_minimum_lease_payments"",
+      ""value"": 7800,
+      ""unit"": ""millions of dollars"",
+      ""period"": ""later years"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total_minimum_lease_payments"", ""value"": 7800, ""unit"": ""millions of dollars"", ""period"": ""later years"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,"The question is asking for the total minimum lease payments for both operating and capital leases, which is the same as the sum of the total minimum lease payments for both operating and capital leases in 2009.",total_minimum_lease_payments,7800,7800,millions of dollars,ok,7800.0,False,,,0,False,7800,True,False,False,True,,,,False,False,,,0,False,False,1524,139,1663,8.633249100006651,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,74,what was the value of the dow jones u.s. technology supersector index in 2011?,100.0,100.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of the Dow Jones U.S. Technology Supersector Index in 2011."",
+  ""operation"": ""dow_jones_u_s_technology_supersector_index_2011"",
+  ""expression"": ""100"",
+  ""unit"": ""($)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""dow_jones_u_s_technology_supersector_index_2011"",
+      ""value"": 100,
+      ""unit"": ""$"",
+      ""period"": ""September 2011"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""dow_jones_u_s_technology_supersector_index_2011"", ""value"": 100, ""unit"": ""$"", ""period"": ""September 2011"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of the Dow Jones U.S. Technology Supersector Index in 2011.,dow_jones_u_s_technology_supersector_index_2011,100,100,($),ok,100.0,False,,,0,False,100,True,False,False,True,,,,False,False,,,0,False,False,1229,134,1363,8.322876599995652,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,75,what is the amount lost from the bond authorization to the withdrawn for brentwood tennessee store support center?,2.7,2.7,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference between the bond authorization and the amount drawn for the Brentwood Tennessee store support center."",
+  ""operation"": ""bond_authorized_brentwood_tennessee - amount_drawn_brentwood_tennessee"",
+  ""expression"": ""78.0 - 75.3"",
+  ""unit"": ""millions""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""bond_authorized_brentwood_tennessee"",
+      ""value"": 78.0,
+      ""unit"": ""millions"",
+      ""period"": ""as of December 30, 2017"",
+      ""source"": ""table""
+    },
+    {
+      ""name"": ""amount_drawn_brentwood_tennessee"",
+      ""value"": 75.3,
+      ""unit"": ""millions"",
+      ""period"": ""as of December 30, 2017"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""bond_authorized_brentwood_tennessee"", ""value"": 78.0, ""unit"": ""millions"", ""period"": ""as of December 30, 2017"", ""source"": ""table""}, {""name"": ""amount_drawn_brentwood_tennessee"", ""value"": 75.3, ""unit"": ""millions"", ""period"": ""as of December 30, 2017"", ""source"": ""table""}]",2,True,,False,,,True,True,False,True,False,The question is asking for the difference between the bond authorization and the amount drawn for the Brentwood Tennessee store support center.,bond_authorized_brentwood_tennessee - amount_drawn_brentwood_tennessee,78.0 - 75.3,78.0 - 75.3,millions,ok,2.700000000000003,False,,,0,False,78.0 - 75.3,True,False,False,True,,,,False,False,,,0,False,False,1638,203,1841,10.347673500000383,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,76,what about percentage change?,28.57143,66.66667,False,False,"{
+  ""reasoning_summary"": ""The question is asking about the percentage change in pretax pension expense from 2014 to 2015."",
+  ""operation"": ""((pretax_pension_expense_change / (pretax_pension_expense_change + 1)) * 100)"",
+  ""expression"": ""((2.0 / (2.0 + 1)) * 100)"",
+  ""unit"": ""percentage""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""pretax_pension_expense_change"",
+      ""value"": 2.0,
+      ""unit"": """",
+      ""period"": ""2014-2015"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""pretax_pension_expense_change"", ""value"": 2.0, ""unit"": """", ""period"": ""2014-2015"", ""source"": ""history""}]",1,False,,False,,,True,False,True,True,True,The question is asking about the percentage change in pretax pension expense from 2014 to 2015.,((pretax_pension_expense_change / (pretax_pension_expense_change + 1)) * 100),((2.0 / (2.0 + 1)) * 100),((2.0 / (2.0 + 1)) * 100),percentage,ok,66.66666666666666,False,,,0,False,((2.0 / (2.0 + 1)) * 100),False,False,False,False,,,,False,False,,,0,False,False,1909,151,2060,9.349536299996544,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,77,what was the value of outstanding commercial papers in 2007?,2.36,2.36,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of outstanding commercial papers in 2007."",
+  ""operation"": ""commercial_paper_outstanding_2007"",
+  ""expression"": ""2.36"",
+  ""unit"": ""billion""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""commercial_paper_outstanding_2007"",
+      ""value"": 2.36,
+      ""unit"": ""billion"",
+      ""period"": ""2007"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""commercial_paper_outstanding_2008"",
+      ""value"": 2.59,
+      ""unit"": ""billion"",
+      ""period"": ""2008"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""commercial_paper_outstanding_2007"", ""value"": 2.36, ""unit"": ""billion"", ""period"": ""2007"", ""source"": ""text""}, {""name"": ""commercial_paper_outstanding_2008"", ""value"": 2.59, ""unit"": ""billion"", ""period"": ""2008"", ""source"": ""text""}]",2,True,,False,,,True,True,False,True,False,The question is asking for the value of outstanding commercial papers in 2007.,commercial_paper_outstanding_2007,2.36,2.36,billion,ok,2.36,False,,,0,False,2.36,True,False,False,True,,,,False,False,,,0,False,False,1598,164,1762,9.192655499995453,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,78,and what was it in 2007?,40.0,40.0,True,True,"{
+  ""reasoning_summary"": ""What was the reclassification of non-controlling interests in 2007?"",
+  ""operation"": ""non_controlling_interests_2007"",
+  ""expression"": ""40"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""non_controlling_interests_2007"",
+      ""value"": 40,
+      ""unit"": ""million"",
+      ""period"": ""2007"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""non_controlling_interests_2007"", ""value"": 40, ""unit"": ""million"", ""period"": ""2007"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,What was the reclassification of non-controlling interests in 2007?,non_controlling_interests_2007,40,40,million,ok,40.0,False,,,0,False,40,True,False,False,True,,,,False,False,,,0,False,False,1444,111,1555,7.984552599999006,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,79,what is the net change in operating leases from 2019 to 2020?,-190.0,190.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the net change in operating leases from 2019 to 2020."",
+  ""operation"": ""operating_leases_2019_to_2020"",
+  ""expression"": ""190"",
+  ""unit"": ""000s""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""operating_leases_2019_to_2020"",
+      ""value"": 190,
+      ""unit"": ""000s"",
+      ""period"": ""net change"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""operating_leases_2019_to_2020"", ""value"": 190, ""unit"": ""000s"", ""period"": ""net change"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the net change in operating leases from 2019 to 2020.,operating_leases_2019_to_2020,190,190,000s,ok,190.0,False,,,0,False,190,False,False,False,False,,,,False,False,,,0,False,False,1554,124,1678,8.398596400002134,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,80,and what is the percentage this change represents of those losses in 2005?,0.70705,None,False,False,"{
+  ""reasoning_summary"": ""The percentage change in accumulated other comprehensive earnings (loss) from 2005 to 2006 represents of those losses in 2005."",
+  ""operation"": ""((2005_to_2006_accumulated_other_comprehensive_earnings_change / 2005_to_2006_losses) * 100)"",
+  ""expression"": ""((71.2 / ) * 100)"",
+  ""unit"": ""percentage""
+}",calc_falhou_sintaxe_invalida,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""2005_to_2006_accumulated_other_comprehensive_earnings_change"",
+      ""value"": 71.2,
+      ""unit"": """",
+      ""period"": ""2005 to 2006"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""2005_to_2006_accumulated_other_comprehensive_earnings_change"", ""value"": 71.2, ""unit"": """", ""period"": ""2005 to 2006"", ""source"": ""history""}]",1,True,,False,,,True,False,True,True,True,The percentage change in accumulated other comprehensive earnings (loss) from 2005 to 2006 represents of those losses in 2005.,((2005_to_2006_accumulated_other_comprehensive_earnings_change / 2005_to_2006_losses) * 100),((71.2 / ) * 100),((71.2 / ) * 100),percentage,sintaxe_invalida,,False,,,0,False,((71.2 / ) * 100),False,False,False,False,,,,False,False,,,0,False,False,1904,164,2068,9.454298999989987,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,False
+E4_extractor_calc_sem_pot,81,"combined, what was the total net operating loss that must be utilized before expiration between 2017 and 2033?",32.2,31.2,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the total net operating loss that must be utilized before expiration between 2017 and 2033."",
+  ""operation"": ""net_operating_loss_2017_2033"",
+  ""expression"": ""31.2"",
+  ""unit"": ""million""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""net_operating_loss_2017_2033"",
+      ""value"": 31.2,
+      ""unit"": ""million"",
+      ""period"": ""2017-2033"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""net_operating_loss_2017_2033"", ""value"": 31.2, ""unit"": ""million"", ""period"": ""2017-2033"", ""source"": ""text""}]",1,False,,False,,,True,True,False,True,False,The question is asking for the total net operating loss that must be utilized before expiration between 2017 and 2033.,net_operating_loss_2017_2033,31.2,31.2,million,ok,31.2,False,,,0,False,31.2,False,False,False,False,,,,False,False,,,0,False,False,1560,131,1691,8.668353999993997,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,82,what was the change in net revenue between the two years?,-31.9,-31.9,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference in net revenue between 2008 and 2007."",
+  ""operation"": ""net_revenue_2008 - net_revenue_2007"",
+  ""expression"": ""959.2 - 991.1"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""net_revenue_change"",
+      ""value"": -31.9,
+      ""unit"": ""million"",
+      ""period"": ""2008-2007"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""net_revenue_change"", ""value"": -31.9, ""unit"": ""million"", ""period"": ""2008-2007"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the difference in net revenue between 2008 and 2007.,net_revenue_2008 - net_revenue_2007,959.2 - 991.1,959.2 - 991.1,million,ok,-31.899999999999977,False,,,0,False,959.2 - 991.1,True,False,False,True,,,,False,False,,,0,False,False,1264,128,1392,8.231753099986236,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,83,what would be the change in the profit of marketable securities if they were sold at fair value?,3.2,None,False,False,"{
+  ""reasoning_summary"": ""The question is asking about the change in profit of marketable securities if they were sold at fair value."",
+  ""operation"": ""available_for_sale_fair_value - previous_available_for_sale_fair_value"",
+  ""expression"": ""28.9 - ?"",
+  ""unit"": ""millions""
+}",calc_falhou_caractere_invalido,True,"{
+  ""evidence"": [
+    {
+      ""name"": ""available_for_sale_fair_value"",
+      ""value"": 28.9,
+      ""unit"": ""millions"",
+      ""period"": ""as of may 27, 2018"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""available_for_sale_fair_value"", ""value"": 28.9, ""unit"": ""millions"", ""period"": ""as of may 27, 2018"", ""source"": ""table""}]",1,False,,False,,,True,False,True,False,False,The question is asking about the change in profit of marketable securities if they were sold at fair value.,available_for_sale_fair_value - previous_available_for_sale_fair_value,28.9 - ?,,millions,caractere_invalido,,False,,,0,False,28.9 - ?,False,False,False,False,,,,False,False,,,0,False,False,1304,136,1440,8.422917200005031,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,84,what was the balance of unpaid losses in the beginning of 2008?,7603.0,37.2,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the initial balance of unpaid losses in 2008."",
+  ""operation"": ""unpaid_losses_2008"",
+  ""expression"": ""37.2"",
+  ""unit"": ""billion""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""unpaid_losses_2008"",
+      ""value"": 37.2,
+      ""unit"": ""billion"",
+      ""period"": ""beginning of 2008"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""unpaid_losses_2008"", ""value"": 37.2, ""unit"": ""billion"", ""period"": ""beginning of 2008"", ""source"": ""text""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the initial balance of unpaid losses in 2008.,unpaid_losses_2008,37.2,37.2,billion,ok,37.2,False,,,0,False,37.2,False,False,False,False,,,,False,False,,,0,False,False,1795,118,1913,8.42419219999283,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,85,so by how much did this value change over these years?,20.8,20.8,True,True,"{
+  ""reasoning_summary"": ""The question is asking how much the value of net revenue changed between 2007 and 2006."",
+  ""operation"": ""net_revenue_2007 - net_revenue_2006"",
+  ""expression"": ""486.9 - 466.1"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""net_revenue_change"",
+      ""value"": 20.8,
+      ""unit"": ""million"",
+      ""period"": ""2007-2006"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""net_revenue_change"", ""value"": 20.8, ""unit"": ""million"", ""period"": ""2007-2006"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking how much the value of net revenue changed between 2007 and 2006.,net_revenue_2007 - net_revenue_2006,486.9 - 466.1,486.9 - 466.1,million,ok,20.799999999999955,False,,,0,False,486.9 - 466.1,True,False,False,True,,,,False,False,,,0,False,False,1398,130,1528,8.245780299999751,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,86,"as of april 3, 2010, what was the amount of doors in the wholesale segment in the europe geography?",4421.0,4421.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the amount of doors in the wholesale segment in the Europe geography as of April 3, 2010."",
+  ""operation"": ""europe_doors_2010"",
+  ""expression"": ""4421"",
+  ""unit"": ""doors""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""europe_doors_2010"",
+      ""value"": 4421,
+      ""unit"": ""doors"",
+      ""period"": ""as of April 3, 2010"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""europe_doors_2010"", ""value"": 4421, ""unit"": ""doors"", ""period"": ""as of April 3, 2010"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,"The question is asking for the amount of doors in the wholesale segment in the Europe geography as of April 3, 2010.",europe_doors_2010,4421,4421,doors,ok,4421.0,False,,,0,False,4421,True,False,False,True,,,,False,False,,,0,False,False,1327,130,1457,8.344157100000302,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,87,"and throughout the precedent year, what was the decline in containerboard sales volume to external domestic and export customers, in tons?",32000.0,32000.0,True,True,"{
+  ""reasoning_summary"": ""The question asks for the decline in containerboard sales volume to external domestic and export customers, in tons, comparing 2003 to 2002."",
+  ""operation"": ""containerboard_sales_volume_decrease"",
+  ""expression"": ""32000"",
+  ""unit"": ""tons""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""containerboard_sales_volume_decrease"",
+      ""value"": 32000,
+      ""unit"": ""tons"",
+      ""period"": ""2003 vs 2002"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""containerboard_sales_volume_decrease"", ""value"": 32000, ""unit"": ""tons"", ""period"": ""2003 vs 2002"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,"The question asks for the decline in containerboard sales volume to external domestic and export customers, in tons, comparing 2003 to 2002.",containerboard_sales_volume_decrease,32000,32000,tons,ok,32000.0,False,,,0,False,32000,True,False,False,True,,,,False,False,,,0,False,False,1884,128,2012,8.748446099998546,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,88,what is the net change in the total consolidated revenues from 2011 to 2012?,182.0,1182.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the difference in total consolidated revenues between 2011 and 2012."",
+  ""operation"": ""revenue_2012 - revenue_2011"",
+  ""expression"": ""1182 - 0"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""revenue_2011_to_2012"",
+      ""value"": 1182,
+      ""unit"": ""millions"",
+      ""period"": ""2011 to 2012"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""revenue_2011_to_2012"", ""value"": 1182, ""unit"": ""millions"", ""period"": ""2011 to 2012"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the difference in total consolidated revenues between 2011 and 2012.,revenue_2012 - revenue_2011,1182 - 0,1182 - 0,millions,ok,1182.0,False,,,0,False,1182 - 0,False,False,False,False,,,,False,False,,,0,False,False,1472,130,1602,8.48180809999758,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,89,what was the total interest income in 2012?,29.5,29.5,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total interest income in 2012."",
+  ""operation"": ""interest_income_2012"",
+  ""expression"": ""29.5"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""interest_income_2012"",
+      ""value"": 29.5,
+      ""unit"": ""millions"",
+      ""period"": ""2012"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""interest_income_2012"", ""value"": 29.5, ""unit"": ""millions"", ""period"": ""2012"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the total interest income in 2012.,interest_income_2012,29.5,29.5,millions,ok,29.5,False,,,0,False,29.5,True,False,False,True,,,,False,False,,,0,False,False,1679,110,1789,8.159634000010556,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,90,what was the net change in value?,93245.0,93245.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the difference between the goodwill balance at the end of 2017 and the goodwill balance at the end of 2016."",
+  ""operation"": ""goodwill_2017_end - goodwill_2016_end"",
+  ""expression"": ""666009.0 - 572764.0"",
+  ""unit"": ""thousands""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""goodwill_2017_end"",
+      ""value"": 666009.0,
+      ""unit"": ""thousands"",
+      ""period"": ""December 30, 2017"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""goodwill_2017_end"", ""value"": 666009.0, ""unit"": ""thousands"", ""period"": ""December 30, 2017"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,The question is asking for the difference between the goodwill balance at the end of 2017 and the goodwill balance at the end of 2016.,goodwill_2017_end - goodwill_2016_end,666009.0 - 572764.0,666009.0 - 572764.0,thousands,ok,93245.0,False,,,0,False,666009.0 - 572764.0,True,False,False,True,,,,False,False,,,0,False,False,1500,147,1647,8.811490199994296,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,91,"what was the total amount of resale agreements in 2008, in millions?",20800.0,20265.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the total amount of resale agreements in 2008, in millions."",
+  ""operation"": ""resale_agreements_2008"",
+  ""expression"": ""20265"",
+  ""unit"": ""millions""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""resale_agreements_2008"",
+      ""value"": 20265,
+      ""unit"": ""millions"",
+      ""period"": ""2008"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""resale_agreements_2008"", ""value"": 20265, ""unit"": ""millions"", ""period"": ""2008"", ""source"": ""table""}]",1,False,,False,,,True,False,True,True,True,"The question is asking for the total amount of resale agreements in 2008, in millions.",resale_agreements_2008,20265,20265,millions,ok,20265.0,False,,,0,False,20265,False,False,False,False,,,,False,False,,,0,False,False,2103,117,2220,8.486320099997101,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,92,and what was it in 2016?,26.4,34.5,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the interest expense net in 2016."",
+  ""operation"": ""interest expense net"",
+  ""expression"": ""34.5"", 
+  ""unit"": ""million""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""other_long_term_debt_2016"",
+      ""value"": 42.0,
+      ""unit"": ""million"",
+      ""period"": ""2016"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""other_long_term_debt_2016"", ""value"": 42.0, ""unit"": ""million"", ""period"": ""2016"", ""source"": ""text""}]",1,False,,False,,,True,True,False,True,False,The question is asking for the interest expense net in 2016.,interest expense net,34.5,34.5,million,ok,34.5,False,,,0,False,34.5,False,False,False,False,,,,False,False,,,0,False,False,1414,109,1523,7.869868299996597,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,93,"combined, what was the value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013?",64.0,64.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the total value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013."",
+  ""operation"": ""tax_benefits_2014 + tax_benefits_2013"",
+  ""expression"": ""33 + 31"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""tax_benefits_2014"",
+      ""value"": 33,
+      ""unit"": ""million"",
+      ""period"": ""2014"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""tax_benefits_2013"",
+      ""value"": 31,
+      ""unit"": ""million"",
+      ""period"": ""2013"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""tax_benefits_2014"", ""value"": 33, ""unit"": ""million"", ""period"": ""2014"", ""source"": ""text""}, {""name"": ""tax_benefits_2013"", ""value"": 31, ""unit"": ""million"", ""period"": ""2013"", ""source"": ""text""}]",2,True,,False,,,True,False,True,True,True,The question is asking for the total value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013.,tax_benefits_2014 + tax_benefits_2013,33 + 31,33 + 31,million,ok,64.0,False,,,0,False,33 + 31,True,False,False,True,,,,False,False,,,0,False,False,1834,179,2013,9.680958199998713,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,94,what was the value of the disca in 2016?,133.81,133.81,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the value of the DISCA in 2016."",
+  ""operation"": ""disca"",
+  ""expression"": ""133.81"",
+  ""unit"": ""($)""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""disca_2016"",
+      ""value"": 133.81,
+      ""unit"": ""$"",
+      ""period"": ""2016"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""disca_2016"", ""value"": 133.81, ""unit"": ""$"", ""period"": ""2016"", ""source"": ""table""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the value of the DISCA in 2016.,disca,133.81,133.81,($),ok,133.81,False,,,0,False,133.81,True,False,False,True,,,,False,False,,,0,False,False,1955,106,2061,8.021709499997087,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,95,what was the amount in received cash dividends in the year of 2010?,71.0,71.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the amount of cash dividends received in 2010."",
+  ""operation"": ""received_cash_dividends_2010"",
+  ""expression"": ""71.0"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""received_cash_dividends_2010"",
+      ""value"": 71.0,
+      ""unit"": ""million"",
+      ""period"": ""2010"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""received_cash_dividends_2010"", ""value"": 71.0, ""unit"": ""million"", ""period"": ""2010"", ""source"": ""history""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the amount of cash dividends received in 2010.,received_cash_dividends_2010,71.0,71.0,million,ok,71.0,False,,,0,False,71.0,True,False,False,True,,,,False,False,,,0,False,False,1816,116,1932,8.212331999995513,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,96,what was the change in value of cds that were excluded between 2013 and 2014?,4.37,-1124000000.0,False,False,"{
+  ""reasoning_summary"": ""The question is asking about the change in value of CDS that were excluded between 2013 and 2014."",
+  ""operation"": ""cds_excluded_2014 - cds_excluded_2013"",
+  ""expression"": ""1376000000 - 2500000000"",
+  ""unit"": ""USD""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""cds_excluded_2013"",
+      ""value"": 2500000000,
+      ""unit"": ""USD"",
+      ""period"": ""2013"",
+      ""source"": ""text""
+    },
+    {
+      ""name"": ""cds_excluded_2014"",
+      ""value"": 1376000000,
+      ""unit"": ""USD"",
+      ""period"": ""2014"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""cds_excluded_2013"", ""value"": 2500000000, ""unit"": ""USD"", ""period"": ""2013"", ""source"": ""text""}, {""name"": ""cds_excluded_2014"", ""value"": 1376000000, ""unit"": ""USD"", ""period"": ""2014"", ""source"": ""text""}]",2,False,,False,,,True,False,True,True,True,The question is asking about the change in value of CDS that were excluded between 2013 and 2014.,cds_excluded_2014 - cds_excluded_2013,1376000000 - 2500000000,1376000000 - 2500000000,USD,ok,-1124000000.0,False,,,0,False,1376000000 - 2500000000,False,False,False,False,,,,False,False,,,0,False,False,1747,186,1933,9.90571490000002,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,False
+E4_extractor_calc_sem_pot,97,what was the amount in received cash dividends in the year of 2011?,78.0,78.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the amount of received cash dividends in the year 2011."",
+  ""operation"": ""received_cash_dividends_2011"",
+  ""expression"": ""78"",
+  ""unit"": ""million""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""received_cash_dividends_2011"",
+      ""value"": 78,
+      ""unit"": ""million"",
+      ""period"": ""2011"",
+      ""source"": ""text""
+    }
+  ]
+}",True,False,True,"[{""name"": ""received_cash_dividends_2011"", ""value"": 78, ""unit"": ""million"", ""period"": ""2011"", ""source"": ""text""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the amount of received cash dividends in the year 2011.,received_cash_dividends_2011,78,78,million,ok,78.0,False,,,0,False,78,True,False,False,True,,,,False,False,,,0,False,False,1696,114,1810,8.136504200010677,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True
+E4_extractor_calc_sem_pot,98,what is the percent change?,-0.17266,-17.4,False,False,"{
+  ""reasoning_summary"": ""The question is asking for the percentage change in the level 3 balance from the start to the end of 2018."",
+  ""operation"": ""((278.0 - 230.0) / 278.0) * 100"",
+  ""expression"": ""-17.4"",
+  ""unit"": ""%""
+}",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""percent_change"",
+      ""value"": -17.4,
+      ""unit"": ""%"",
+      ""period"": ""2018"",
+      ""source"": ""history""
+    }
+  ]
+}",True,False,True,"[{""name"": ""percent_change"", ""value"": -17.4, ""unit"": ""%"", ""period"": ""2018"", ""source"": ""history""}]",1,True,,False,,,True,False,True,True,True,The question is asking for the percentage change in the level 3 balance from the start to the end of 2018.,((278.0 - 230.0) / 278.0) * 100,-17.4,-17.4,%,ok,-17.4,False,,,0,False,-17.4,False,False,False,False,,,,False,False,,,0,False,False,1378,128,1506,8.369395899993833,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",True,True
+E4_extractor_calc_sem_pot,99,what was the balance of total ishares in 2013?,914372.0,914372.0,True,True,"{
+  ""reasoning_summary"": ""The question is asking for the balance of total iShares in 2013."",
+  ""operation"": ""total ishares 2013"",
+  ""expression"": ""914372"",
+  ""unit"": ""($)""",calculadora,False,"{
+  ""evidence"": [
+    {
+      ""name"": ""total ishares 2013"",
+      ""value"": 914372,
+      ""unit"": ""$"",
+      ""period"": ""2013"",
+      ""source"": ""table""
+    }
+  ]
+}",True,False,True,"[{""name"": ""total ishares 2013"", ""value"": 914372, ""unit"": ""$"", ""period"": ""2013"", ""source"": ""table""}]",1,True,,False,,,True,True,False,True,False,The question is asking for the balance of total iShares in 2013.,total ishares 2013,914372,914372,($),ok,914372.0,False,,,0,False,914372,True,False,False,True,,,,False,False,,,0,False,False,2091,110,2201,8.31989079999039,2,"{""Extractor"": 1, ""Expression_Planner"": 1}",False,True

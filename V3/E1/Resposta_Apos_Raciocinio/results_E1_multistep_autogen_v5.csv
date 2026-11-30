@@ -1,0 +1,1274 @@
+experiment,question_id,question,ground_truth,prediction,correct_exato,correct,answer_extraction,parse_error,json_valid,json_puro,answer_float_puro,formato_conforme,answer_raw,evidence,operation,reasoning_summary,calculation,calc_result,answer_apos_calculation,answer_consistente_calc,correct_calc_result,unit_declared,raw_response,prompt_tokens,completion_tokens,total_tokens,latency_seconds,llm_calls,is_percent_question,correct_escala_pct
+E1_multistep_v5_reasoning_first,0,"what was the total balance of letters of credit outstanding for the years of 2006 and 2007, combined?",93.4,93.4,True,True,json,False,True,True,True,True,93.4,"[""Letters of credit outstanding at December 31, 2007: $41 million"", ""Letters of credit outstanding at December 31, 2006: $52.4 million""]","Total balance of letters of credit outstanding = Letters of credit outstanding at December 31, 2007 + Letters of credit outstanding at December 31, 2006","The question is asking for the total balance of letters of credit outstanding for the years 2006 and 2007, combined.",$41 million + $52.4 million = $93.4 million,93.4,True,True,True,million,"{
+  ""evidence"": [
+    ""Letters of credit outstanding at December 31, 2007: $41 million"",
+    ""Letters of credit outstanding at December 31, 2006: $52.4 million""
+  ],
+  ""reasoning_summary"": ""The question is asking for the total balance of letters of credit outstanding for the years 2006 and 2007, combined."",
+  ""operation"": ""Total balance of letters of credit outstanding = Letters of credit outstanding at December 31, 2007 + Letters of credit outstanding at December 31, 2006"",
+  ""calculation"": ""$41 million + $52.4 million = $93.4 million"",
+  ""answer"": 93.4,
+  ""unit"": ""million""
+}",1397,160,1557,28.84874519999721,1,False,True
+E1_multistep_v5_reasoning_first,1,what was the state street corporation value in 2013?,198.0,198.0,True,True,fallback_ultimo_numero_nao_ano,False,False,False,False,False,,,,,,,False,False,False,,"{
+  ""evidence"": [
+    ""State Street Corporation: $100: 2008"",
+    ""State Street Corporation: $111: 2009"",
+    ""State Street Corporation: $118: 2010"",
+    ""State Street Corporation: $105: 2011"",
+    ""State Street Corporation: $125: 2012"",
+    ""State Street Corporation: $198: 2013""
+  ],
+  ""reasoning_summary"": ""What was the value of State Street Corporation in 2013?"",
+  ""operation"": ""State Street Corporation value in 2013"",
+  ""calculation"": ""$198 = $198"",
+  ""answer"": 198.0,
+  ""unit"": ""$""",884,148,1032,6.173353999998653,1,False,True
+E1_multistep_v5_reasoning_first,2,what were the total number of shares purchased?,4823020.0,4823020.0,True,True,json,False,True,True,True,True,4823020.0,"[""Total number of shares (or units) purchased: 4823020"", ""Average price paid per share (or unit): $ 22.87"", ""Total number of shares (or units) purchased as part of publicly announced plans or programs: 4810918""]",Total number of shares (or units) purchased,What were the total number of shares purchased?,4823020 = 4823020,4823020,True,True,True,shares,"{
+  ""evidence"": [
+    ""Total number of shares (or units) purchased: 4823020"",
+    ""Average price paid per share (or unit): $ 22.87"",
+    ""Total number of shares (or units) purchased as part of publicly announced plans or programs: 4810918""
+  ],
+  ""reasoning_summary"": ""What were the total number of shares purchased?"",
+  ""operation"": ""Total number of shares (or units) purchased"",
+  ""calculation"": ""4823020 = 4823020"",
+  ""answer"": 4823020.0,
+  ""unit"": ""shares""
+}",1172,134,1306,6.00921560000279,1,False,True
+E1_multistep_v5_reasoning_first,3,"for 2012, what was the percentage of the adjustments related to aoci for afs securities and defined benefit pension and opeb plans as part of the tier 1 common under basel i rules?",0.02905,2.9,False,False,json,False,True,True,True,True,2.9,"[""Tier 1 common under Basel I rules: $140342"", ""Adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans: 4077"", ""All other adjustments: -453"", ""Estimated Tier 1 common under Basel III rules: $143966"", ""Estimated risk-weighted assets under Basel III rules: $1647903"", ""Estimated Tier 1 common ratio under Basel III rules: 8.7%""]",((Adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans) / (Tier 1 common under Basel I rules)) * 100,What is the percentage of the adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans as part of the Tier 1 common under Basel I rules?,4077 / 140342 * 100 = 2.9%,2.9,True,True,False,%,"{
+  ""evidence"": [
+    ""Tier 1 common under Basel I rules: $140342"",
+    ""Adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans: 4077"",
+    ""All other adjustments: -453"",
+    ""Estimated Tier 1 common under Basel III rules: $143966"",
+    ""Estimated risk-weighted assets under Basel III rules: $1647903"",
+    ""Estimated Tier 1 common ratio under Basel III rules: 8.7%""
+  ],
+  ""reasoning_summary"": ""What is the percentage of the adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans as part of the Tier 1 common under Basel I rules?"",
+  ""operation"": ""((Adjustments related to AOCI for AFS securities and defined benefit pension and OPEB plans) / (Tier 1 common under Basel I rules)) * 100"",
+  ""calculation"": ""4077 / 140342 * 100 = 2.9%"",
+  ""answer"": 2.9,
+  ""unit"": ""%""
+}",2133,233,2366,9.197410200002196,1,True,True
+E1_multistep_v5_reasoning_first,4,"considering the amount of those 2003 earnings, what can be concluded to have been those operating earnings in 2002?",20452.85,25.62,False,False,json,False,True,True,True,True,25.62,"[""Operating earnings 2002: $0.80 billion"", ""Operating earnings 2003: $0.205 billion""]",((2003 operating earnings) / (2002 operating earnings)) * 100,"To determine the percentage of 2002 earnings in relation to 2003 ones, we need to find the percentage growth of operating earnings from 2002 to 2003.",((0.205) / (0.80)) * 100 = 25.62,25.62,True,True,False,%,"{
+  ""evidence"": [
+    ""Operating earnings 2002: $0.80 billion"",
+    ""Operating earnings 2003: $0.205 billion""
+  ],
+  ""reasoning_summary"": ""To determine the percentage of 2002 earnings in relation to 2003 ones, we need to find the percentage growth of operating earnings from 2002 to 2003."",
+  ""operation"": ""((2003 operating earnings) / (2002 operating earnings)) * 100"",
+  ""calculation"": ""((0.205) / (0.80)) * 100 = 25.62"",
+  ""answer"": 25.62,
+  ""unit"": ""%""
+}",2034,145,2179,6.987563599999703,1,False,False
+E1_multistep_v5_reasoning_first,5,"and what is the weighted-average period over which this cost will be recognized, in years?",2.1,2.2,False,False,json,False,True,True,True,True,2.2,"[""Restricted stock and restricted stock units at beginning of year: 407,000"", ""Weighted average grant date fair value (per share): $9.84"", ""Granted: 607,000"", ""Weighted average grant date fair value (per share): $18.13"", ""Vested: -134,000"", ""Weighted average grant date fair value (per share): $10.88"", ""Forfeited: -9,000"", ""Weighted average grant date fair value (per share): $13.72"", ""Restricted stock and restricted stock units at end of year: 871,000"", ""Weighted average grant date fair value (per share): $15.76"", ""Remaining unrecognized compensation expense for outstanding restricted stock and restricted stock units: $7.1 million"", ""Weighted-average period over which this cost will be recognized: 2.2 years""]",Weighted-average period over which this cost will be recognized,"What is the weighted-average period over which the remaining unrecognized compensation expense for outstanding restricted stock and restricted stock units will be recognized, in years?",2.2 = 2.2,2.2,True,True,False,years,"{
+  ""evidence"": [
+    ""Restricted stock and restricted stock units at beginning of year: 407,000"", 
+    ""Weighted average grant date fair value (per share): $9.84"", 
+    ""Granted: 607,000"", 
+    ""Weighted average grant date fair value (per share): $18.13"", 
+    ""Vested: -134,000"", 
+    ""Weighted average grant date fair value (per share): $10.88"", 
+    ""Forfeited: -9,000"", 
+    ""Weighted average grant date fair value (per share): $13.72"", 
+    ""Restricted stock and restricted stock units at end of year: 871,000"", 
+    ""Weighted average grant date fair value (per share): $15.76"", 
+    ""Remaining unrecognized compensation expense for outstanding restricted stock and restricted stock units: $7.1 million"", 
+    ""Weighted-average period over which this cost will be recognized: 2.2 years""
+  ],
+  ""reasoning_summary"": ""What is the weighted-average period over which the remaining unrecognized compensation expense for outstanding restricted stock and restricted stock units will be recognized, in years?"",
+  ""operation"": ""Weighted-average period over which this cost will be recognized"",
+  ""calculation"": ""2.2 = 2.2"",
+  ""answer"": 2.2,
+  ""unit"": ""years""
+}",1557,302,1859,10.488807899993844,1,False,False
+E1_multistep_v5_reasoning_first,6,what is the value of operating leases over the total minimum payments?,0.68368,68.14,False,False,json,False,True,True,True,True,68.14,"[""Total minimum lease payments for operating leases: $3430"", ""Total minimum lease payments for capital leases: $1587"", ""Total minimum lease payments for operating and capital leases: $5017""]",($3430 / $5017) * 100,What is the value of operating leases over the total minimum payments?,($3430 / $5017) * 100 = 68.14,68.14,True,True,False,%,"{
+  ""evidence"": [
+    ""Total minimum lease payments for operating leases: $3430"",
+    ""Total minimum lease payments for capital leases: $1587"",
+    ""Total minimum lease payments for operating and capital leases: $5017""
+  ],
+  ""reasoning_summary"": ""What is the value of operating leases over the total minimum payments?"",
+  ""operation"": ""($3430 / $5017) * 100"",
+  ""calculation"": ""($3430 / $5017) * 100 = 68.14"",
+  ""answer"": 68.14,
+  ""unit"": ""%""
+}",1502,130,1632,6.3394733000022825,1,False,False
+E1_multistep_v5_reasoning_first,7,what was the value of pension plans for 2017?,3856.0,3856.0,True,True,json,False,True,True,True,True,3856.0,"[""Pension plan: $ 3856"", ""Pension plan: $ 3979 (2016)"", ""Pension plan: $ 2732 (2015)""]",Pension plan for 2017,What was the value of pension plans for 2017?,$ 3856 = $ 3856,3856,True,True,True,$,"{
+  ""evidence"": [
+    ""Pension plan: $ 3856"",
+    ""Pension plan: $ 3979 (2016)"",
+    ""Pension plan: $ 2732 (2015)""
+  ],
+  ""reasoning_summary"": ""What was the value of pension plans for 2017?"",
+  ""operation"": ""Pension plan for 2017"",
+  ""calculation"": ""$ 3856 = $ 3856"",
+  ""answer"": 3856.0,
+  ""unit"": ""$""
+}",1744,113,1857,5.874502799997572,1,False,True
+E1_multistep_v5_reasoning_first,8,what was the balance of total pci consumer loans in 2010?,19097.0,19097.0,True,True,json,False,True,True,True,True,19097.0,"[""Balance January 1, 2010: $25544"", ""Balance December 31, 2010: $19097""]","Balance December 31, 2010",What was the balance of total PCI consumer loans in 2010?,$19097 = 19097,19097,True,True,True,$,"{
+  ""evidence"": [
+    ""Balance January 1, 2010: $25544"",
+    ""Balance December 31, 2010: $19097""
+  ],
+  ""reasoning_summary"": ""What was the balance of total PCI consumer loans in 2010?"",
+  ""operation"": ""Balance December 31, 2010"",
+  ""calculation"": ""$19097 = 19097"",
+  ""answer"": 19097.0,
+  ""unit"": ""$""
+}",1166,105,1271,5.188503500001389,1,False,True
+E1_multistep_v5_reasoning_first,9,what percentage change does this represent?,1.78431,78.04,False,False,json,False,True,True,True,True,78.04,"[""Total Operating Expenses 2009: $ 1420"", ""Total Operating Expenses 2008: $ 510""]",((2009 Total Operating Expenses - 2008 Total Operating Expenses) / 2008 Total Operating Expenses) * 100,Calculate the percentage change in total operating expenses from 2008 to 2009.,((1420 - 510) / 510) * 100 = 78.04%,78.04,True,True,False,%,"{
+  ""evidence"": [
+    ""Total Operating Expenses 2009: $ 1420"",
+    ""Total Operating Expenses 2008: $ 510""
+  ],
+  ""reasoning_summary"": ""Calculate the percentage change in total operating expenses from 2008 to 2009."",
+  ""operation"": ""((2009 Total Operating Expenses - 2008 Total Operating Expenses) / 2008 Total Operating Expenses) * 100"",
+  ""calculation"": ""((1420 - 510) / 510) * 100 = 78.04%"",
+  ""answer"": 78.04,
+  ""unit"": ""%""
+}",1427,134,1561,6.2150942999942345,1,True,False
+E1_multistep_v5_reasoning_first,10,"and what was that percentage representation in the previous year, in 2011?",0.52288,2.0,False,False,json,False,True,True,True,True,2.0,"[""Net revenues in equities: $ 8.26 billion for 2011"", ""Net revenues in securities services: ..."", ""Net gain attributable to the impact of changes in our own credit spreads on borrowings: $ 596 million for 2011"", ""Operating expenses: $ 12.84 billion for 2011"", ""Pre-tax earnings: $ 4.44 billion in 2011"", ""Net revenues in investing & lending: $ 5.89 billion and $ 2.14 billion for 2012 and 2011, respectively"", ""Operating expenses: $ 2.67 billion for 2012"", ""Pre-tax earnings: $ 3.23 billion in 2012"", ""Equity securities (excluding icbc): $ 2392 for 2011""]",((2011 net revenues in equities - 2010 net revenues in equities) / 2010 net revenues in equities) * 100,"What was the percentage representation in the previous year, in 2011?",((8.26 - ?) / ?) * 100 = ?,,True,False,False,%,"{
+  ""evidence"": [
+    ""Net revenues in equities: $ 8.26 billion for 2011"",
+    ""Net revenues in securities services: ..."",
+    ""Net gain attributable to the impact of changes in our own credit spreads on borrowings: $ 596 million for 2011"",
+    ""Operating expenses: $ 12.84 billion for 2011"",
+    ""Pre-tax earnings: $ 4.44 billion in 2011"",
+    ""Net revenues in investing & lending: $ 5.89 billion and $ 2.14 billion for 2012 and 2011, respectively"",
+    ""Operating expenses: $ 2.67 billion for 2012"",
+    ""Pre-tax earnings: $ 3.23 billion in 2012"",
+    ""Equity securities (excluding icbc): $ 2392 for 2011""
+  ],
+  ""reasoning_summary"": ""What was the percentage representation in the previous year, in 2011?"",
+  ""operation"": ""((2011 net revenues in equities - 2010 net revenues in equities) / 2010 net revenues in equities) * 100"",
+  ""calculation"": ""((8.26 - ?) / ?) * 100 = ?"",
+  ""answer"": 2.0,
+  ""unit"": ""%""
+}",1642,282,1924,9.897191000003659,1,True,False
+E1_multistep_v5_reasoning_first,11,what is the value of the investment in 2014?,144.0,215.0,False,False,json,False,True,True,True,True,215.0,"[""December 31, 2012: $100"", ""December 31, 2014: $215""]",Value in 2014,What is the value of the investment in 2014?,Value in 2014 = $215,215,True,True,False,$,"{
+  ""evidence"": [
+    ""December 31, 2012: $100"",
+    ""December 31, 2014: $215""
+  ],
+  ""reasoning_summary"": ""What is the value of the investment in 2014?"",
+  ""operation"": ""Value in 2014"",
+  ""calculation"": ""Value in 2014 = $215"",
+  ""answer"": 215.0,
+  ""unit"": ""$""
+}",819,97,916,5.111792600000626,1,False,False
+E1_multistep_v5_reasoning_first,12,what was the portion of non-cash items out of the total cash from operations in 2018?,0.12176,12.133,False,False,json,False,True,True,True,True,12.133,"[""2018: 2357"", ""2018: 287"", ""2017: 2227"", ""2017: 1397"", ""2016: 1619"", ""2016: 514""]",((non-cash items) / (cash from operations)) * 100,What is the portion of non-cash items out of the total cash from operations in 2018?,((287) / (2357)) * 100 = 12.133,12.133,True,True,False,%,"{
+  ""evidence"": [
+    ""2018: 2357"", 
+    ""2018: 287"", 
+    ""2017: 2227"", 
+    ""2017: 1397"", 
+    ""2016: 1619"", 
+    ""2016: 514""
+  ],
+  ""reasoning_summary"": ""What is the portion of non-cash items out of the total cash from operations in 2018?"",
+  ""operation"": ""((non-cash items) / (cash from operations)) * 100"",
+  ""calculation"": ""((287) / (2357)) * 100 = 12.133"",
+  ""answer"": 12.133,
+  ""unit"": ""%""
+}",1487,155,1642,6.761878199999046,1,True,True
+E1_multistep_v5_reasoning_first,13,what about the ending accrued warranty and related costs	in 2007?,230.0,96.0,False,False,json,False,True,True,True,True,96.0,"[""2005: $105"", ""2006: $188"", ""2007: $284""]",($284 - $188) + ($188 - $105),The question is asking for the change in accrued warranties and related costs from 2005 to 2007.,$96 = 96.0,96.0,True,True,False,$,"{
+  ""evidence"": [
+    ""2005: $105"", 
+    ""2006: $188"", 
+    ""2007: $284""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in accrued warranties and related costs from 2005 to 2007."",
+  ""operation"": ""($284 - $188) + ($188 - $105)"",
+  ""calculation"": ""$96 = 96.0"",
+  ""answer"": 96.0,
+  ""unit"": ""$""
+}",1374,112,1486,5.656894900006591,1,False,False
+E1_multistep_v5_reasoning_first,14,what is the difference between 100% and that increase?,99.77,0.23,False,False,json,False,True,True,True,True,0.23,"[""Operating Earnings 2002: $ 205 million"", ""Operating Earnings 2003: $ 205 million""]",Operating Earnings 2003 - Operating Earnings 2002,The question is asking for the percentage increase in operating earnings from 2002 to 2003.,205 - 205 = 0,0,True,False,False,%,"{
+  ""evidence"": [
+    ""Operating Earnings 2002: $ 205 million"",
+    ""Operating Earnings 2003: $ 205 million""
+  ],
+  ""reasoning_summary"": ""The question is asking for the percentage increase in operating earnings from 2002 to 2003."",
+  ""operation"": ""Operating Earnings 2003 - Operating Earnings 2002"",
+  ""calculation"": ""205 - 205 = 0"",
+  ""answer"": 0.23,
+  ""unit"": ""%""
+}",1992,114,2106,6.287557700001344,1,True,False
+E1_multistep_v5_reasoning_first,15,and the specific value for 2008 again?,36836.0,36836.0,True,True,json,False,True,True,True,True,36836.0,"[""shares of common stock issued under the espp at a weighted-average price of $ 12.78 , $ 20.97 and $ 37.25 during 2009 , 2008 and 2007 , respectively: 65005 , 36836 and 20759"", ""total compensation expenses recognized for employee stock-based compensation for the year ended december 31 , 2008 was $ 5.7 million"", ""expected stock price volatility for 2008: 31.4%"", ""risk-free interest rate for 2008: 2.8%"", ""expected option life for 2008: 5 years""]",36836,the specific value for 2008 again,36836 = 36836,36836,True,True,True,shares,"{
+  ""evidence"": [
+    ""shares of common stock issued under the espp at a weighted-average price of $ 12.78 , $ 20.97 and $ 37.25 during 2009 , 2008 and 2007 , respectively: 65005 , 36836 and 20759"",
+    ""total compensation expenses recognized for employee stock-based compensation for the year ended december 31 , 2008 was $ 5.7 million"",
+    ""expected stock price volatility for 2008: 31.4%"",
+    ""risk-free interest rate for 2008: 2.8%"",
+    ""expected option life for 2008: 5 years""
+  ],
+  ""reasoning_summary"": ""the specific value for 2008 again"",
+  ""operation"": ""36836"",
+  ""calculation"": ""36836 = 36836"",
+  ""answer"": 36836.0,
+  ""unit"": ""shares""
+}",1761,202,1963,8.116917999999714,1,False,True
+E1_multistep_v5_reasoning_first,16,"what percentage, then, of the liquidity did that amount represent?",0.36931,36.93,False,False,json,False,True,True,True,True,36.93,"[""December 31, 2017: 10831"", ""December 31, 2016: 10038"", ""December 31, 2017: 4000"", ""December 31, 2016: 4000""]",((4000 / 10831) * 100)%,What percentage of the liquidity did the amount 4000 represent?,((4000 / 10831) * 100)% = 36.93%,36.93,True,True,False,%,"{
+  ""evidence"": [
+    ""December 31, 2017: 10831"",
+    ""December 31, 2016: 10038"",
+    ""December 31, 2017: 4000"",
+    ""December 31, 2016: 4000""
+  ],
+  ""reasoning_summary"": ""What percentage of the liquidity did the amount 4000 represent?"",
+  ""operation"": ""((4000 / 10831) * 100)%"",
+  ""calculation"": ""((4000 / 10831) * 100)% = 36.93%"",
+  ""answer"": 36.93,
+  ""unit"": ""%""
+}",1984,144,2128,6.951777599999332,1,True,True
+E1_multistep_v5_reasoning_first,17,what was the 2008 value?,1.74,319.5,False,False,json,False,True,True,True,True,319.5,"[""2008: $ 319.5"", ""2009: $ 387.9"", ""2010: $ 468.0""]",2008 value,What was the 2008 value?,=$ 319.5,319.5,True,True,False,$,"{
+  ""evidence"": [
+    ""2008: $ 319.5"",
+    ""2009: $ 387.9"",
+    ""2010: $ 468.0""
+  ],
+  ""reasoning_summary"": ""What was the 2008 value?"",
+  ""operation"": ""2008 value"",
+  ""calculation"": ""=$ 319.5"",
+  ""answer"": 319.5,
+  ""unit"": ""$""
+}",1761,95,1856,5.53791800000181,1,False,False
+E1_multistep_v5_reasoning_first,18,what was the value at the start of the year?,395.0,395.0,True,True,json,False,True,True,True,True,395.0,"[""beginning of year: 395"", ""end of year: 571""]",beginning of year,what was the value at the start of the year?,395 = 395,395,True,True,True,mmboe,"{
+  ""evidence"": [
+    ""beginning of year: 395"",
+    ""end of year: 571""
+  ],
+  ""reasoning_summary"": ""what was the value at the start of the year?"",
+  ""operation"": ""beginning of year"",
+  ""calculation"": ""395 = 395"",
+  ""answer"": 395.0,
+  ""unit"": ""mmboe""
+}",1609,87,1696,5.245514499998535,1,False,True
+E1_multistep_v5_reasoning_first,19,"and what was the total of benefits obligations in 2018, also in millions?",31.0,162.0,False,False,json,False,True,True,True,True,162.0,"[""2018: 162"", ""2019: 27""]",2018 benefits obligations,"What was the total of benefits obligations in 2018, also in millions?",162 = 162,162,True,True,False,millions,"{
+  ""evidence"": [
+    ""2018: 162"",
+    ""2019: 27""
+  ],
+  ""reasoning_summary"": ""What was the total of benefits obligations in 2018, also in millions?"",
+  ""operation"": ""2018 benefits obligations"",
+  ""calculation"": ""162 = 162"",
+  ""answer"": 162.0,
+  ""unit"": ""millions""
+}",1547,88,1635,5.2079911999971955,1,False,False
+E1_multistep_v5_reasoning_first,20,"how much, then, does that change represent in relation to this 2005 rental income, in percentage?",0.40678,40.68,False,False,json,False,True,True,True,True,40.68,"[""Rental income 2005: $59.0"", ""Rental income 2006: $83.0""]",((2006 rental income - 2005 rental income) / 2005 rental income) * 100,The question is asking for the percentage change in rental income from 2005 to 2006.,((83 - 59) / 59) * 100 = 40.68,40.68,True,True,False,%,"{
+  ""evidence"": [
+    ""Rental income 2005: $59.0"",
+    ""Rental income 2006: $83.0""
+  ],
+  ""reasoning_summary"": ""The question is asking for the percentage change in rental income from 2005 to 2006."",
+  ""operation"": ""((2006 rental income - 2005 rental income) / 2005 rental income) * 100"",
+  ""calculation"": ""((83 - 59) / 59) * 100 = 40.68"",
+  ""answer"": 40.68,
+  ""unit"": ""%""
+}",1428,134,1562,6.173243400000501,1,True,True
+E1_multistep_v5_reasoning_first,21,"and what is, in millions, the average tax benefit between those three years?",26.0,26.0,True,True,json,False,True,True,True,True,26.0,"[""Tax benefit realized from option exercises under all incentive plans for 2014: $33 million"", ""Tax benefit realized from option exercises under all incentive plans for 2013: $31 million"", ""Tax benefit realized from option exercises under all incentive plans for 2012: $14 million""]",($33 million + $31 million + $14 million) / 3,"Calculate the average tax benefit between 2012, 2013, and 2014, in millions.",($33 million + $31 million + $14 million) / 3 = $26.0 million,26.0,True,True,True,millions,"{
+  ""evidence"": [
+    ""Tax benefit realized from option exercises under all incentive plans for 2014: $33 million"",
+    ""Tax benefit realized from option exercises under all incentive plans for 2013: $31 million"",
+    ""Tax benefit realized from option exercises under all incentive plans for 2012: $14 million""
+  ],
+  ""reasoning_summary"": ""Calculate the average tax benefit between 2012, 2013, and 2014, in millions."",
+  ""operation"": ""($33 million + $31 million + $14 million) / 3"",
+  ""calculation"": ""($33 million + $31 million + $14 million) / 3 = $26.0 million"",
+  ""answer"": 26.0,
+  ""unit"": ""millions""
+}",1765,169,1934,7.221958900001482,1,False,True
+E1_multistep_v5_reasoning_first,22,"what was the change in r&d expenses from the year of 2016 to 2017, in millions?",12.0,0.0,False,False,json,False,True,True,True,True,0.0,"[""Research and development expenditures: $201 million (2017), $189 million (2016), $191 million (2015)""]",($189 million) - ($191 million) = ?,"The question is asking for the change in R&D expenses from 2016 to 2017, in millions.",$10 million = $0,0,True,True,False,millions,"{
+  ""evidence"": [
+    ""Research and development expenditures: $201 million (2017), $189 million (2016), $191 million (2015)""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in R&D expenses from 2016 to 2017, in millions."",
+  ""operation"": ""($189 million) - ($191 million) = ?"",
+  ""calculation"": ""$10 million = $0"",
+  ""answer"": 0.0,
+  ""unit"": ""millions""
+}",1446,115,1561,5.84196510000038,1,False,False
+E1_multistep_v5_reasoning_first,23,what was the net change in revenues from 2003 to 2004?,-20.3,-20.3,True,True,json,False,True,True,True,True,-20.3,"[""2003 net revenue: $998.7"", ""2004 net revenue: $978.4""]",2004 net revenue - 2003 net revenue,Calculate the net change in revenues from 2003 to 2004,$978.4 - $998.7 = -$20.3,-20.3,True,True,True,million,"{
+  ""evidence"": [
+    ""2003 net revenue: $998.7"",
+    ""2004 net revenue: $978.4""
+  ],
+  ""reasoning_summary"": ""Calculate the net change in revenues from 2003 to 2004"",
+  ""operation"": ""2004 net revenue - 2003 net revenue"",
+  ""calculation"": ""$978.4 - $998.7 = -$20.3"",
+  ""answer"": -20.3,
+  ""unit"": ""million""
+}",1065,109,1174,5.345178200004739,1,False,True
+E1_multistep_v5_reasoning_first,24,and the percentage change of this value?,0.97734,-34.5,False,False,json,False,True,True,True,True,-34.5,"[""2001: $69.8"", ""2002: $35.3""]",2002 - (2001 + 2001 earnings),The question is asking for the difference in the fair value of the securities held in decommissioning trust funds and the amounts deposited plus the earnings on the deposits from 2001 to 2002 for Entergy Arkansas.,35.3 - (69.8 + 69.8) = -34.5,-34.5,True,True,False,Million,"{
+  ""evidence"": [
+    ""2001: $69.8"", 
+    ""2002: $35.3""
+  ],
+  ""reasoning_summary"": ""The question is asking for the difference in the fair value of the securities held in decommissioning trust funds and the amounts deposited plus the earnings on the deposits from 2001 to 2002 for Entergy Arkansas."",
+  ""operation"": ""2002 - (2001 + 2001 earnings)"",
+  ""calculation"": ""35.3 - (69.8 + 69.8) = -34.5"",
+  ""answer"": -34.5,
+  ""unit"": ""Million""
+}",1287,143,1430,6.354847800001153,1,True,False
+E1_multistep_v5_reasoning_first,25,what was the ccg operating income in 2016?,10646.0,10646.0,True,True,fallback_ultimo_numero_nao_ano,False,False,False,False,False,,,,,,,False,False,False,,"{
+  ""evidence"": [
+    ""2016 ccg operating income: $10646"",
+    ""lower ccg platform unit cost: $1250"",
+    ""lower ccg operating expense: $905"",
+    ""higher gross margin from ccg platform revenue: $625"",
+    ""higher factory start-up costs: -$645"",
+    ""other: $345"",
+    ""2015 ccg operating income: $8166"",
+    ""higher ccg platform unit costs: -$2060"",
+    ""lower gross margin from ccg platform revenue: -$1565"",
+    ""lower factory start-up costs: $435"",
+    ""lower production costs: $430"",
+    ""lower operating expense: $375"",
+    ""other: $224"",
+    ""2014 ccg operating income: $10327""
+  ],
+  ""reasoning_summary"": ""What was the CCG operating income in 2016?"",
+  ""operation"": ""CCG operating income"",
+  ""calculation"": ""$10646 = $10646"",
+  ""answer"": 10646.0,
+  ""unit"": ""$""",1319,227,1546,8.381986499996856,1,False,True
+E1_multistep_v5_reasoning_first,26,and what was the change in value of that stock considering the original amount invested in it in 2008?,227.11,348.58,False,False,json,False,True,True,True,True,348.58,"[""Original amount invested in 2008: $100"", ""Value of discb in 2008: $78.53"", ""Value of discb in 2012: $327.11""]",Original amount invested in 2008 - Value of discb in 2008 + Value of discb in 2012,The question is asking for the change in value of the stock considering the original amount invested in 2008.,$100 - $78.53 + $327.11 = $348.58,348.58,True,True,False,$,"{
+  ""evidence"": [
+    ""Original amount invested in 2008: $100"",
+    ""Value of discb in 2008: $78.53"",
+    ""Value of discb in 2012: $327.11""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in value of the stock considering the original amount invested in 2008."",
+  ""operation"": ""Original amount invested in 2008 - Value of discb in 2008 + Value of discb in 2012"",
+  ""calculation"": ""$100 - $78.53 + $327.11 = $348.58"",
+  ""answer"": 348.58,
+  ""unit"": ""$""
+}",1122,154,1276,6.636870700000145,1,False,False
+E1_multistep_v5_reasoning_first,27,what is the change in value of this investment?,67.45,67.45,True,True,json,False,True,True,True,True,67.45,"[""may 31 2003: $ 100.00"", ""may 31 2004: $ 137.75"", ""may 31 2005: $ 205.20"", ""may 31 2006: $ 276.37"", ""may 31 2007: $ 238.04"", ""may 31 2008: $ 281.27""]",2005 value - 2004 value,what is the change in value of this investment?,205.20 - 137.75 = 67.45,67.45,True,True,True,$,"{
+  ""evidence"": [
+    ""may 31 2003: $ 100.00"",
+    ""may 31 2004: $ 137.75"",
+    ""may 31 2005: $ 205.20"",
+    ""may 31 2006: $ 276.37"",
+    ""may 31 2007: $ 238.04"",
+    ""may 31 2008: $ 281.27""
+  ],
+  ""reasoning_summary"": ""what is the change in value of this investment?"",
+  ""operation"": ""2005 value - 2004 value"",
+  ""calculation"": ""205.20 - 137.75 = 67.45"",
+  ""answer"": 67.45,
+  ""unit"": ""$""
+}",1069,167,1236,6.680258899999899,1,False,True
+E1_multistep_v5_reasoning_first,28,what was the value of e*trade financial corp for year ended 12/07?,73.05,73.05,True,True,fallback_ultimo_numero_nao_ano,False,False,False,False,False,,,,,,,False,False,False,,"{
+  ""evidence"": [
+    ""e*trade financial corporation: 100.00: 12/02"", 
+    ""e*trade financial corporation: 260.29: 12/03"", 
+    ""e*trade financial corporation: 307.61: 12/04"", 
+    ""e*trade financial corporation: 429.22: 12/05"", 
+    ""e*trade financial corporation: 461.32: 12/06"", 
+    ""e*trade financial corporation: 73.05: 12/07"", 
+    ""s&p 500: 100.00: 12/02"", 
+    ""s&p 500: 128.68: 12/03"", 
+    ""s&p 500: 142.69: 12/04"", 
+    ""s&p 500: 149.70: 12/05"", 
+    ""s&p 500: 173.34: 12/06"", 
+    ""s&p 500: 182.87: 12/07"", 
+    ""s&p super cap diversified financials: 100.00: 12/02"", 
+    ""s&p super cap diversified financials: 139.29: 12/03"", 
+    ""s&p super cap diversified financials: 156.28: 12/04"", 
+    ""s&p super cap diversified financials: 170.89: 12/05"", 
+    ""s&p super cap diversified financials: 211.13: 12/06"", 
+    ""s&p super cap diversified financials: 176.62: 12/07""
+  ],
+  ""reasoning_summary"": ""What was the value of e*trade financial corp for year ended 12/07?"",
+  ""operation"": ""e*trade financial corporation: 12/07"",
+  ""calculation"": ""e*trade financial corporation: 73.05 = 73.05"",
+  ""answer"": 73.05,
+  ""unit"": ""value""",993,436,1429,13.095403799998167,1,False,True
+E1_multistep_v5_reasoning_first,29,what was the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05?,56.0,56.0,True,True,json,False,True,True,True,True,56.0,"[""Accrued trade and consumer promotion liability as of 5/28/06: $339 million"", ""Accrued trade and consumer promotion liability as of 5/29/05: $283 million""]",Accrued trade and consumer promotion liability as of 5/28/06 - Accrued trade and consumer promotion liability as of 5/29/05,What was the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05?,$339 million - $283 million = $56 million,56,True,True,True,million,"{
+  ""evidence"": [
+    ""Accrued trade and consumer promotion liability as of 5/28/06: $339 million"",
+    ""Accrued trade and consumer promotion liability as of 5/29/05: $283 million""
+  ],
+  ""reasoning_summary"": ""What was the difference in accrued trade and consumer promotion liability as of 5/28/06 and 5/29/05?"",
+  ""operation"": ""Accrued trade and consumer promotion liability as of 5/28/06 - Accrued trade and consumer promotion liability as of 5/29/05"",
+  ""calculation"": ""$339 million - $283 million = $56 million"",
+  ""answer"": 56.0,
+  ""unit"": ""million""
+}",1811,163,1974,7.219589399996039,1,False,True
+E1_multistep_v5_reasoning_first,30,"what was the tax benefit realized from option exercises under all incentive plans in 2014, in millions?",33.0,33.0,True,True,json,False,True,True,True,True,33.0,"[""Tax benefit realized from option exercises under all incentive plans in 2014: $33 million"", ""Tax benefit realized from option exercises under all incentive plans in 2013: $31 million"", ""Tax benefit realized from option exercises under all incentive plans in 2012: $14 million""]",Tax benefit realized from option exercises under all incentive plans in 2014,"What was the tax benefit realized from option exercises under all incentive plans in 2014, in millions?",The answer is $33 million,33,True,True,True,millions,"{
+  ""evidence"": [
+    ""Tax benefit realized from option exercises under all incentive plans in 2014: $33 million"",
+    ""Tax benefit realized from option exercises under all incentive plans in 2013: $31 million"",
+    ""Tax benefit realized from option exercises under all incentive plans in 2012: $14 million""
+  ],
+  ""reasoning_summary"": ""What was the tax benefit realized from option exercises under all incentive plans in 2014, in millions?"",
+  ""operation"": ""Tax benefit realized from option exercises under all incentive plans in 2014"",
+  ""calculation"": ""The answer is $33 million"",
+  ""answer"": 33.0,
+  ""unit"": ""millions""
+}",1627,152,1779,6.778520299994852,1,False,True
+E1_multistep_v5_reasoning_first,31,what is the percent change?,0.00689,68.75,False,False,json,False,True,True,True,True,68.75,"[""fiscal years ending march 31, 2019: $2078"", ""fiscal years ending march 31, 2020: $1888"", ""fiscal years ending march 31, 2021: $1901"", ""fiscal years ending march 31, 2022: $1408"", ""fiscal years ending march 31, 2023: $891"", ""thereafter: $1923"", ""total minimum lease payments: $10089""]",((2021 value - 2020 value) / 2020 value) * 100,Calculate the percent change in operating lease value from 2020 to 2021.,(1901 - 1888) / 1888 * 100 = 0.6875 * 100 = 68.75,68.75,True,True,False,%,"{
+  ""evidence"": [
+    ""fiscal years ending march 31, 2019: $2078"",
+    ""fiscal years ending march 31, 2020: $1888"",
+    ""fiscal years ending march 31, 2021: $1901"",
+    ""fiscal years ending march 31, 2022: $1408"",
+    ""fiscal years ending march 31, 2023: $891"",
+    ""thereafter: $1923"",
+    ""total minimum lease payments: $10089""
+  ],
+  ""reasoning_summary"": ""Calculate the percent change in operating lease value from 2020 to 2021."",
+  ""operation"": ""((2021 value - 2020 value) / 2020 value) * 100"",
+  ""calculation"": ""(1901 - 1888) / 1888 * 100 = 0.6875 * 100 = 68.75"",
+  ""answer"": 68.75,
+  ""unit"": ""%""
+}",1439,219,1658,8.411401799996383,1,True,False
+E1_multistep_v5_reasoning_first,32,and how much does that change represent in relation to this total?,0.13874,0.139,False,True,json,False,True,True,True,True,0.139,"[""Beginning of year: 627.0"", ""End of year: 728.0""]",((End of year) - (Beginning of year)) / (End of year),The question is asking how much the change in total undeveloped reserves from the beginning to the end of 2014 represents in relation to the total.,728.0 - 627.0 = 101.0 / 728.0 = 0.139,0.139,True,True,True,Ratio,"{
+  ""evidence"": [
+    ""Beginning of year: 627.0"",
+    ""End of year: 728.0""
+  ],
+  ""reasoning_summary"": ""The question is asking how much the change in total undeveloped reserves from the beginning to the end of 2014 represents in relation to the total."",
+  ""operation"": ""((End of year) - (Beginning of year)) / (End of year)"",
+  ""calculation"": ""728.0 - 627.0 = 101.0 / 728.0 = 0.139"",
+  ""answer"": 0.139,
+  ""unit"": ""Ratio""
+}",1763,139,1902,6.67169119999744,1,True,True
+E1_multistep_v5_reasoning_first,33,and what was it in 2009?,526.0,526.0,True,True,json,False,True,True,True,True,526.0,"[""as of december 31 2009: 526"", ""as of december 31 2010: 499""]",as of december 31 2009,What was the total of asbestos cases in 2009?,526 = 526,526,True,True,True,asbestos cases,"{
+  ""evidence"": [
+    ""as of december 31 2009: 526"",
+    ""as of december 31 2010: 499""
+  ],
+  ""reasoning_summary"": ""What was the total of asbestos cases in 2009?"",
+  ""operation"": ""as of december 31 2009"",
+  ""calculation"": ""526 = 526"",
+  ""answer"": 526.0,
+  ""unit"": ""asbestos cases""
+}",1407,101,1508,5.4276983000017935,1,False,True
+E1_multistep_v5_reasoning_first,34,and what was that dividend yield in 2017?,3.573,3.573,True,True,json,False,True,True,True,True,3.573,"[""2017: 3.573%"", ""2018: 3.884%""]",2017 dividend yield,What was the dividend yield in 2017?,3.573% = 3.573%,3.573,True,True,True,%,"{
+  ""evidence"": [
+    ""2017: 3.573%"",
+    ""2018: 3.884%""
+  ],
+  ""reasoning_summary"": ""What was the dividend yield in 2017?"",
+  ""operation"": ""2017 dividend yield"",
+  ""calculation"": ""3.573% = 3.573%"",
+  ""answer"": 3.573,
+  ""unit"": ""%""
+}",1752,89,1841,5.283288899998297,1,False,True
+E1_multistep_v5_reasoning_first,35,what is long term debt in 2012?,29.0,1859.0,False,False,json,False,True,True,True,True,1859.0,"[""As of December 31, 2011, total outstanding long-term debt was $ 1859 million"", ""Long-term debt: $ 1859"", ""Long-term debt: $ 1859"", ""Long-term debt: $ 1859""]",Long-term debt,What is the long-term debt in 2012?,1859 = 1859,1859,True,True,False,million,"{
+  ""evidence"": [
+    ""As of December 31, 2011, total outstanding long-term debt was $ 1859 million"",
+    ""Long-term debt: $ 1859"",
+    ""Long-term debt: $ 1859"",
+    ""Long-term debt: $ 1859""
+  ],
+  ""reasoning_summary"": ""What is the long-term debt in 2012?"",
+  ""operation"": ""Long-term debt"",
+  ""calculation"": ""1859 = 1859"",
+  ""answer"": 1859.0,
+  ""unit"": ""million""
+}",1687,125,1812,6.207410899995011,1,False,False
+E1_multistep_v5_reasoning_first,36,"in that same period, what was the change in the total of current liabilities?",-42.8,-42.8,True,True,json,False,True,True,True,True,-42.8,"[""2006: $431.2 million"", ""2007: $548.2 million""]",total current liabilities 2007 - total current liabilities 2006,The question is asking for the change in the total of current liabilities from 2006 to 2007.,$639.2 - $682.0 = -$42.8,-42.8,True,True,True,million,"{
+  ""evidence"": [
+    ""2006: $431.2 million"", 
+    ""2007: $548.2 million""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in the total of current liabilities from 2006 to 2007."",
+  ""operation"": ""total current liabilities 2007 - total current liabilities 2006"",
+  ""calculation"": ""$639.2 - $682.0 = -$42.8"",
+  ""answer"": -42.8,
+  ""unit"": ""million""
+}",1628,118,1746,5.932559900000342,1,False,True
+E1_multistep_v5_reasoning_first,37,how many years are between 2023 and 2008?,15.0,15.0,True,True,json,False,True,True,True,True,15.0,"[""2023: -"", ""2008: -"", ""2028: -""]",2023 - 2008 = ?,The question is asking how many years are between 2023 and 2008.,2023 - 2008 = 15,15,True,True,True,years,"{
+  ""evidence"": [
+    ""2023: -"",
+    ""2008: -"",
+    ""2028: -""
+  ],
+  ""reasoning_summary"": ""The question is asking how many years are between 2023 and 2008."",
+  ""operation"": ""2023 - 2008 = ?"",
+  ""calculation"": ""2023 - 2008 = 15"",
+  ""answer"": 15.0,
+  ""unit"": ""years""
+}",1524,102,1626,5.520907600002829,1,False,True
+E1_multistep_v5_reasoning_first,38,what is the sum of cash provided by operating activities and used by investing activities in 2008?,1184.0,1184.0,True,True,json,False,True,True,True,True,1184.0,"[""Cash provided by operating activities (2008): $1762 million"", ""Cash used by investing activities (2008): -$578 million""]",Cash provided by operating activities + Cash used by investing activities,What is the sum of cash provided by operating activities and used by investing activities in 2008?,$1762 - $578 = $1184,1184,True,True,True,million,"{
+  ""evidence"": [
+    ""Cash provided by operating activities (2008): $1762 million"",
+    ""Cash used by investing activities (2008): -$578 million""
+  ],
+  ""reasoning_summary"": ""What is the sum of cash provided by operating activities and used by investing activities in 2008?"",
+  ""operation"": ""Cash provided by operating activities + Cash used by investing activities"",
+  ""calculation"": ""$1762 - $578 = $1184"",
+  ""answer"": 1184.0,
+  ""unit"": ""million""
+}",1395,119,1514,5.847291400001268,1,False,True
+E1_multistep_v5_reasoning_first,39,what was the variation in the value of the fidelity national information services inc . from 2007 to 2012?,57.38,57.38,True,True,json,False,True,True,True,True,57.38,"[""2007: 100.00"", ""2008: 70.08"", ""2009: 101.93"", ""2010: 120.01"", ""2011: 117.34"", ""2012: 157.38""]",2012 value - 2007 value,The question is asking for the variation in the value of Fidelity National Information Services Inc. from 2007 to 2012.,157.38 - 100.00 = 57.38,57.38,True,True,True,percentage,"{
+  ""evidence"": [
+    ""2007: 100.00"",
+    ""2008: 70.08"",
+    ""2009: 101.93"",
+    ""2010: 120.01"",
+    ""2011: 117.34"",
+    ""2012: 157.38""
+  ],
+  ""reasoning_summary"": ""The question is asking for the variation in the value of Fidelity National Information Services Inc. from 2007 to 2012."",
+  ""operation"": ""2012 value - 2007 value"",
+  ""calculation"": ""157.38 - 100.00 = 57.38"",
+  ""answer"": 57.38,
+  ""unit"": ""percentage""
+}",935,155,1090,6.319506599997112,1,False,True
+E1_multistep_v5_reasoning_first,40,what is the total value of proceeds from the issuance of employee options during february 2004?,11556103.23,11.734313,False,False,json,False,True,True,True,True,11.734313,"[""February 2004: 1032717 options with an exercise price of $11.19 per share"", ""Fair market value of the class a common stock on the date of grant: $11.19 per share""]",1032717 options * $11.19 per share,Calculate the total value of proceeds from the issuance of employee options during February 2004.,"1032717 options * $11.19 per share = $11,734,313.03",11734313.03,True,False,False,million USD,"{
+  ""evidence"": [
+    ""February 2004: 1032717 options with an exercise price of $11.19 per share"",
+    ""Fair market value of the class a common stock on the date of grant: $11.19 per share""
+  ],
+  ""reasoning_summary"": ""Calculate the total value of proceeds from the issuance of employee options during February 2004."",
+  ""operation"": ""1032717 options * $11.19 per share"",
+  ""calculation"": ""1032717 options * $11.19 per share = $11,734,313.03"",
+  ""answer"": 11.734313,
+  ""unit"": ""million USD""
+}",1750,146,1896,6.682722199999262,1,False,False
+E1_multistep_v5_reasoning_first,41,what was the difference in the price of apple inc. between 9/30/12 and 9/30/07?,337.0,337.0,True,True,fallback_ultimo_numero_nao_ano,False,False,False,False,False,,,,,,,False,False,False,,"{
+  ""evidence"": [
+    ""September 30, 2007: $100"",
+    ""September 30, 2008: $74"",
+    ""September 30, 2009: $121"",
+    ""September 30, 2010: $185"",
+    ""September 30, 2011: $248"",
+    ""September 30, 2012: $437""
+  ],
+  ""reasoning_summary"": ""What was the difference in the price of Apple Inc. between 9/30/12 and 9/30/07?"",
+  ""operation"": ""September 30, 2012 price - September 30, 2007 price"",
+  ""calculation"": ""$437 - $100 = $337"",
+  ""answer"": 337.0,
+  ""unit"": ""$""",1045,173,1218,6.924347100000887,1,False,True
+E1_multistep_v5_reasoning_first,42,"what is the balance in the warranty reserves as of december 31, 2009?",604.0,604.0,True,True,json,False,True,True,True,True,604.0,"[""Balance as of January 1, 2008: $580"", ""Warranty expense: $3681"", ""Warranty claims: -$3721 (3721)"", ""Balance as of December 31, 2008: $540"", ""Warranty expense: $5033"", ""Warranty claims: -$4969 (4969)"", ""Balance as of December 31, 2009: $604""]","Balance as of December 31, 2009","The question is asking for the balance in the warranty reserves as of December 31, 2009.",$604 = $604,604,True,True,True,$,"{
+  ""evidence"": [
+    ""Balance as of January 1, 2008: $580"",
+    ""Warranty expense: $3681"",
+    ""Warranty claims: -$3721 (3721)"",
+    ""Balance as of December 31, 2008: $540"",
+    ""Warranty expense: $5033"",
+    ""Warranty claims: -$4969 (4969)"",
+    ""Balance as of December 31, 2009: $604""
+  ],
+  ""reasoning_summary"": ""The question is asking for the balance in the warranty reserves as of December 31, 2009."",
+  ""operation"": ""Balance as of December 31, 2009"",
+  ""calculation"": ""$604 = $604"",
+  ""answer"": 604.0,
+  ""unit"": ""$""
+}",1292,175,1467,7.227920200006338,1,False,True
+E1_multistep_v5_reasoning_first,43,"what is the ratio of the value of freight revenue from the automotive group, 2012 to 2011?",1.19669,1.204,False,True,json,False,True,True,True,True,1.204,"[""Automotive Group, 2012: 1807"", ""Automotive Group, 2011: 1510""]",Automotive Group 2012 / Automotive Group 2011,What is the ratio of the value of freight revenue from the automotive group in 2012 to 2011?,1807 / 1510 = 1.204,1.204,True,True,True,ratio,"{
+  ""evidence"": [
+    ""Automotive Group, 2012: 1807"", 
+    ""Automotive Group, 2011: 1510""
+  ],
+  ""reasoning_summary"": ""What is the ratio of the value of freight revenue from the automotive group in 2012 to 2011?"",
+  ""operation"": ""Automotive Group 2012 / Automotive Group 2011"",
+  ""calculation"": ""1807 / 1510 = 1.204"",
+  ""answer"": 1.204,
+  ""unit"": ""ratio""
+}",1539,122,1661,6.012127999994846,1,True,True
+E1_multistep_v5_reasoning_first,44,what was the change in net revenue from 2006 to 2007?,20.8,20.8,True,True,json,False,True,True,True,True,20.8,"[""2006 net revenue: $466.1"", ""2007 net revenue: $486.9""]",2007 net revenue - 2006 net revenue,What was the change in net revenue from 2006 to 2007?,$486.9 - $466.1 = $20.8,20.8,True,True,True,million,"{
+  ""evidence"": [
+    ""2006 net revenue: $466.1"",
+    ""2007 net revenue: $486.9""
+  ],
+  ""reasoning_summary"": ""What was the change in net revenue from 2006 to 2007?"",
+  ""operation"": ""2007 net revenue - 2006 net revenue"",
+  ""calculation"": ""$486.9 - $466.1 = $20.8"",
+  ""answer"": 20.8,
+  ""unit"": ""million""
+}",1166,110,1276,5.627380899997661,1,False,True
+E1_multistep_v5_reasoning_first,45,what is the percent of shares not related to post-merger services?,0.15116,84.88,False,False,json,False,True,True,True,True,84.88,"[""Outstanding at January 1, 2011 (non-vested): 556186"", ""Granted: 354660"", ""Vesting and transfer of ownership to recipients: -136058"", ""Outstanding at December 31, 2011 (non-vested): 774788"", ""Fair value of performance share unit awards: $ 8.6 million"", ""Fair value of performance share unit awards related to post-merger services: $ 7.3 million""]",($7.3 million / $8.6 million) * 100,The question is asking for the percentage of shares not related to post-merger services.,($7.3 million / $8.6 million) * 100 = 84.88%,84.88,True,True,False,%,"{
+  ""evidence"": [
+    ""Outstanding at January 1, 2011 (non-vested): 556186"",
+    ""Granted: 354660"",
+    ""Vesting and transfer of ownership to recipients: -136058"",
+    ""Outstanding at December 31, 2011 (non-vested): 774788"",
+    ""Fair value of performance share unit awards: $ 8.6 million"",
+    ""Fair value of performance share unit awards related to post-merger services: $ 7.3 million""
+  ],
+  ""reasoning_summary"": ""The question is asking for the percentage of shares not related to post-merger services."",
+  ""operation"": ""($7.3 million / $8.6 million) * 100"",
+  ""calculation"": ""($7.3 million / $8.6 million) * 100 = 84.88%"",
+  ""answer"": 84.88,
+  ""unit"": ""%""
+}",1420,207,1627,8.042139199998928,1,True,False
+E1_multistep_v5_reasoning_first,46,so what was the percentage change during this time?,1.78431,179.61,False,False,json,False,True,True,True,True,179.61,"[""2009: 1420"", ""2008: 510"", ""2007: 1813""]",((2009 total operating expenses - 2008 total operating expenses) / 2008 total operating expenses) * 100,Calculate the percentage change in total operating expenses between 2008 and 2009.,910.0 / 510.0 * 100 = 179.61,179.61,True,True,False,%,"{
+  ""evidence"": [
+    ""2009: 1420"", 
+    ""2008: 510"", 
+    ""2007: 1813""
+  ],
+  ""reasoning_summary"": ""Calculate the percentage change in total operating expenses between 2008 and 2009."",
+  ""operation"": ""((2009 total operating expenses - 2008 total operating expenses) / 2008 total operating expenses) * 100"",
+  ""calculation"": ""910.0 / 510.0 * 100 = 179.61"",
+  ""answer"": 179.61,
+  ""unit"": ""%""
+}",1404,132,1536,6.157820899999933,1,True,True
+E1_multistep_v5_reasoning_first,47,what is that value less 1?,0.044,1127587.0,False,False,json,False,True,True,True,True,1127587.0,"[""balance, December 31, 2008: $846258"", ""additions during period 2014: 103698"", ""deductions during period 2014: -11869"", ""balance, December 31, 2009: 938087"", ""additions during period 2014: 108261"", ""deductions during period 2014: -11144"", ""balance, December 31, 2010: 1035204"", ""additions during period 2014: 114180"", ""deductions during period 2014: -21796"", ""balance, December 31, 2011: $1127588""]",Value - 1,What is the value less 1?,1127588 - 1 = 1127587,1127587,True,True,False,$,"{
+  ""evidence"": [
+    ""balance, December 31, 2008: $846258"",
+    ""additions during period 2014: 103698"",
+    ""deductions during period 2014: -11869"",
+    ""balance, December 31, 2009: 938087"",
+    ""additions during period 2014: 108261"",
+    ""deductions during period 2014: -11144"",
+    ""balance, December 31, 2010: 1035204"",
+    ""additions during period 2014: 114180"",
+    ""deductions during period 2014: -21796"",
+    ""balance, December 31, 2011: $1127588""
+  ],
+  ""reasoning_summary"": ""What is the value less 1?"",
+  ""operation"": ""Value - 1"",
+  ""calculation"": ""1127588 - 1 = 1127587"",
+  ""answer"": 1127587.0,
+  ""unit"": ""$""
+}",1270,221,1491,8.220232899999246,1,False,False
+E1_multistep_v5_reasoning_first,48,and what was that for the decrease in interest rates?,82.5,-91.3,False,False,json,False,True,True,True,True,-91.3,"[""as of december 31, 2018: -91.3"", ""as of december 31, 2017: -20.2""]",10% increase in interest rates,The question is asking about the impact to the fair market value of the 10% increase in interest rates in 2018.,10% increase in interest rates = -91.3,-91.3,True,True,False,million,"{
+  ""evidence"": [
+    ""as of december 31, 2018: -91.3"",
+    ""as of december 31, 2017: -20.2""
+  ],
+  ""reasoning_summary"": ""The question is asking about the impact to the fair market value of the 10% increase in interest rates in 2018."",
+  ""operation"": ""10% increase in interest rates"",
+  ""calculation"": ""10% increase in interest rates = -91.3"",
+  ""answer"": -91.3,
+  ""unit"": ""million""
+}",1448,124,1572,5.951588699994318,1,False,False
+E1_multistep_v5_reasoning_first,49,and what was it in 2007?,28.37,28.37,True,True,json,False,True,True,True,True,28.37,"[""commitment under the liquidity asset purchase agreements: $ 28.37 billion at december 31, 2007"", ""commitment under the standby letters of credit: $ 1.04 billion at december 31, 2007""]",commitment under the liquidity asset purchase agreements,What was the total conduit asset in 2007?,28.37 billion = 28.37 billion,28.37,True,True,True,billion,"{
+  ""evidence"": [
+    ""commitment under the liquidity asset purchase agreements: $ 28.37 billion at december 31, 2007"",
+    ""commitment under the standby letters of credit: $ 1.04 billion at december 31, 2007""
+  ],
+  ""reasoning_summary"": ""What was the total conduit asset in 2007?"",
+  ""operation"": ""commitment under the liquidity asset purchase agreements"",
+  ""calculation"": ""28.37 billion = 28.37 billion"",
+  ""answer"": 28.37,
+  ""unit"": ""billion""
+}",1753,129,1882,6.270139100000961,1,False,True
+E1_multistep_v5_reasoning_first,50,what was the difference in operating profit between 2011 and 2012?,92.0,92.0,True,True,json,False,True,True,True,True,92.0,"[""2011: $645"", ""2012: $737""]",2012 operating profit - 2011 operating profit,What was the difference in operating profit between 2011 and 2012?,$737 - $645 = $92,92,True,True,True,$,"{
+  ""evidence"": [
+    ""2011: $645"", 
+    ""2012: $737""
+  ],
+  ""reasoning_summary"": ""What was the difference in operating profit between 2011 and 2012?"",
+  ""operation"": ""2012 operating profit - 2011 operating profit"",
+  ""calculation"": ""$737 - $645 = $92"",
+  ""answer"": 92.0,
+  ""unit"": ""$""
+}",1577,96,1673,5.454911200002243,1,False,True
+E1_multistep_v5_reasoning_first,51,what was the change in value of the wti crude oil benchmark from 2009 to 2011?,33.02,33.02,True,True,json,False,True,True,True,True,33.02,"[""2009: $62.09"", ""2010: $79.61"", ""2011: $95.11""]",2011 WTI - 2009 WTI,What was the change in value of the WTI crude oil benchmark from 2009 to 2011?,95.11 - 62.09 = 33.02,33.02,True,True,True,USD per bbl,"{
+  ""evidence"": [
+    ""2009: $62.09"", 
+    ""2010: $79.61"", 
+    ""2011: $95.11""
+  ],
+  ""reasoning_summary"": ""What was the change in value of the WTI crude oil benchmark from 2009 to 2011?"",
+  ""operation"": ""2011 WTI - 2009 WTI"",
+  ""calculation"": ""95.11 - 62.09 = 33.02"",
+  ""answer"": 33.02,
+  ""unit"": ""USD per bbl""
+}",1639,127,1766,6.263430900005915,1,False,True
+E1_multistep_v5_reasoning_first,52,what about the total including 2007?,102964.0,75968.0,False,False,json,False,True,True,True,True,75968.0,"[""2009: $40627"", ""2008: $35341"", ""2007: $26996""]",2009 + 2008,What is the total contribution expense related to all of its defined contribution plans in 2009 and 2008?,$40627 + $35341 = $75968,75968,True,True,False,$,"{
+  ""evidence"": [
+    ""2009: $40627"", 
+    ""2008: $35341"", 
+    ""2007: $26996""
+  ],
+  ""reasoning_summary"": ""What is the total contribution expense related to all of its defined contribution plans in 2009 and 2008?"",
+  ""operation"": ""2009 + 2008"",
+  ""calculation"": ""$40627 + $35341 = $75968"",
+  ""answer"": 75968.0,
+  ""unit"": ""$""
+}",1037,115,1152,5.5194527999992715,1,False,False
+E1_multistep_v5_reasoning_first,53,what is the total of letters of credit outstanding for 2006 and 2007?,93.4,93.4,True,True,json,False,True,True,True,True,93.4,"[""Letters of credit outstanding at December 31, 2007: $41 million"", ""Letters of credit outstanding at December 31, 2006: $52.4 million""]",Total of letters of credit outstanding for 2006 and 2007,The question is asking for the total of letters of credit outstanding for 2006 and 2007.,41 + 52.4 = 93.4,93.4,True,True,True,Millions,"{
+  ""evidence"": [
+    ""Letters of credit outstanding at December 31, 2007: $41 million"",
+    ""Letters of credit outstanding at December 31, 2006: $52.4 million""
+  ],
+  ""reasoning_summary"": ""The question is asking for the total of letters of credit outstanding for 2006 and 2007."",
+  ""operation"": ""Total of letters of credit outstanding for 2006 and 2007"",
+  ""calculation"": ""41 + 52.4 = 93.4"",
+  ""answer"": 93.4,
+  ""unit"": ""Millions""
+}",1431,134,1565,6.213836399998399,1,False,True
+E1_multistep_v5_reasoning_first,54,what is the change in value of intrinsic value from 2016 to 2018?,-9.0,-1.0,False,False,json,False,True,True,True,True,-1.0,"[""2016: $18"", ""2017: $10"", ""2018: $9""]",($18 - $10) + ($10 - $9),The question is asking for the change in value of intrinsic value from 2016 to 2018.,($18 - $10) + ($10 - $9) = -$2 + $1 = -$1,-1,True,True,False,$,"{
+  ""evidence"": [""2016: $18"", ""2017: $10"", ""2018: $9""],
+  ""reasoning_summary"": ""The question is asking for the change in value of intrinsic value from 2016 to 2018."",
+  ""operation"": ""($18 - $10) + ($10 - $9)"",
+  ""calculation"": ""($18 - $10) + ($10 - $9) = -$2 + $1 = -$1"",
+  ""answer"": -1.0,
+  ""unit"": ""$""
+}",666,119,785,5.356457499998214,1,False,False
+E1_multistep_v5_reasoning_first,55,what is the average balance for these years?,8.5,-86.0,False,False,json,False,True,True,True,True,-86.0,"[""2013: $7034"", ""2014: $6169""]",2014 - 2013,Calculate the change in the balance of net total long-term debt from 2013 to 2014.,6169 - 7034 = -86.0,-86.0,True,True,False,Millions,"{
+  ""evidence"": [
+    ""2013: $7034"",
+    ""2014: $6169""
+  ],
+  ""reasoning_summary"": ""Calculate the change in the balance of net total long-term debt from 2013 to 2014."",
+  ""operation"": ""2014 - 2013"",
+  ""calculation"": ""6169 - 7034 = -86.0"",
+  ""answer"": -86.0,
+  ""unit"": ""Millions""
+}",1684,104,1788,5.650024300004588,1,False,False
+E1_multistep_v5_reasoning_first,56,what was the net change in value?,-963.0,-964.0,False,True,json,False,True,True,True,True,-964.0,"[""nonvested at december 31 2012: 4822"", ""granted: 1356"", ""vested: -2093"", ""forfeited: -226"", ""nonvested at december 31 2013: 3859""]",nonvested at december 31 2013 - nonvested at december 31 2012,The question is asking for the net change in value.,3859 - 4822 = -964,-964,True,True,True,thousands,"{
+  ""evidence"": [
+    ""nonvested at december 31 2012: 4822"", 
+    ""granted: 1356"", 
+    ""vested: -2093"", 
+    ""forfeited: -226"", 
+    ""nonvested at december 31 2013: 3859""
+  ],
+  ""reasoning_summary"": ""The question is asking for the net change in value."",
+  ""operation"": ""nonvested at december 31 2013 - nonvested at december 31 2012"",
+  ""calculation"": ""3859 - 4822 = -964"",
+  ""answer"": -964.0,
+  ""unit"": ""thousands""
+}",1654,154,1808,6.907732500003476,1,False,True
+E1_multistep_v5_reasoning_first,57,what return rate does this represent?,1.8581,185.81,False,False,json,False,True,True,True,True,185.81,"[""November 17, 2011: $100.00"", ""December 31, 2011: $100.98"", ""December 31, 2012: $179.33"", ""December 31, 2013: $285.81""]",((285.81 - 100.00) / 100.00) * 100,"The question is asking what return rate does this represent, likely referring to the increase in value of an investment in Delphi Automotive PLC from 2011 to 2013.",((285.81 - 100.00) / 100.00) * 100 = 185.81%,185.81,True,True,False,%,"{
+  ""evidence"": [
+    ""November 17, 2011: $100.00"",
+    ""December 31, 2011: $100.98"",
+    ""December 31, 2012: $179.33"",
+    ""December 31, 2013: $285.81""
+  ],
+  ""reasoning_summary"": ""The question is asking what return rate does this represent, likely referring to the increase in value of an investment in Delphi Automotive PLC from 2011 to 2013."",
+  ""operation"": ""((285.81 - 100.00) / 100.00) * 100"",
+  ""calculation"": ""((285.81 - 100.00) / 100.00) * 100 = 185.81%"",
+  ""answer"": 185.81,
+  ""unit"": ""%""
+}",1136,184,1320,7.192578299996967,1,True,True
+E1_multistep_v5_reasoning_first,58,"and only from 2011 to 2012, what was the change in the company 2019s cash, cash equivalents and marketable securities held by foreign subsidiaries?",28.3,28.3,True,True,json,False,True,True,True,True,28.3,"[""Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2011: $54.3 billion"", ""Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2012: $82.6 billion""]","Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2012 - Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2011","The question is asking for the change in the company's cash, cash equivalents and marketable securities held by foreign subsidiaries from 2011 to 2012.",$82.6 billion - $54.3 billion = $28.3 billion,28.3,True,True,True,billion,"{
+  ""evidence"": [
+    ""Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2011: $54.3 billion"",
+    ""Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2012: $82.6 billion""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in the company's cash, cash equivalents and marketable securities held by foreign subsidiaries from 2011 to 2012."",
+  ""operation"": ""Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2012 - Cash, Cash Equivalents and Marketable Securities (Foreign Subsidiaries) - 2011"",
+  ""calculation"": ""$82.6 billion - $54.3 billion = $28.3 billion"",
+  ""answer"": 28.3,
+  ""unit"": ""billion""
+}",1527,195,1722,7.688281599999755,1,False,True
+E1_multistep_v5_reasoning_first,59,how many shares were repurchased during 2017?,3.4,1.8,False,False,json,False,True,True,True,True,1.8,"[""Stock repurchase program: up to 40.0 million shares of our common stock, representing approximately 15% of our outstanding common stock as of July 1, 2015."", ""In fiscal 2017, we repurchased approximately 1.8 million shares of our common stock for an aggregate cost of $93.0 million.""]",1.8 million shares,The question is asking how many shares were repurchased during 2017.,1.8 million shares = 1.8 million shares,1.8,True,True,False,million shares,"{
+  ""evidence"": [
+    ""Stock repurchase program: up to 40.0 million shares of our common stock, representing approximately 15% of our outstanding common stock as of July 1, 2015."",
+    ""In fiscal 2017, we repurchased approximately 1.8 million shares of our common stock for an aggregate cost of $93.0 million.""
+  ],
+  ""reasoning_summary"": ""The question is asking how many shares were repurchased during 2017."",
+  ""operation"": ""1.8 million shares"",
+  ""calculation"": ""1.8 million shares = 1.8 million shares"",
+  ""answer"": 1.8,
+  ""unit"": ""million shares""
+}",2510,153,2663,7.479381800003466,1,False,False
+E1_multistep_v5_reasoning_first,60,what is the percent change times 100?,1.47092,1.471,False,True,json,False,True,True,True,True,1.471,"[""Balance as of December 31 2007: $441.9"", ""Balance as of December 31 2008: $430.9"", ""Balance as of December 31 2009: $435.4""]",((435.4 - 441.9) / 441.9) * 100,Calculate the percent change in the CMG balance from 2007 to 2009 and multiply by 100.,((435.4 - 441.9) / 441.9) * 100 = 1.471 = 1.471,1.471,True,True,True,%,"{
+  ""evidence"": [
+    ""Balance as of December 31 2007: $441.9"",
+    ""Balance as of December 31 2008: $430.9"",
+    ""Balance as of December 31 2009: $435.4""
+  ],
+  ""reasoning_summary"": ""Calculate the percent change in the CMG balance from 2007 to 2009 and multiply by 100."",
+  ""operation"": ""((435.4 - 441.9) / 441.9) * 100"",
+  ""calculation"": ""((435.4 - 441.9) / 441.9) * 100 = 1.471 = 1.471"",
+  ""answer"": 1.471,
+  ""unit"": ""%""
+}",1596,168,1764,7.274493999997503,1,True,True
+E1_multistep_v5_reasoning_first,61,and what is this representation as a portion of the 2009 total?,0.97656,1.5625,False,False,json,False,True,True,True,True,1.5625,"[""December 31, 2009: 1.6"", ""December 31, 2010: 2.5""]",2010 total / 2009 total,What is the representation of the 2010 total as a portion of the 2009 total?,2.5 / 1.6 = 1.5625,1.5625,True,True,False,portion,"{
+  ""evidence"": [
+    ""December 31, 2009: 1.6"", 
+    ""December 31, 2010: 2.5""
+  ],
+  ""reasoning_summary"": ""What is the representation of the 2010 total as a portion of the 2009 total?"",
+  ""operation"": ""2010 total / 2009 total"",
+  ""calculation"": ""2.5 / 1.6 = 1.5625"",
+  ""answer"": 1.5625,
+  ""unit"": ""portion""
+}",1347,121,1468,5.841351200004283,1,True,False
+E1_multistep_v5_reasoning_first,62,"and as of the last year of this period, what percentage of the aggregate borrowing capacity was set to expire in 2019?",0.32,47.43,False,False,json,False,True,True,True,True,47.43,"[""2017: 166137"", ""2016: 51232"", ""2015: 52742"", ""2014: 2218"", ""Credit facility: 150 million"", ""Credit facility expiration: August 2022"", ""Credit facility permits issuance of letters of credit against $5 million of the borrowing capacity"", ""Uncommitted letter of credit facility: $1 million"", ""Uncommitted letter of credit facility expiration: December 31, 2017"", ""Nuclear fuel company variable interest entity credit facility: $80 million"", ""Nuclear fuel company variable interest entity credit facility expiration: May 2019"", ""Short-term borrowing limits: $250 million"", ""Short-term borrowing limits expiration: October 2019"", ""Long-term securities issuances: amounts authorized by the APSC"", ""Long-term securities issuances expiration: December 2018""]",((Credit facility + Uncommitted letter of credit facility + Nuclear fuel company variable interest entity credit facility) - (2017 payables)) / (Credit facility) * 100,What percentage of the aggregate borrowing capacity was set to expire in 2019?,((150 million + 1 million + 80 million) - 166137) / 150 million * 100 = 47.43%,47.43,True,True,False,%,"{
+  ""evidence"": [
+    ""2017: 166137"",
+    ""2016: 51232"",
+    ""2015: 52742"",
+    ""2014: 2218"",
+    ""Credit facility: 150 million"",
+    ""Credit facility expiration: August 2022"",
+    ""Credit facility permits issuance of letters of credit against $5 million of the borrowing capacity"",
+    ""Uncommitted letter of credit facility: $1 million"",
+    ""Uncommitted letter of credit facility expiration: December 31, 2017"",
+    ""Nuclear fuel company variable interest entity credit facility: $80 million"",
+    ""Nuclear fuel company variable interest entity credit facility expiration: May 2019"",
+    ""Short-term borrowing limits: $250 million"",
+    ""Short-term borrowing limits expiration: October 2019"",
+    ""Long-term securities issuances: amounts authorized by the APSC"",
+    ""Long-term securities issuances expiration: December 2018""
+  ],
+  ""reasoning_summary"": ""What percentage of the aggregate borrowing capacity was set to expire in 2019?"",
+  ""operation"": ""((Credit facility + Uncommitted letter of credit facility + Nuclear fuel company variable interest entity credit facility) - (2017 payables)) / (Credit facility) * 100"",
+  ""calculation"": ""((150 million + 1 million + 80 million) - 166137) / 150 million * 100 = 47.43%"",
+  ""answer"": 47.43,
+  ""unit"": ""%""
+}",1619,319,1938,10.82054639999842,1,True,False
+E1_multistep_v5_reasoning_first,63,what was the 2006 value?,100.0,100.0,True,True,json,False,True,True,True,True,100.0,"[""2006: $100"", ""2010: $369""]",2006 value,what was the 2006 value?,2006 value = $100,100,True,True,True,$,"{
+  ""evidence"": [
+    ""2006: $100"",
+    ""2010: $369""
+  ],
+  ""reasoning_summary"": ""what was the 2006 value?"",
+  ""operation"": ""2006 value"",
+  ""calculation"": ""2006 value = $100"",
+  ""answer"": 100.0,
+  ""unit"": ""$""
+}",1055,79,1134,4.695072099995741,1,False,True
+E1_multistep_v5_reasoning_first,64,and how much was the total number of customers as a percentage of this total amount?,0.27052,120.2,False,False,json,False,True,True,True,True,120.2,"[""Total regulated businesses: $2674.3"", ""Estimated population served: 11.9"", ""Total number of customers: 3219192""]",((Total number of customers) / (Total regulated businesses)) * 100,Calculate the total number of customers as a percentage of the total amount,((3219192) / (2674.3)) * 100 = 120.2,120.2,True,True,False,%,"{
+  ""evidence"": [
+    ""Total regulated businesses: $2674.3"",
+    ""Estimated population served: 11.9"",
+    ""Total number of customers: 3219192""
+  ],
+  ""reasoning_summary"": ""Calculate the total number of customers as a percentage of the total amount"",
+  ""operation"": ""((Total number of customers) / (Total regulated businesses)) * 100"",
+  ""calculation"": ""((3219192) / (2674.3)) * 100 = 120.2"",
+  ""answer"": 120.2,
+  ""unit"": ""%""
+}",1916,130,2046,6.375602899999649,1,True,False
+E1_multistep_v5_reasoning_first,65,so what was the percentage change during this time?,0.21795,13.98,False,False,json,False,True,True,True,True,13.98,"[""2000: 1425"", ""2001: 1624""]",((2001 - 2000) / 2000) * 100,What was the percentage change in servicing fees between 2000 and 2001?,((1624 - 1425) / 1425) * 100 = 13.98,13.98,True,True,False,%,"{
+  ""evidence"": [
+    ""2000: 1425"",
+    ""2001: 1624""
+  ],
+  ""reasoning_summary"": ""What was the percentage change in servicing fees between 2000 and 2001?"",
+  ""operation"": ""((2001 - 2000) / 2000) * 100"",
+  ""calculation"": ""((1624 - 1425) / 1425) * 100 = 13.98"",
+  ""answer"": 13.98,
+  ""unit"": ""%""
+}",1473,118,1591,5.917600299995684,1,True,False
+E1_multistep_v5_reasoning_first,66,what is the net change?,95.6,95.6,True,True,json,False,True,True,True,True,95.6,"[""Balance as of December 31, 2007: $2789.7"", ""Current year acquisitions: 99.5"", ""Contingent and deferred payments for prior acquisitions: 28.9"", ""Other (primarily foreign currency translation): -128.1"", ""Balance as of December 31, 2008: $2790.0"", ""Current year acquisitions: 5.2"", ""Contingent and deferred payments for prior acquisitions: 14.2"", ""Other (primarily foreign currency translation): 76.2"", ""Balance as of December 31, 2009: $2885.6""]","Balance as of December 31, 2009 - Balance as of December 31, 2008",The question is asking for the net change in the balance of goodwill for integrated agency networks.,2885.6 - 2790.0 = 95.6,95.6,True,True,True,Millions,"{
+  ""evidence"": [
+    ""Balance as of December 31, 2007: $2789.7"",
+    ""Current year acquisitions: 99.5"",
+    ""Contingent and deferred payments for prior acquisitions: 28.9"",
+    ""Other (primarily foreign currency translation): -128.1"",
+    ""Balance as of December 31, 2008: $2790.0"",
+    ""Current year acquisitions: 5.2"",
+    ""Contingent and deferred payments for prior acquisitions: 14.2"",
+    ""Other (primarily foreign currency translation): 76.2"",
+    ""Balance as of December 31, 2009: $2885.6""
+  ],
+  ""reasoning_summary"": ""The question is asking for the net change in the balance of goodwill for integrated agency networks."",
+  ""operation"": ""Balance as of December 31, 2009 - Balance as of December 31, 2008"",
+  ""calculation"": ""2885.6 - 2790.0 = 95.6"",
+  ""answer"": 95.6,
+  ""unit"": ""Millions""
+}",1582,245,1827,9.126154799996584,1,False,True
+E1_multistep_v5_reasoning_first,67,so what was the percentage change during this time?,0.28148,28.15,False,False,json,False,True,True,True,True,28.15,"[""Inventory: 346.0: 9/29/07"", ""Inventory: 270.0: 9/30/06""]",((346.0 - 270.0) / 270.0) * 100,Calculate the percentage change in inventory value from 9/30/06 to 9/29/07,(76.0 / 270.0) * 100 = 28.15,28.15,True,True,False,%,"{
+  ""evidence"": [
+    ""Inventory: 346.0: 9/29/07"",
+    ""Inventory: 270.0: 9/30/06""
+  ],
+  ""reasoning_summary"": ""Calculate the percentage change in inventory value from 9/30/06 to 9/29/07"",
+  ""operation"": ""((346.0 - 270.0) / 270.0) * 100"",
+  ""calculation"": ""(76.0 / 270.0) * 100 = 28.15"",
+  ""answer"": 28.15,
+  ""unit"": ""%""
+}",1509,136,1645,6.300981299995328,1,True,True
+E1_multistep_v5_reasoning_first,68,what was the balance in 2005?,46.0,47.0,False,False,json,False,True,True,True,True,47.0,"[""September 24, 2005: $47"", ""September 30, 2006: $46"", ""September 29, 2007: $52""]",Beginning allowance balance in 2005,What was the balance in the allowance for doubtful accounts in 2005?,$47 = $47,47,True,True,False,$,"{
+  ""evidence"": [
+    ""September 24, 2005: $47"", 
+    ""September 30, 2006: $46"", 
+    ""September 29, 2007: $52""
+  ],
+  ""reasoning_summary"": ""What was the balance in the allowance for doubtful accounts in 2005?"",
+  ""operation"": ""Beginning allowance balance in 2005"",
+  ""calculation"": ""$47 = $47"",
+  ""answer"": 47.0,
+  ""unit"": ""$""
+}",1044,113,1157,5.67116939999687,1,False,False
+E1_multistep_v5_reasoning_first,69,"in the year of 2018, what was the total net cash used?",2054.0,-3110.1,False,False,json,False,True,True,True,True,-3110.1,"[""Net cash provided by operating activities: $2420.9"", ""Net cash used for operating activities: $-755.1"", ""Net cash used for investing activities: $-1298.9"", ""Net cash used for financing activities: $-755.1"", ""Net cash used: $-3110.1""]",Net cash used = Net cash used for operating activities + Net cash used for investing activities + Net cash used for financing activities,What was the total net cash used in the year of 2018?,-755.1 + (-1298.9) + (-755.1) = -3110.1,-3110.1,True,True,False,Millions,"{
+  ""evidence"": [
+    ""Net cash provided by operating activities: $2420.9"", 
+    ""Net cash used for operating activities: $-755.1"", 
+    ""Net cash used for investing activities: $-1298.9"", 
+    ""Net cash used for financing activities: $-755.1"", 
+    ""Net cash used: $-3110.1""
+  ],
+  ""reasoning_summary"": ""What was the total net cash used in the year of 2018?"",
+  ""operation"": ""Net cash used = Net cash used for operating activities + Net cash used for investing activities + Net cash used for financing activities"",
+  ""calculation"": ""-755.1 + (-1298.9) + (-755.1) = -3110.1"",
+  ""answer"": -3110.1,
+  ""unit"": ""Millions""
+}",1622,188,1810,7.586388899995654,1,False,False
+E1_multistep_v5_reasoning_first,70,what was the value in 2013?,5.27,5.27,True,True,json,False,True,True,True,True,5.27,"[""Weighted-average estimated fair values of stock options granted during the years ended December 31, 2014 and 2013 were $ 5.74 and $ 5.27 per option, respectively"", ""2014: $ 5.74"", ""2013: $ 5.27""]",2013 value,What was the value in 2013?,$ 5.27 = 5.27,5.27,True,True,True,$,"{
+  ""evidence"": [
+    ""Weighted-average estimated fair values of stock options granted during the years ended December 31, 2014 and 2013 were $ 5.74 and $ 5.27 per option, respectively"",
+    ""2014: $ 5.74"",
+    ""2013: $ 5.27""
+  ],
+  ""reasoning_summary"": ""What was the value in 2013?"",
+  ""operation"": ""2013 value"",
+  ""calculation"": ""$ 5.27 = 5.27"",
+  ""answer"": 5.27,
+  ""unit"": ""$""
+}",1481,133,1614,6.294035099999746,1,False,True
+E1_multistep_v5_reasoning_first,71,and the percentage of the maturities that are part of the total maturities in 2008?,0.05768,5.7344,False,False,json,False,True,True,True,True,5.7344,"[""2008: $193101"", ""Total Maturities: $3347676""]",($193101 / $3347676) * 100,What is the percentage of the maturities that are part of the total maturities in 2008?,($193101 / $3347676) * 100 = 5.7344,5.7344,True,True,False,%,"{
+  ""evidence"": [
+    ""2008: $193101"",
+    ""Total Maturities: $3347676""
+  ],
+  ""reasoning_summary"": ""What is the percentage of the maturities that are part of the total maturities in 2008?"",
+  ""operation"": ""($193101 / $3347676) * 100"",
+  ""calculation"": ""($193101 / $3347676) * 100 = 5.7344"",
+  ""answer"": 5.7344,
+  ""unit"": ""%""
+}",1536,121,1657,5.956925800004683,1,True,True
+E1_multistep_v5_reasoning_first,72,"what was, then, the change over the year?",-1.9,11.1,False,False,json,False,True,True,True,True,11.1,"[""amortization expense from continuing operations, related to intangibles: $ 7.4 million, $ 9.3 million and $ 9.2 million in fiscal 2009, 2008 and 2007, respectively."", ""amortization expense for these intangible assets to be: 2010: $ 5425, 2011: $ 1430""]",($9.3 million + $9.2 million) - $7.4 million,The question is asking for the change over the year.,$18.5 million - $7.4 million = $11.1 million,11.1,True,True,False,million,"{
+  ""evidence"": [
+    ""amortization expense from continuing operations, related to intangibles: $ 7.4 million, $ 9.3 million and $ 9.2 million in fiscal 2009, 2008 and 2007, respectively."",
+    ""amortization expense for these intangible assets to be: 2010: $ 5425, 2011: $ 1430""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change over the year."",
+  ""operation"": ""($9.3 million + $9.2 million) - $7.4 million"",
+  ""calculation"": ""$18.5 million - $7.4 million = $11.1 million"",
+  ""answer"": 11.1,
+  ""unit"": ""million""
+}",1273,176,1449,7.085354099996039,1,False,False
+E1_multistep_v5_reasoning_first,73,what is the sum of the total minimum lease payments for both operating and capital leases?,7807.0,845.0,False,False,json,False,True,True,True,True,845.0,"[""2009: $657"", ""2009: $188""]",operating leases + capital leases,What is the sum of the total minimum lease payments for both operating and capital leases?,$657 + $188 = $845,845,True,True,False,millions of dollars,"{
+  ""evidence"": [
+    ""2009: $657"", 
+    ""2009: $188""
+  ],
+  ""reasoning_summary"": ""What is the sum of the total minimum lease payments for both operating and capital leases?"",
+  ""operation"": ""operating leases + capital leases"",
+  ""calculation"": ""$657 + $188 = $845"",
+  ""answer"": 845.0,
+  ""unit"": ""millions of dollars""
+}",1330,97,1427,5.30750899999839,1,False,False
+E1_multistep_v5_reasoning_first,74,what was the value of the dow jones u.s. technology supersector index in 2011?,100.0,117.0,False,False,json,False,True,True,True,True,117.0,"[""September 2011: $100"", ""September 2016: $217""]",Value in 2016 - Value in 2011,What was the value of the Dow Jones U.S. Technology Supersector Index in 2011?,217 - 100 = 117,117,True,True,False,USD,"{
+  ""evidence"": [
+    ""September 2011: $100"",
+    ""September 2016: $217""
+  ],
+  ""reasoning_summary"": ""What was the value of the Dow Jones U.S. Technology Supersector Index in 2011?"",
+  ""operation"": ""Value in 2016 - Value in 2011"",
+  ""calculation"": ""217 - 100 = 117"",
+  ""answer"": 117.0,
+  ""unit"": ""USD""
+}",1018,105,1123,5.290877499995986,1,False,False
+E1_multistep_v5_reasoning_first,75,what is the amount lost from the bond authorization to the withdrawn for brentwood tennessee store support center?,2.7,2.7,True,True,json,False,True,True,True,True,2.7,"[""Bond term: 10 years, Bond authorized amount (in millions): $78.0, Amount drawn (in millions): $75.3""]",Amount authorized - Amount drawn,The question is asking for the amount lost from the bond authorization to the withdrawn for Brentwood Tennessee store support center.,$78.0 - $75.3 = $2.7,2.7,True,True,True,Millions,"{
+  ""evidence"": [
+    ""Bond term: 10 years, Bond authorized amount (in millions): $78.0, Amount drawn (in millions): $75.3""
+  ],
+  ""reasoning_summary"": ""The question is asking for the amount lost from the bond authorization to the withdrawn for Brentwood Tennessee store support center."",
+  ""operation"": ""Amount authorized - Amount drawn"",
+  ""calculation"": ""$78.0 - $75.3 = $2.7"",
+  ""answer"": 2.7,
+  ""unit"": ""Millions""
+}",1392,121,1513,5.85141019999719,1,False,True
+E1_multistep_v5_reasoning_first,76,what about percentage change?,28.57143,2.0,False,False,json,False,True,True,True,True,2.0,"[""Expected long-term return on assets assumption: 7.00% (2014), 6.75% (2015)"", ""Pretax pension expense: $7 million (2014), $9 million (2015)""]",2015 Pretax Pension Expense - 2014 Pretax Pension Expense,Calculate the difference in pretax pension expense from 2014 to 2015.,$9 million - $7 million = $2 million,2,True,True,False,$ million,"{
+  ""evidence"": [
+    ""Expected long-term return on assets assumption: 7.00% (2014), 6.75% (2015)"",
+    ""Pretax pension expense: $7 million (2014), $9 million (2015)""
+  ],
+  ""reasoning_summary"": ""Calculate the difference in pretax pension expense from 2014 to 2015."",
+  ""operation"": ""2015 Pretax Pension Expense - 2014 Pretax Pension Expense"",
+  ""calculation"": ""$9 million - $7 million = $2 million"",
+  ""answer"": 2.0,
+  ""unit"": ""$ million""
+}",1705,138,1843,6.534783099996275,1,True,False
+E1_multistep_v5_reasoning_first,77,what was the value of outstanding commercial papers in 2007?,2.36,0.23,False,False,json,False,True,True,True,True,0.23,"[""At December 31, 2007: $2.36 billion: outstanding commercial papers"", ""At December 31, 2008: $2.59 billion: outstanding commercial papers""]",2008 value - 2007 value,The question is asking for the change in value of commercial papers outstanding from 2007 to 2008.,$2.59 billion - $2.36 billion = $0.23 billion,0.23,True,True,False,billion,"{
+  ""evidence"": [
+    ""At December 31, 2007: $2.36 billion: outstanding commercial papers"",
+    ""At December 31, 2008: $2.59 billion: outstanding commercial papers""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in value of commercial papers outstanding from 2007 to 2008."",
+  ""operation"": ""2008 value - 2007 value"",
+  ""calculation"": ""$2.59 billion - $2.36 billion = $0.23 billion"",
+  ""answer"": 0.23,
+  ""unit"": ""billion""
+}",1378,136,1514,6.282218200001807,1,False,False
+E1_multistep_v5_reasoning_first,78,and what was it in 2007?,40.0,40.0,True,True,json,False,True,True,True,True,40.0,"[""as of december 31, 2008: equity as previously reported: $5310"", ""as of december 31, 2008: increase for reclassification of non-controlling interests: 105"", ""as of december 31, 2007: equity as previously reported: $6221"", ""as of december 31, 2007: increase for reclassification of non-controlling interests: 40""]",reclassification of non-controlling interests in 2007,What was the reclassification of non-controlling interests in 2007?,40 = 40,40,True,True,True,million,"{
+  ""evidence"": [
+    ""as of december 31, 2008: equity as previously reported: $5310"",
+    ""as of december 31, 2008: increase for reclassification of non-controlling interests: 105"",
+    ""as of december 31, 2007: equity as previously reported: $6221"",
+    ""as of december 31, 2007: increase for reclassification of non-controlling interests: 40""
+  ],
+  ""reasoning_summary"": ""What was the reclassification of non-controlling interests in 2007?"",
+  ""operation"": ""reclassification of non-controlling interests in 2007"",
+  ""calculation"": ""40 = 40"",
+  ""answer"": 40.0,
+  ""unit"": ""million""
+}",1257,169,1426,6.938297000000603,1,False,True
+E1_multistep_v5_reasoning_first,79,what is the net change in operating leases from 2019 to 2020?,-190.0,-290.0,False,False,json,False,True,True,True,True,-290.0,"[""2019: $2078"", ""2020: $1888""]",2020 - 2019,Calculate the net change in operating leases from 2019 to 2020.,$1888 - $2078 = -$290,-290,True,True,False,$000s,"{
+  ""evidence"": [
+    ""2019: $2078"", 
+    ""2020: $1888""
+  ],
+  ""reasoning_summary"": ""Calculate the net change in operating leases from 2019 to 2020."",
+  ""operation"": ""2020 - 2019"",
+  ""calculation"": ""$1888 - $2078 = -$290"",
+  ""answer"": -290.0,
+  ""unit"": ""$000s""
+}",1378,98,1476,5.311850499994762,1,False,False
+E1_multistep_v5_reasoning_first,80,and what is the percentage this change represents of those losses in 2005?,0.70705,174.5,False,False,json,False,True,True,True,True,174.5,"[""December 31 2004: $ 33.2"", ""2005 change: -133.9"", ""December 31 2005: -100.7"", ""2006 change: 119.1"", ""December 31 2006: -29.5"", ""2007 change: 136.4"", ""December 31 2007: $ 106.9""]",(-133.9 - 100.7) / -133.9 * 100,What is the percentage this change represents of those losses in 2005?,(-233.6) / -133.9 * 100 = 174.5,174.5,True,True,False,%,"{
+  ""evidence"": [
+    ""December 31 2004: $ 33.2"",
+    ""2005 change: -133.9"",
+    ""December 31 2005: -100.7"",
+    ""2006 change: 119.1"",
+    ""December 31 2006: -29.5"",
+    ""2007 change: 136.4"",
+    ""December 31 2007: $ 106.9""
+  ],
+  ""reasoning_summary"": ""What is the percentage this change represents of those losses in 2005?"",
+  ""operation"": ""(-133.9 - 100.7) / -133.9 * 100"",
+  ""calculation"": ""(-233.6) / -133.9 * 100 = 174.5"",
+  ""answer"": 174.5,
+  ""unit"": ""%""
+}",1693,188,1881,7.725422899995465,1,True,False
+E1_multistep_v5_reasoning_first,81,"combined, what was the total net operating loss that must be utilized before expiration between 2017 and 2033?",32.2,36.9,False,False,json,False,True,True,True,True,36.9,"[""Balance at May 31, 2013: -$28,464"", ""Utilization of foreign net operating loss carryforwards: 2,822"", ""Allowance for foreign tax credit carryforward: 18,061"", ""Other: 382"", ""Balance at May 31, 2014: -$7,199"", ""Utilization of foreign net operating loss carryforwards: 3,387"", ""Other: -11"", ""Balance at May 31, 2015: -$3,823"", ""Net operating loss carryforwards of foreign subsidiaries: $12.4 million"", ""U.S. net operating loss carryforwards previously acquired: $19.8 million"", ""Capital loss carryforwards of U.S. subsidiaries: $4.7 million"", ""Tax credit carryforwards: $8.4 million""]",Net operating loss carryforwards of foreign subsidiaries + U.S. net operating loss carryforwards previously acquired + Capital loss carryforwards of U.S. subsidiaries,Combined total net operating loss that must be utilized before expiration between 2017 and 2033,"12,400,000 + 19,800,000 + 4,700,000 = 36,900,000",36900000,True,False,False,million,"{
+  ""evidence"": [
+    ""Balance at May 31, 2013: -$28,464"",
+    ""Utilization of foreign net operating loss carryforwards: 2,822"",
+    ""Allowance for foreign tax credit carryforward: 18,061"",
+    ""Other: 382"",
+    ""Balance at May 31, 2014: -$7,199"",
+    ""Utilization of foreign net operating loss carryforwards: 3,387"",
+    ""Other: -11"",
+    ""Balance at May 31, 2015: -$3,823"",
+    ""Net operating loss carryforwards of foreign subsidiaries: $12.4 million"",
+    ""U.S. net operating loss carryforwards previously acquired: $19.8 million"",
+    ""Capital loss carryforwards of U.S. subsidiaries: $4.7 million"",
+    ""Tax credit carryforwards: $8.4 million""
+  ],
+  ""reasoning_summary"": ""Combined total net operating loss that must be utilized before expiration between 2017 and 2033"",
+  ""operation"": ""Net operating loss carryforwards of foreign subsidiaries + U.S. net operating loss carryforwards previously acquired + Capital loss carryforwards of U.S. subsidiaries"",
+  ""calculation"": ""12,400,000 + 19,800,000 + 4,700,000 = 36,900,000"",
+  ""answer"": 36.9,
+  ""unit"": ""million""
+}",1372,313,1685,10.51105010000174,1,False,False
+E1_multistep_v5_reasoning_first,82,what was the change in net revenue between the two years?,-31.9,-31.9,True,True,json,False,True,True,True,True,-31.9,"[""2007 net revenue: $991.1"", ""2008 net revenue: $959.2""]",2008 net revenue - 2007 net revenue,The question is asking for the change in net revenue between the two years.,$959.2 - $991.1 = -$31.9,-31.9,True,True,True,million,"{
+  ""evidence"": [
+    ""2007 net revenue: $991.1"",
+    ""2008 net revenue: $959.2""
+  ],
+  ""reasoning_summary"": ""The question is asking for the change in net revenue between the two years."",
+  ""operation"": ""2008 net revenue - 2007 net revenue"",
+  ""calculation"": ""$959.2 - $991.1 = -$31.9"",
+  ""answer"": -31.9,
+  ""unit"": ""million""
+}",1063,109,1172,5.478566300000239,1,False,True
+E1_multistep_v5_reasoning_first,83,what would be the change in the profit of marketable securities if they were sold at fair value?,3.2,3.2,True,True,json,False,True,True,True,True,3.2,"[""available for sale cost: $25.7 million: total"", ""available for sale fair value: $28.9 million: total""]",available for sale fair value - available for sale cost,The question is asking what would be the change in the profit of marketable securities if they were sold at fair value.,$28.9 million - $25.7 million = $3.2 million,3.2,True,True,True,million,"{
+  ""evidence"": [
+    ""available for sale cost: $25.7 million: total"",
+    ""available for sale fair value: $28.9 million: total""
+  ],
+  ""reasoning_summary"": ""The question is asking what would be the change in the profit of marketable securities if they were sold at fair value."",
+  ""operation"": ""available for sale fair value - available for sale cost"",
+  ""calculation"": ""$28.9 million - $25.7 million = $3.2 million"",
+  ""answer"": 3.2,
+  ""unit"": ""million""
+}",1120,128,1248,5.852339899996878,1,False,True
+E1_multistep_v5_reasoning_first,84,what was the balance of unpaid losses in the beginning of 2008?,7603.0,37176.0,False,False,json,False,True,True,True,True,37176.0,"[""December 31, 2006: $35,517"", ""December 31, 2007: $37,112"", ""December 31, 2008: $37,176""]","Unpaid losses at December 31, 2008",What was the balance of unpaid losses in the beginning of 2008?,"$37,176 = $37,176",37176,True,True,False,USD millions,"{
+  ""evidence"": [
+    ""December 31, 2006: $35,517"",
+    ""December 31, 2007: $37,112"",
+    ""December 31, 2008: $37,176""
+  ],
+  ""reasoning_summary"": ""What was the balance of unpaid losses in the beginning of 2008?"",
+  ""operation"": ""Unpaid losses at December 31, 2008"",
+  ""calculation"": ""$37,176 = $37,176"",
+  ""answer"": 37176.0,
+  ""unit"": ""USD millions""
+}",1621,128,1749,6.256093500000134,1,False,False
+E1_multistep_v5_reasoning_first,85,so by how much did this value change over these years?,20.8,20.8,True,True,json,False,True,True,True,True,20.8,"[""2006 net revenue: 466.1"", ""2007 net revenue: 486.9""]",2007 net revenue - 2006 net revenue,The question is asking how much the value of net revenue changed from 2006 to 2007.,486.9 - 466.1 = 20.8,20.8,True,True,True,million,"{
+  ""evidence"": [
+    ""2006 net revenue: 466.1"",
+    ""2007 net revenue: 486.9""
+  ],
+  ""reasoning_summary"": ""The question is asking how much the value of net revenue changed from 2006 to 2007."",
+  ""operation"": ""2007 net revenue - 2006 net revenue"",
+  ""calculation"": ""486.9 - 466.1 = 20.8"",
+  ""answer"": 20.8,
+  ""unit"": ""million""
+}",1195,115,1310,5.6049740000016754,1,False,True
+E1_multistep_v5_reasoning_first,86,"as of april 3, 2010, what was the amount of doors in the wholesale segment in the europe geography?",4421.0,4421.0,True,True,json,False,True,True,True,True,4421.0,"[""Europe: 4421"", ""As of April 3, 2010: ..."", ""Wholesale segment: ..."", ""Doors: ..."", ""Ralph Lauren-branded products: ..."", ""April 3, 2010: ..."", ""Europe geography: 4421""]",Europe doors,"What was the amount of doors in the wholesale segment in the Europe geography as of April 3, 2010?",4421 = 4421,4421,True,True,True,Doors,"{
+  ""evidence"": [
+    ""Europe: 4421"",
+    ""As of April 3, 2010: ..."",
+    ""Wholesale segment: ..."",
+    ""Doors: ..."",
+    ""Ralph Lauren-branded products: ..."",
+    ""April 3, 2010: ..."",
+    ""Europe geography: 4421""
+  ],
+  ""reasoning_summary"": ""What was the amount of doors in the wholesale segment in the Europe geography as of April 3, 2010?"",
+  ""operation"": ""Europe doors"",
+  ""calculation"": ""4421 = 4421"",
+  ""answer"": 4421.0,
+  ""unit"": ""Doors""
+}",1140,150,1290,6.358676099996956,1,False,True
+E1_multistep_v5_reasoning_first,87,"and throughout the precedent year, what was the decline in containerboard sales volume to external domestic and export customers, in tons?",32000.0,-32000.0,False,False,json,False,True,True,True,True,-32000.0,"[""2002: 477000 tons"", ""2003: 445000 tons""]",2002 - 2003,"What was the decline in containerboard sales volume to external domestic and export customers, in tons?",477000 - 445000 = -32000,-32000,True,True,False,tons,"{
+  ""evidence"": [
+    ""2002: 477000 tons"", 
+    ""2003: 445000 tons""
+  ],
+  ""reasoning_summary"": ""What was the decline in containerboard sales volume to external domestic and export customers, in tons?"",
+  ""operation"": ""2002 - 2003"",
+  ""calculation"": ""477000 - 445000 = -32000"",
+  ""answer"": -32000.0,
+  ""unit"": ""tons""
+}",1671,104,1775,5.650343799999973,1,False,False
+E1_multistep_v5_reasoning_first,88,what is the net change in the total consolidated revenues from 2011 to 2012?,182.0,182.0,True,True,json,False,True,True,True,True,182.0,"[""2011: $5625.6"", ""2012: $5807.6""]",2012 total consolidated revenues - 2011 total consolidated revenues,Calculate the net change in total consolidated revenues from 2011 to 2012.,$5807.6 - $5625.6 = $182.0,182.0,True,True,True,million,"{
+  ""evidence"": [
+    ""2011: $5625.6"", 
+    ""2012: $5807.6""
+  ],
+  ""reasoning_summary"": ""Calculate the net change in total consolidated revenues from 2011 to 2012."",
+  ""operation"": ""2012 total consolidated revenues - 2011 total consolidated revenues"",
+  ""calculation"": ""$5807.6 - $5625.6 = $182.0"",
+  ""answer"": 182.0,
+  ""unit"": ""million""
+}",1290,114,1404,5.711617100001604,1,False,True
+E1_multistep_v5_reasoning_first,89,what was the total interest income in 2012?,29.5,29.5,True,True,json,False,True,True,True,True,29.5,"[""Item 7a: quantitative and qualitative disclosures about market risk (amounts in millions) in the normal course of business, we are exposed to market risks related to interest rates, foreign currency rates and certain balance sheet items."", ""Interest income generated from these investments is subject to both domestic and foreign interest rate movements."", ""During 2012, we had interest income of $29.5.""]",Interest income in 2012,What was the total interest income in 2012?,29.5 = 29.5,29.5,True,True,True,Millions,"{
+  ""evidence"": [
+    ""Item 7a: quantitative and qualitative disclosures about market risk (amounts in millions) in the normal course of business, we are exposed to market risks related to interest rates, foreign currency rates and certain balance sheet items."",
+    ""Interest income generated from these investments is subject to both domestic and foreign interest rate movements."",
+    ""During 2012, we had interest income of $29.5.""
+  ],
+  ""reasoning_summary"": ""What was the total interest income in 2012?"",
+  ""operation"": ""Interest income in 2012"",
+  ""calculation"": ""29.5 = 29.5"",
+  ""answer"": 29.5,
+  ""unit"": ""Millions""
+}",1454,156,1610,6.6642831999997725,1,False,True
+E1_multistep_v5_reasoning_first,90,what was the net change in value?,93245.0,93.245,False,False,json,False,True,True,True,True,93.245,"[""Gross carrying amount (in thousands): $572,764 - December 31, 2016"", ""Goodwill resulting from acquisitions: $90,218 - 2017"", ""Effect of foreign currency translation: $3,027 - 2017"", ""Balance as of December 30, 2017: $666,009"", ""Effect of foreign currency translation: -$3,737 - 2018"", ""Balance as of December 29, 2018: $662,272""]","666,009 - 572,764",The question is asking for the net change in value.,"666,009 - 572,764 = 93,245",93245,True,False,True,thousands,"{
+  ""evidence"": [
+    ""Gross carrying amount (in thousands): $572,764 - December 31, 2016"",
+    ""Goodwill resulting from acquisitions: $90,218 - 2017"",
+    ""Effect of foreign currency translation: $3,027 - 2017"",
+    ""Balance as of December 30, 2017: $666,009"",
+    ""Effect of foreign currency translation: -$3,737 - 2018"",
+    ""Balance as of December 29, 2018: $662,272""
+  ],
+  ""reasoning_summary"": ""The question is asking for the net change in value."",
+  ""operation"": ""666,009 - 572,764"",
+  ""calculation"": ""666,009 - 572,764 = 93,245"",
+  ""answer"": 93.245,
+  ""unit"": ""thousands""
+}",1287,190,1477,7.462613499999861,1,False,False
+E1_multistep_v5_reasoning_first,91,"what was the total amount of resale agreements in 2008, in millions?",20800.0,149709.0,False,False,json,False,True,True,True,True,149709.0,"[""December 31 (in millions): 2008: $200265, 2007: $169305"", ""December 31 (in millions): 2008: 124000, 2007: 84184"", ""December 31 (in millions): 2008: $174456, 2007: $126098"", ""December 31 (in millions): 2008: 6077, 2007: 10922""]",Total resale agreements = Securities purchased under resale agreements (A) + Securities borrowed (B) - Securities sold under repurchase agreements (C),"What was the total amount of resale agreements in 2008, in millions?",Total resale agreements = $200265 + 124000 - $174456 = $149709,149709,True,True,False,millions,"{
+  ""evidence"": [
+    ""December 31 (in millions): 2008: $200265, 2007: $169305"",
+    ""December 31 (in millions): 2008: 124000, 2007: 84184"",
+    ""December 31 (in millions): 2008: $174456, 2007: $126098"",
+    ""December 31 (in millions): 2008: 6077, 2007: 10922""
+  ],
+  ""reasoning_summary"": ""What was the total amount of resale agreements in 2008, in millions?"",
+  ""operation"": ""Total resale agreements = Securities purchased under resale agreements (A) + Securities borrowed (B) - Securities sold under repurchase agreements (C)"",
+  ""calculation"": ""Total resale agreements = $200265 + 124000 - $174456 = $149709"",
+  ""answer"": 149709.0,
+  ""unit"": ""millions""
+}",1930,211,2141,8.473496300000988,1,False,False
+E1_multistep_v5_reasoning_first,92,and what was it in 2016?,26.4,42.0,False,False,json,False,True,True,True,True,42.0,"[""Outstanding balance on the loan as of December 31, 2016: $42.0 million"", ""Weighted average interest rate on the loan for the year ended December 31, 2016: 2.0%""]","Outstanding balance on the loan as of December 31, 2016","What was the outstanding balance on the loan as of December 31, 2016?",42.0 million = 42.0 million,42.0,True,True,False,million,"{
+  ""evidence"": [
+    ""Outstanding balance on the loan as of December 31, 2016: $42.0 million"",
+    ""Weighted average interest rate on the loan for the year ended December 31, 2016: 2.0%""
+  ],
+  ""reasoning_summary"": ""What was the outstanding balance on the loan as of December 31, 2016?"",
+  ""operation"": ""Outstanding balance on the loan as of December 31, 2016"",
+  ""calculation"": ""42.0 million = 42.0 million"",
+  ""answer"": 42.0,
+  ""unit"": ""million""
+}",1229,141,1370,6.2296071000018856,1,False,False
+E1_multistep_v5_reasoning_first,93,"combined, what was the value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013?",64.0,64.0,True,True,json,False,True,True,True,True,64.0,"[""Tax benefit realized from option exercises under all incentive plans for 2014: $33 million"", ""Tax benefit realized from option exercises under all incentive plans for 2013: $31 million"", ""Tax benefit realized from option exercises under all incentive plans for 2012: $14 million""]",Combined value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013.,Combined value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013.,$33 million + $31 million = $64 million,64,True,True,True,$ million,"{
+  ""evidence"": [
+    ""Tax benefit realized from option exercises under all incentive plans for 2014: $33 million"",
+    ""Tax benefit realized from option exercises under all incentive plans for 2013: $31 million"",
+    ""Tax benefit realized from option exercises under all incentive plans for 2012: $14 million""
+  ],
+  ""reasoning_summary"": ""Combined value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013."",
+  ""operation"": ""Combined value of tax benefits realized from option exercises under all incentive plans for 2014 and 2013."",
+  ""calculation"": ""$33 million + $31 million = $64 million"",
+  ""answer"": 64.0,
+  ""unit"": ""$ million""
+}",1632,163,1795,7.074940000005881,1,False,True
+E1_multistep_v5_reasoning_first,94,what was the value of the disca in 2016?,133.81,133.81,True,True,json,False,True,True,True,True,133.81,"[""disca: $ 100.00"", ""disca: $ 154.94"", ""disca: $ 220.70"", ""disca: $ 168.17"", ""disca: $ 130.24"", ""disca: $ 133.81""]",disca[2016],What was the value of the DISCA in 2016?,disca: $ 133.81,133.81,True,True,True,$,"{
+  ""evidence"": [
+    ""disca: $ 100.00"", 
+    ""disca: $ 154.94"", 
+    ""disca: $ 220.70"", 
+    ""disca: $ 168.17"", 
+    ""disca: $ 130.24"", 
+    ""disca: $ 133.81""
+  ],
+  ""reasoning_summary"": ""What was the value of the DISCA in 2016?"",
+  ""operation"": ""disca[2016]"",
+  ""calculation"": ""disca: $ 133.81"",
+  ""answer"": 133.81,
+  ""unit"": ""$""
+}",1787,143,1930,6.88809339999716,1,False,True
+E1_multistep_v5_reasoning_first,95,what was the amount in received cash dividends in the year of 2010?,71.0,71.0,True,True,json,False,True,True,True,True,71.0,"[""2009: 56 million"", ""2010: 71 million"", ""2011: 78 million""]",2010 cash dividend,What was the amount in received cash dividends in the year of 2010?,71 million = 71 million,71,True,True,True,million,"{
+  ""evidence"": [
+    ""2009: 56 million"",
+    ""2010: 71 million"",
+    ""2011: 78 million""
+  ],
+  ""reasoning_summary"": ""What was the amount in received cash dividends in the year of 2010?"",
+  ""operation"": ""2010 cash dividend"",
+  ""calculation"": ""71 million = 71 million"",
+  ""answer"": 71.0,
+  ""unit"": ""million""
+}",1582,100,1682,5.550502799997048,1,False,True
+E1_multistep_v5_reasoning_first,96,what was the change in value of cds that were excluded between 2013 and 2014?,4.37,11.26,False,False,json,False,True,True,True,True,11.26,"[""December 31, 2014: $195276"", ""December 31, 2013: $182268"", ""December 31, 2014 (excluded): $13.76 billion"", ""December 31, 2013 (excluded): $2.50 billion""]",($2.50 billion) - ($13.76 billion),What was the change in value of CDS that were excluded between 2013 and 2014?,$13.76 billion - $2.50 billion = $11.26 billion,11.26,True,True,False,billion,"{
+  ""evidence"": [
+    ""December 31, 2014: $195276"", 
+    ""December 31, 2013: $182268"", 
+    ""December 31, 2014 (excluded): $13.76 billion"", 
+    ""December 31, 2013 (excluded): $2.50 billion""
+  ],
+  ""reasoning_summary"": ""What was the change in value of CDS that were excluded between 2013 and 2014?"",
+  ""operation"": ""($2.50 billion) - ($13.76 billion)"",
+  ""calculation"": ""$13.76 billion - $2.50 billion = $11.26 billion"",
+  ""answer"": 11.26,
+  ""unit"": ""billion""
+}",1547,166,1713,7.153777700004866,1,False,False
+E1_multistep_v5_reasoning_first,97,what was the amount in received cash dividends in the year of 2011?,78.0,78.0,True,True,json,False,True,True,True,True,78.0,"[""Cash dividends in 2011: $78 million"", ""Ownership interest in China acetate ventures: >20%"", ""Table: Equity investments in infraserv ventures as of December 31, 2011""]",Cash dividends in 2011,The question is asking for the amount of cash dividends received in the year 2011.,$78 million = $78 million,78,True,True,True,million,"{
+  ""evidence"": [
+    ""Cash dividends in 2011: $78 million"",
+    ""Ownership interest in China acetate ventures: >20%"",
+    ""Table: Equity investments in infraserv ventures as of December 31, 2011""
+  ],
+  ""reasoning_summary"": ""The question is asking for the amount of cash dividends received in the year 2011."",
+  ""operation"": ""Cash dividends in 2011"",
+  ""calculation"": ""$78 million = $78 million"",
+  ""answer"": 78.0,
+  ""unit"": ""million""
+}",1523,124,1647,6.1273664999971515,1,False,True
+E1_multistep_v5_reasoning_first,98,what is the percent change?,-0.17266,67.85714285714285,False,False,json,False,True,True,True,True,67.85714285714285,"[""balance as of January 1, 2018: $278"", ""balance as of December 31, 2018: $230"", ""balance as of January 1, 2017: $140""]",((278 - 140) / 140) * 100,Calculate the percent change in the balance from 2017 to 2018.,((278 - 140) / 140) * 100 = 67.86,67.86,True,True,False,%,"{
+  ""evidence"": [
+    ""balance as of January 1, 2018: $278"",
+    ""balance as of December 31, 2018: $230"",
+    ""balance as of January 1, 2017: $140""
+  ],
+  ""reasoning_summary"": ""Calculate the percent change in the balance from 2017 to 2018."",
+  ""operation"": ""((278 - 140) / 140) * 100"",
+  ""calculation"": ""((278 - 140) / 140) * 100 = 67.86"",
+  ""answer"": 67.85714285714285,
+  ""unit"": ""%""
+}",1132,145,1277,6.3616064000016195,1,True,False
+E1_multistep_v5_reasoning_first,99,what was the balance of total ishares in 2013?,914372.0,161666.0,False,False,json,False,True,True,True,True,161666.0,"[""Total ishares (12/31/2012): $ 752706"", ""Total ishares (12/31/2013): $ 914372""]",Total ishares (12/31/2013) - Total ishares (12/31/2012),What was the balance of total ishares in 2013?,$ 914372 - $ 752706 = $ 161666,161666,True,True,False,$,"{
+  ""evidence"": [
+    ""Total ishares (12/31/2012): $ 752706"",
+    ""Total ishares (12/31/2013): $ 914372""
+  ],
+  ""reasoning_summary"": ""What was the balance of total ishares in 2013?"",
+  ""operation"": ""Total ishares (12/31/2013) - Total ishares (12/31/2012)"",
+  ""calculation"": ""$ 914372 - $ 752706 = $ 161666"",
+  ""answer"": 161666.0,
+  ""unit"": ""$""
+}",1921,136,2057,6.697461899995687,1,False,False
